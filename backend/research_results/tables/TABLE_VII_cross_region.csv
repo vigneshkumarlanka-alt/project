@@ -1,0 +1,5 @@
+Direction,Train Region,Test Region,IoU,F1,Precision,Recall,Status
+D1,Uttarakhand,Chhattisgarh/Bijapur,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED
+D2,Chhattisgarh/Bijapur,Uttarakhand,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED
+Proxy,Australia (ZS),Uttarakhand,0.1153,0.2067,0.2097,0.2039,COMPLETED (not true cross-region)
+Proxy,Australia (ZS),Chhattisgarh/Bijapur,0.1484,0.2584,0.2619,0.2549,COMPLETED (not true cross-region)

@@ -1,0 +1,103 @@
+{
+  "best_epoch": 2,
+  "total_epochs": 9,
+  "training_time_sec": 4243.9,
+  "best_val_pr_auc": 0.251388,
+  "best_val_metrics": {
+    "n_total": 5505024,
+    "n_positives": 503,
+    "n_negatives": 5504521,
+    "pos_ratio": 9.137108212425595e-05,
+    "precision": 0.7619047619047619,
+    "recall": 0.31809145129224653,
+    "f1": 0.4488078541374474,
+    "iou": 0.28933092224231466,
+    "roc_auc": 0.8059704239941085,
+    "pr_auc": 0.25138840339920204
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.254615,
+      "lr": 0.00049951,
+      "val_pr_auc": 0.170458,
+      "val_f1": 0.405031,
+      "val_iou": 0.253943,
+      "val_threshold": 0.1373
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.055852,
+      "lr": 0.00049805,
+      "val_pr_auc": 0.251388,
+      "val_f1": 0.448808,
+      "val_iou": 0.289331,
+      "val_threshold": 0.6125
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.041993,
+      "lr": 0.00049562,
+      "val_pr_auc": 0.251358,
+      "val_f1": 0.448808,
+      "val_iou": 0.289331,
+      "val_threshold": 0.6461
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.037265,
+      "lr": 0.00049222,
+      "val_pr_auc": 0.250923,
+      "val_f1": 0.448519,
+      "val_iou": 0.289091,
+      "val_threshold": 0.7138
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0355,
+      "lr": 0.00048789,
+      "val_pr_auc": 0.251241,
+      "val_f1": 0.448808,
+      "val_iou": 0.289331,
+      "val_threshold": 0.7177
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.033852,
+      "lr": 0.00048262,
+      "val_pr_auc": 0.250529,
+      "val_f1": 0.448519,
+      "val_iou": 0.289091,
+      "val_threshold": 0.7964
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.033593,
+      "lr": 0.00047644,
+      "val_pr_auc": 0.250498,
+      "val_f1": 0.448519,
+      "val_iou": 0.289091,
+      "val_threshold": 0.8416
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0332,
+      "lr": 0.00046939,
+      "val_pr_auc": 0.250495,
+      "val_f1": 0.448519,
+      "val_iou": 0.289091,
+      "val_threshold": 0.8577
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.03311,
+      "lr": 0.00046147,
+      "val_pr_auc": 0.250507,
+      "val_f1": 0.448519,
+      "val_iou": 0.289091,
+      "val_threshold": 0.8684
+    }
+  ],
+  "checkpoint_path": "models/convlstm/checkpoints/ConvLSTM_L3_best.pt",
+  "config_path": "models/convlstm/checkpoints/ConvLSTM_L3_config.json"
+}

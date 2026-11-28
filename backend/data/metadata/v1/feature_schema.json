@@ -1,0 +1,70 @@
+{
+  "implemented_features": [
+    {
+      "feature_name": "firms_fire_mask",
+      "description": "Binary fire observation mask from FIRMS VIIRS S-NPP Standard Processing. 1 = \u22651 detection in this cell on this day (centroid approximation in Phase 3A). 0 = no detection. NOT ground-truth fire presence.",
+      "source": "NASA FIRMS VIIRS_SNPP_SP (2021\u20132023)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.uint8'>",
+      "phase_available": "3A",
+      "implemented": true
+    }
+  ],
+  "planned_features": [
+    {
+      "feature_name": "era5_t2m",
+      "description": "ERA5 daily mean 2-metre temperature (K). Not yet integrated.",
+      "source": "Copernicus ERA5 (CDS API)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "3B",
+      "implemented": false
+    },
+    {
+      "feature_name": "era5_rh1000",
+      "description": "ERA5 daily mean relative humidity at 1000 hPa (%). Note: dewpoint depression may be more informative. Decision deferred to Phase 3B.",
+      "source": "Copernicus ERA5 (CDS API)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "3B",
+      "implemented": false
+    },
+    {
+      "feature_name": "era5_wind_speed_10m",
+      "description": "ERA5 daily mean 10-m wind speed magnitude (m/s). Not yet integrated.",
+      "source": "Copernicus ERA5 (CDS API)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "3B",
+      "implemented": false
+    },
+    {
+      "feature_name": "era5_wind_dir_10m",
+      "description": "ERA5 daily mean 10-m wind direction (degrees). Encoding (raw vs sin/cos) is an open methodological question \u2014 see docstring.",
+      "source": "Copernicus ERA5 (CDS API)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "3B",
+      "implemented": false
+    },
+    {
+      "feature_name": "modis_ndvi",
+      "description": "MODIS 16-day NDVI composite (MOD13A2), interpolated to daily. Not yet integrated.",
+      "source": "NASA MODIS MOD13A2 via AppEEARS or direct HDF download",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "future",
+      "implemented": false
+    },
+    {
+      "feature_name": "srtm_elevation",
+      "description": "SRTM v3 elevation (m ASL), resampled to 0.01\u00b0 grid. Static feature. Not yet integrated.",
+      "source": "NASA SRTM v3 (EarthData)",
+      "shape_per_cell": [],
+      "dtype": "<class 'numpy.float32'>",
+      "phase_available": "future",
+      "implemented": false
+    }
+  ],
+  "note": "Planned features raise FeatureNotAvailableError (not NotImplementedError) when called, ensuring they are never silently substituted with zeros. To integrate a new feature: implement get(), set phase_available='3B' or '3A', and add integration tests."
+}

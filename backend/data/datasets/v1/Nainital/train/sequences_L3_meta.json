@@ -1,0 +1,6156 @@
+[
+  {
+    "seq_id": "Nainital_train_L3_00000",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-01",
+      "2021-01-02",
+      "2021-01-03"
+    ],
+    "target_date": "2021-01-04",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 20,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00001",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-02",
+      "2021-01-03",
+      "2021-01-04"
+    ],
+    "target_date": "2021-01-05",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00002",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-03",
+      "2021-01-04",
+      "2021-01-05"
+    ],
+    "target_date": "2021-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00003",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-04",
+      "2021-01-05",
+      "2021-01-06"
+    ],
+    "target_date": "2021-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00004",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-05",
+      "2021-01-06",
+      "2021-01-07"
+    ],
+    "target_date": "2021-01-08",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00005",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-06",
+      "2021-01-07",
+      "2021-01-08"
+    ],
+    "target_date": "2021-01-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00006",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-07",
+      "2021-01-08",
+      "2021-01-09"
+    ],
+    "target_date": "2021-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00007",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-08",
+      "2021-01-09",
+      "2021-01-10"
+    ],
+    "target_date": "2021-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00008",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-09",
+      "2021-01-10",
+      "2021-01-11"
+    ],
+    "target_date": "2021-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00009",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-10",
+      "2021-01-11",
+      "2021-01-12"
+    ],
+    "target_date": "2021-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00010",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-11",
+      "2021-01-12",
+      "2021-01-13"
+    ],
+    "target_date": "2021-01-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00011",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-12",
+      "2021-01-13",
+      "2021-01-14"
+    ],
+    "target_date": "2021-01-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00012",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-13",
+      "2021-01-14",
+      "2021-01-15"
+    ],
+    "target_date": "2021-01-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00013",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-14",
+      "2021-01-15",
+      "2021-01-16"
+    ],
+    "target_date": "2021-01-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00014",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-15",
+      "2021-01-16",
+      "2021-01-17"
+    ],
+    "target_date": "2021-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00015",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-16",
+      "2021-01-17",
+      "2021-01-18"
+    ],
+    "target_date": "2021-01-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00016",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-17",
+      "2021-01-18",
+      "2021-01-19"
+    ],
+    "target_date": "2021-01-20",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00017",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-18",
+      "2021-01-19",
+      "2021-01-20"
+    ],
+    "target_date": "2021-01-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00018",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-19",
+      "2021-01-20",
+      "2021-01-21"
+    ],
+    "target_date": "2021-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00019",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-20",
+      "2021-01-21",
+      "2021-01-22"
+    ],
+    "target_date": "2021-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00020",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-21",
+      "2021-01-22",
+      "2021-01-23"
+    ],
+    "target_date": "2021-01-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00021",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-22",
+      "2021-01-23",
+      "2021-01-24"
+    ],
+    "target_date": "2021-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00022",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-23",
+      "2021-01-24",
+      "2021-01-25"
+    ],
+    "target_date": "2021-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00023",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-24",
+      "2021-01-25",
+      "2021-01-26"
+    ],
+    "target_date": "2021-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00024",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-25",
+      "2021-01-26",
+      "2021-01-27"
+    ],
+    "target_date": "2021-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00025",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-26",
+      "2021-01-27",
+      "2021-01-28"
+    ],
+    "target_date": "2021-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00026",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-27",
+      "2021-01-28",
+      "2021-01-29"
+    ],
+    "target_date": "2021-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00027",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-28",
+      "2021-01-29",
+      "2021-01-30"
+    ],
+    "target_date": "2021-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00028",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-29",
+      "2021-01-30",
+      "2021-01-31"
+    ],
+    "target_date": "2021-02-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00029",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-30",
+      "2021-01-31",
+      "2021-02-01"
+    ],
+    "target_date": "2021-02-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 22,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00030",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-01-31",
+      "2021-02-01",
+      "2021-02-02"
+    ],
+    "target_date": "2021-02-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 27,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00031",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-01",
+      "2021-02-02",
+      "2021-02-03"
+    ],
+    "target_date": "2021-02-04",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 28,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00032",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-02",
+      "2021-02-03",
+      "2021-02-04"
+    ],
+    "target_date": "2021-02-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00033",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-03",
+      "2021-02-04",
+      "2021-02-05"
+    ],
+    "target_date": "2021-02-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00034",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-04",
+      "2021-02-05",
+      "2021-02-06"
+    ],
+    "target_date": "2021-02-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00035",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-05",
+      "2021-02-06",
+      "2021-02-07"
+    ],
+    "target_date": "2021-02-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00036",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-06",
+      "2021-02-07",
+      "2021-02-08"
+    ],
+    "target_date": "2021-02-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00037",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-07",
+      "2021-02-08",
+      "2021-02-09"
+    ],
+    "target_date": "2021-02-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00038",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-08",
+      "2021-02-09",
+      "2021-02-10"
+    ],
+    "target_date": "2021-02-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00039",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-09",
+      "2021-02-10",
+      "2021-02-11"
+    ],
+    "target_date": "2021-02-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 18,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00040",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-10",
+      "2021-02-11",
+      "2021-02-12"
+    ],
+    "target_date": "2021-02-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00041",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-11",
+      "2021-02-12",
+      "2021-02-13"
+    ],
+    "target_date": "2021-02-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 22,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00042",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-12",
+      "2021-02-13",
+      "2021-02-14"
+    ],
+    "target_date": "2021-02-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00043",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-13",
+      "2021-02-14",
+      "2021-02-15"
+    ],
+    "target_date": "2021-02-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00044",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-14",
+      "2021-02-15",
+      "2021-02-16"
+    ],
+    "target_date": "2021-02-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00045",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-15",
+      "2021-02-16",
+      "2021-02-17"
+    ],
+    "target_date": "2021-02-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 34,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00046",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-16",
+      "2021-02-17",
+      "2021-02-18"
+    ],
+    "target_date": "2021-02-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 29,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00047",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-17",
+      "2021-02-18",
+      "2021-02-19"
+    ],
+    "target_date": "2021-02-20",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00048",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-18",
+      "2021-02-19",
+      "2021-02-20"
+    ],
+    "target_date": "2021-02-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00049",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-19",
+      "2021-02-20",
+      "2021-02-21"
+    ],
+    "target_date": "2021-02-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00050",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-20",
+      "2021-02-21",
+      "2021-02-22"
+    ],
+    "target_date": "2021-02-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00051",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-21",
+      "2021-02-22",
+      "2021-02-23"
+    ],
+    "target_date": "2021-02-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 26,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00052",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-22",
+      "2021-02-23",
+      "2021-02-24"
+    ],
+    "target_date": "2021-02-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 34,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00053",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-23",
+      "2021-02-24",
+      "2021-02-25"
+    ],
+    "target_date": "2021-02-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 38,
+    "n_positive_target_cells": 23,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00054",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-24",
+      "2021-02-25",
+      "2021-02-26"
+    ],
+    "target_date": "2021-02-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 54,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00055",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-25",
+      "2021-02-26",
+      "2021-02-27"
+    ],
+    "target_date": "2021-02-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 47,
+    "n_positive_target_cells": 34,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00056",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-26",
+      "2021-02-27",
+      "2021-02-28"
+    ],
+    "target_date": "2021-03-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 62,
+    "n_positive_target_cells": 21,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00057",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-27",
+      "2021-02-28",
+      "2021-03-01"
+    ],
+    "target_date": "2021-03-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 13,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00058",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-02-28",
+      "2021-03-01",
+      "2021-03-02"
+    ],
+    "target_date": "2021-03-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 68,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00059",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-01",
+      "2021-03-02",
+      "2021-03-03"
+    ],
+    "target_date": "2021-03-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 46,
+    "n_positive_target_cells": 22,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00060",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-02",
+      "2021-03-03",
+      "2021-03-04"
+    ],
+    "target_date": "2021-03-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 47,
+    "n_positive_target_cells": 38,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00061",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-03",
+      "2021-03-04",
+      "2021-03-05"
+    ],
+    "target_date": "2021-03-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 72,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00062",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-04",
+      "2021-03-05",
+      "2021-03-06"
+    ],
+    "target_date": "2021-03-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 79,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00063",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-05",
+      "2021-03-06",
+      "2021-03-07"
+    ],
+    "target_date": "2021-03-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00064",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-06",
+      "2021-03-07",
+      "2021-03-08"
+    ],
+    "target_date": "2021-03-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00065",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-07",
+      "2021-03-08",
+      "2021-03-09"
+    ],
+    "target_date": "2021-03-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 16,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00066",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-08",
+      "2021-03-09",
+      "2021-03-10"
+    ],
+    "target_date": "2021-03-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 16,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00067",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-09",
+      "2021-03-10",
+      "2021-03-11"
+    ],
+    "target_date": "2021-03-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 38,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00068",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-10",
+      "2021-03-11",
+      "2021-03-12"
+    ],
+    "target_date": "2021-03-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 32,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00069",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-11",
+      "2021-03-12",
+      "2021-03-13"
+    ],
+    "target_date": "2021-03-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 27,
+    "n_positive_target_cells": 21,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00070",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-12",
+      "2021-03-13",
+      "2021-03-14"
+    ],
+    "target_date": "2021-03-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 32,
+    "n_positive_target_cells": 20,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00071",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-13",
+      "2021-03-14",
+      "2021-03-15"
+    ],
+    "target_date": "2021-03-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 52,
+    "n_positive_target_cells": 29,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00072",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-14",
+      "2021-03-15",
+      "2021-03-16"
+    ],
+    "target_date": "2021-03-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 70,
+    "n_positive_target_cells": 22,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00073",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-15",
+      "2021-03-16",
+      "2021-03-17"
+    ],
+    "target_date": "2021-03-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 71,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00074",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-16",
+      "2021-03-17",
+      "2021-03-18"
+    ],
+    "target_date": "2021-03-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 63,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00075",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-17",
+      "2021-03-18",
+      "2021-03-19"
+    ],
+    "target_date": "2021-03-20",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 53,
+    "n_positive_target_cells": 26,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00076",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-18",
+      "2021-03-19",
+      "2021-03-20"
+    ],
+    "target_date": "2021-03-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 57,
+    "n_positive_target_cells": 27,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00077",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-19",
+      "2021-03-20",
+      "2021-03-21"
+    ],
+    "target_date": "2021-03-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 72,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00078",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-20",
+      "2021-03-21",
+      "2021-03-22"
+    ],
+    "target_date": "2021-03-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 65,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00079",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-21",
+      "2021-03-22",
+      "2021-03-23"
+    ],
+    "target_date": "2021-03-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 54,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00080",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-22",
+      "2021-03-23",
+      "2021-03-24"
+    ],
+    "target_date": "2021-03-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 20,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00081",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-23",
+      "2021-03-24",
+      "2021-03-25"
+    ],
+    "target_date": "2021-03-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 50,
+    "n_positive_target_cells": 22,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00082",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-24",
+      "2021-03-25",
+      "2021-03-26"
+    ],
+    "target_date": "2021-03-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 57,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00083",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-25",
+      "2021-03-26",
+      "2021-03-27"
+    ],
+    "target_date": "2021-03-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00084",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-26",
+      "2021-03-27",
+      "2021-03-28"
+    ],
+    "target_date": "2021-03-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 49,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00085",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-27",
+      "2021-03-28",
+      "2021-03-29"
+    ],
+    "target_date": "2021-03-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 45,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00086",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-28",
+      "2021-03-29",
+      "2021-03-30"
+    ],
+    "target_date": "2021-03-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 46,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00087",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-29",
+      "2021-03-30",
+      "2021-03-31"
+    ],
+    "target_date": "2021-04-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 55,
+    "n_positive_target_cells": 25,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00088",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-30",
+      "2021-03-31",
+      "2021-04-01"
+    ],
+    "target_date": "2021-04-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 62,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00089",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-03-31",
+      "2021-04-01",
+      "2021-04-02"
+    ],
+    "target_date": "2021-04-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 62,
+    "n_positive_target_cells": 14,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00090",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-01",
+      "2021-04-02",
+      "2021-04-03"
+    ],
+    "target_date": "2021-04-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 58,
+    "n_positive_target_cells": 20,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00091",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-02",
+      "2021-04-03",
+      "2021-04-04"
+    ],
+    "target_date": "2021-04-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 53,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00092",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-03",
+      "2021-04-04",
+      "2021-04-05"
+    ],
+    "target_date": "2021-04-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 43,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00093",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-04",
+      "2021-04-05",
+      "2021-04-06"
+    ],
+    "target_date": "2021-04-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 41,
+    "n_positive_target_cells": 14,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00094",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-05",
+      "2021-04-06",
+      "2021-04-07"
+    ],
+    "target_date": "2021-04-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 35,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00095",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-06",
+      "2021-04-07",
+      "2021-04-08"
+    ],
+    "target_date": "2021-04-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 45,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00096",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-07",
+      "2021-04-08",
+      "2021-04-09"
+    ],
+    "target_date": "2021-04-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 52,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00097",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-08",
+      "2021-04-09",
+      "2021-04-10"
+    ],
+    "target_date": "2021-04-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 56,
+    "n_positive_target_cells": 22,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00098",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-09",
+      "2021-04-10",
+      "2021-04-11"
+    ],
+    "target_date": "2021-04-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 59,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00099",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-10",
+      "2021-04-11",
+      "2021-04-12"
+    ],
+    "target_date": "2021-04-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 58,
+    "n_positive_target_cells": 21,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00100",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-11",
+      "2021-04-12",
+      "2021-04-13"
+    ],
+    "target_date": "2021-04-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 61,
+    "n_positive_target_cells": 20,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00101",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-12",
+      "2021-04-13",
+      "2021-04-14"
+    ],
+    "target_date": "2021-04-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 59,
+    "n_positive_target_cells": 16,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00102",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-13",
+      "2021-04-14",
+      "2021-04-15"
+    ],
+    "target_date": "2021-04-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 57,
+    "n_positive_target_cells": 24,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00103",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-14",
+      "2021-04-15",
+      "2021-04-16"
+    ],
+    "target_date": "2021-04-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 19,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00104",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-15",
+      "2021-04-16",
+      "2021-04-17"
+    ],
+    "target_date": "2021-04-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 59,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00105",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-16",
+      "2021-04-17",
+      "2021-04-18"
+    ],
+    "target_date": "2021-04-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 54,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00106",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-17",
+      "2021-04-18",
+      "2021-04-19"
+    ],
+    "target_date": "2021-04-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00107",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-18",
+      "2021-04-19",
+      "2021-04-20"
+    ],
+    "target_date": "2021-04-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00108",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-19",
+      "2021-04-20",
+      "2021-04-21"
+    ],
+    "target_date": "2021-04-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 13,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00109",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-20",
+      "2021-04-21",
+      "2021-04-22"
+    ],
+    "target_date": "2021-04-23",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00110",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-21",
+      "2021-04-22",
+      "2021-04-23"
+    ],
+    "target_date": "2021-04-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00111",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-22",
+      "2021-04-23",
+      "2021-04-24"
+    ],
+    "target_date": "2021-04-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00112",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-23",
+      "2021-04-24",
+      "2021-04-25"
+    ],
+    "target_date": "2021-04-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 12,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00113",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-24",
+      "2021-04-25",
+      "2021-04-26"
+    ],
+    "target_date": "2021-04-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00114",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-25",
+      "2021-04-26",
+      "2021-04-27"
+    ],
+    "target_date": "2021-04-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 35,
+    "n_positive_target_cells": 23,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00115",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-26",
+      "2021-04-27",
+      "2021-04-28"
+    ],
+    "target_date": "2021-04-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 50,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00116",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-27",
+      "2021-04-28",
+      "2021-04-29"
+    ],
+    "target_date": "2021-04-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00117",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-28",
+      "2021-04-29",
+      "2021-04-30"
+    ],
+    "target_date": "2021-05-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 32,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00118",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-29",
+      "2021-04-30",
+      "2021-05-01"
+    ],
+    "target_date": "2021-05-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 10,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00119",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-04-30",
+      "2021-05-01",
+      "2021-05-02"
+    ],
+    "target_date": "2021-05-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00120",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-01",
+      "2021-05-02",
+      "2021-05-03"
+    ],
+    "target_date": "2021-05-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00121",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-02",
+      "2021-05-03",
+      "2021-05-04"
+    ],
+    "target_date": "2021-05-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00122",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-03",
+      "2021-05-04",
+      "2021-05-05"
+    ],
+    "target_date": "2021-05-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 16,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00123",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-04",
+      "2021-05-05",
+      "2021-05-06"
+    ],
+    "target_date": "2021-05-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00124",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-05",
+      "2021-05-06",
+      "2021-05-07"
+    ],
+    "target_date": "2021-05-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00125",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-06",
+      "2021-05-07",
+      "2021-05-08"
+    ],
+    "target_date": "2021-05-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00126",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-07",
+      "2021-05-08",
+      "2021-05-09"
+    ],
+    "target_date": "2021-05-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 16,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00127",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-08",
+      "2021-05-09",
+      "2021-05-10"
+    ],
+    "target_date": "2021-05-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00128",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-09",
+      "2021-05-10",
+      "2021-05-11"
+    ],
+    "target_date": "2021-05-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00129",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-10",
+      "2021-05-11",
+      "2021-05-12"
+    ],
+    "target_date": "2021-05-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00130",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-11",
+      "2021-05-12",
+      "2021-05-13"
+    ],
+    "target_date": "2021-05-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00131",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-12",
+      "2021-05-13",
+      "2021-05-14"
+    ],
+    "target_date": "2021-05-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00132",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-13",
+      "2021-05-14",
+      "2021-05-15"
+    ],
+    "target_date": "2021-05-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00133",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-14",
+      "2021-05-15",
+      "2021-05-16"
+    ],
+    "target_date": "2021-05-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00134",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-15",
+      "2021-05-16",
+      "2021-05-17"
+    ],
+    "target_date": "2021-05-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00135",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-16",
+      "2021-05-17",
+      "2021-05-18"
+    ],
+    "target_date": "2021-05-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00136",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-17",
+      "2021-05-18",
+      "2021-05-19"
+    ],
+    "target_date": "2021-05-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00137",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-18",
+      "2021-05-19",
+      "2021-05-20"
+    ],
+    "target_date": "2021-05-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00138",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-19",
+      "2021-05-20",
+      "2021-05-21"
+    ],
+    "target_date": "2021-05-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00139",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-20",
+      "2021-05-21",
+      "2021-05-22"
+    ],
+    "target_date": "2021-05-23",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00140",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-21",
+      "2021-05-22",
+      "2021-05-23"
+    ],
+    "target_date": "2021-05-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00141",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-22",
+      "2021-05-23",
+      "2021-05-24"
+    ],
+    "target_date": "2021-05-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00142",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-23",
+      "2021-05-24",
+      "2021-05-25"
+    ],
+    "target_date": "2021-05-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00143",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-24",
+      "2021-05-25",
+      "2021-05-26"
+    ],
+    "target_date": "2021-05-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00144",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-25",
+      "2021-05-26",
+      "2021-05-27"
+    ],
+    "target_date": "2021-05-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00145",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-26",
+      "2021-05-27",
+      "2021-05-28"
+    ],
+    "target_date": "2021-05-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00146",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-27",
+      "2021-05-28",
+      "2021-05-29"
+    ],
+    "target_date": "2021-05-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00147",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-28",
+      "2021-05-29",
+      "2021-05-30"
+    ],
+    "target_date": "2021-05-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00148",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-29",
+      "2021-05-30",
+      "2021-05-31"
+    ],
+    "target_date": "2021-06-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00149",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-30",
+      "2021-05-31",
+      "2021-06-01"
+    ],
+    "target_date": "2021-06-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00150",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-05-31",
+      "2021-06-01",
+      "2021-06-02"
+    ],
+    "target_date": "2021-06-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00151",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-01",
+      "2021-06-02",
+      "2021-06-03"
+    ],
+    "target_date": "2021-06-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00152",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-02",
+      "2021-06-03",
+      "2021-06-04"
+    ],
+    "target_date": "2021-06-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00153",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-03",
+      "2021-06-04",
+      "2021-06-05"
+    ],
+    "target_date": "2021-06-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00154",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-04",
+      "2021-06-05",
+      "2021-06-06"
+    ],
+    "target_date": "2021-06-07",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00155",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-05",
+      "2021-06-06",
+      "2021-06-07"
+    ],
+    "target_date": "2021-06-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00156",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-06",
+      "2021-06-07",
+      "2021-06-08"
+    ],
+    "target_date": "2021-06-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00157",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-07",
+      "2021-06-08",
+      "2021-06-09"
+    ],
+    "target_date": "2021-06-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00158",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-08",
+      "2021-06-09",
+      "2021-06-10"
+    ],
+    "target_date": "2021-06-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00159",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-09",
+      "2021-06-10",
+      "2021-06-11"
+    ],
+    "target_date": "2021-06-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00160",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-10",
+      "2021-06-11",
+      "2021-06-12"
+    ],
+    "target_date": "2021-06-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00161",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-11",
+      "2021-06-12",
+      "2021-06-13"
+    ],
+    "target_date": "2021-06-14",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00162",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-12",
+      "2021-06-13",
+      "2021-06-14"
+    ],
+    "target_date": "2021-06-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00163",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-13",
+      "2021-06-14",
+      "2021-06-15"
+    ],
+    "target_date": "2021-06-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00164",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-14",
+      "2021-06-15",
+      "2021-06-16"
+    ],
+    "target_date": "2021-06-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00165",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-15",
+      "2021-06-16",
+      "2021-06-17"
+    ],
+    "target_date": "2021-06-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00166",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-16",
+      "2021-06-17",
+      "2021-06-18"
+    ],
+    "target_date": "2021-06-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00167",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-17",
+      "2021-06-18",
+      "2021-06-19"
+    ],
+    "target_date": "2021-06-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00168",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-18",
+      "2021-06-19",
+      "2021-06-20"
+    ],
+    "target_date": "2021-06-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00169",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-19",
+      "2021-06-20",
+      "2021-06-21"
+    ],
+    "target_date": "2021-06-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00170",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-20",
+      "2021-06-21",
+      "2021-06-22"
+    ],
+    "target_date": "2021-06-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00171",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-21",
+      "2021-06-22",
+      "2021-06-23"
+    ],
+    "target_date": "2021-06-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00172",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-22",
+      "2021-06-23",
+      "2021-06-24"
+    ],
+    "target_date": "2021-06-25",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00173",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-23",
+      "2021-06-24",
+      "2021-06-25"
+    ],
+    "target_date": "2021-06-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00174",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-24",
+      "2021-06-25",
+      "2021-06-26"
+    ],
+    "target_date": "2021-06-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00175",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-25",
+      "2021-06-26",
+      "2021-06-27"
+    ],
+    "target_date": "2021-06-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00176",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-26",
+      "2021-06-27",
+      "2021-06-28"
+    ],
+    "target_date": "2021-06-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00177",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-27",
+      "2021-06-28",
+      "2021-06-29"
+    ],
+    "target_date": "2021-06-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00178",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-28",
+      "2021-06-29",
+      "2021-06-30"
+    ],
+    "target_date": "2021-07-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00179",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-29",
+      "2021-06-30",
+      "2021-07-01"
+    ],
+    "target_date": "2021-07-02",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00180",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-06-30",
+      "2021-07-01",
+      "2021-07-02"
+    ],
+    "target_date": "2021-07-03",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00181",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-01",
+      "2021-07-02",
+      "2021-07-03"
+    ],
+    "target_date": "2021-07-04",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00182",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-02",
+      "2021-07-03",
+      "2021-07-04"
+    ],
+    "target_date": "2021-07-05",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00183",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-03",
+      "2021-07-04",
+      "2021-07-05"
+    ],
+    "target_date": "2021-07-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00184",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-04",
+      "2021-07-05",
+      "2021-07-06"
+    ],
+    "target_date": "2021-07-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00185",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-05",
+      "2021-07-06",
+      "2021-07-07"
+    ],
+    "target_date": "2021-07-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00186",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-06",
+      "2021-07-07",
+      "2021-07-08"
+    ],
+    "target_date": "2021-07-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00187",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-07",
+      "2021-07-08",
+      "2021-07-09"
+    ],
+    "target_date": "2021-07-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00188",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-08",
+      "2021-07-09",
+      "2021-07-10"
+    ],
+    "target_date": "2021-07-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00189",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-09",
+      "2021-07-10",
+      "2021-07-11"
+    ],
+    "target_date": "2021-07-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00190",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-10",
+      "2021-07-11",
+      "2021-07-12"
+    ],
+    "target_date": "2021-07-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00191",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-11",
+      "2021-07-12",
+      "2021-07-13"
+    ],
+    "target_date": "2021-07-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00192",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-12",
+      "2021-07-13",
+      "2021-07-14"
+    ],
+    "target_date": "2021-07-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00193",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-13",
+      "2021-07-14",
+      "2021-07-15"
+    ],
+    "target_date": "2021-07-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00194",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-14",
+      "2021-07-15",
+      "2021-07-16"
+    ],
+    "target_date": "2021-07-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00195",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-15",
+      "2021-07-16",
+      "2021-07-17"
+    ],
+    "target_date": "2021-07-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00196",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-16",
+      "2021-07-17",
+      "2021-07-18"
+    ],
+    "target_date": "2021-07-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00197",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-17",
+      "2021-07-18",
+      "2021-07-19"
+    ],
+    "target_date": "2021-07-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00198",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-18",
+      "2021-07-19",
+      "2021-07-20"
+    ],
+    "target_date": "2021-07-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00199",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-19",
+      "2021-07-20",
+      "2021-07-21"
+    ],
+    "target_date": "2021-07-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00200",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-20",
+      "2021-07-21",
+      "2021-07-22"
+    ],
+    "target_date": "2021-07-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00201",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-21",
+      "2021-07-22",
+      "2021-07-23"
+    ],
+    "target_date": "2021-07-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00202",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-22",
+      "2021-07-23",
+      "2021-07-24"
+    ],
+    "target_date": "2021-07-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00203",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-23",
+      "2021-07-24",
+      "2021-07-25"
+    ],
+    "target_date": "2021-07-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00204",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-24",
+      "2021-07-25",
+      "2021-07-26"
+    ],
+    "target_date": "2021-07-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00205",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-25",
+      "2021-07-26",
+      "2021-07-27"
+    ],
+    "target_date": "2021-07-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00206",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-26",
+      "2021-07-27",
+      "2021-07-28"
+    ],
+    "target_date": "2021-07-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00207",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-27",
+      "2021-07-28",
+      "2021-07-29"
+    ],
+    "target_date": "2021-07-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00208",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-28",
+      "2021-07-29",
+      "2021-07-30"
+    ],
+    "target_date": "2021-07-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00209",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-29",
+      "2021-07-30",
+      "2021-07-31"
+    ],
+    "target_date": "2021-08-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00210",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-30",
+      "2021-07-31",
+      "2021-08-01"
+    ],
+    "target_date": "2021-08-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00211",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-07-31",
+      "2021-08-01",
+      "2021-08-02"
+    ],
+    "target_date": "2021-08-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00212",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-01",
+      "2021-08-02",
+      "2021-08-03"
+    ],
+    "target_date": "2021-08-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00213",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-02",
+      "2021-08-03",
+      "2021-08-04"
+    ],
+    "target_date": "2021-08-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00214",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-03",
+      "2021-08-04",
+      "2021-08-05"
+    ],
+    "target_date": "2021-08-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00215",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-04",
+      "2021-08-05",
+      "2021-08-06"
+    ],
+    "target_date": "2021-08-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00216",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-05",
+      "2021-08-06",
+      "2021-08-07"
+    ],
+    "target_date": "2021-08-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00217",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-06",
+      "2021-08-07",
+      "2021-08-08"
+    ],
+    "target_date": "2021-08-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00218",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-07",
+      "2021-08-08",
+      "2021-08-09"
+    ],
+    "target_date": "2021-08-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00219",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-08",
+      "2021-08-09",
+      "2021-08-10"
+    ],
+    "target_date": "2021-08-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00220",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-09",
+      "2021-08-10",
+      "2021-08-11"
+    ],
+    "target_date": "2021-08-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00221",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-10",
+      "2021-08-11",
+      "2021-08-12"
+    ],
+    "target_date": "2021-08-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00222",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-11",
+      "2021-08-12",
+      "2021-08-13"
+    ],
+    "target_date": "2021-08-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00223",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-12",
+      "2021-08-13",
+      "2021-08-14"
+    ],
+    "target_date": "2021-08-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00224",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-13",
+      "2021-08-14",
+      "2021-08-15"
+    ],
+    "target_date": "2021-08-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00225",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-14",
+      "2021-08-15",
+      "2021-08-16"
+    ],
+    "target_date": "2021-08-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00226",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-15",
+      "2021-08-16",
+      "2021-08-17"
+    ],
+    "target_date": "2021-08-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00227",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-16",
+      "2021-08-17",
+      "2021-08-18"
+    ],
+    "target_date": "2021-08-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00228",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-17",
+      "2021-08-18",
+      "2021-08-19"
+    ],
+    "target_date": "2021-08-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00229",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-18",
+      "2021-08-19",
+      "2021-08-20"
+    ],
+    "target_date": "2021-08-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00230",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-19",
+      "2021-08-20",
+      "2021-08-21"
+    ],
+    "target_date": "2021-08-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00231",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-20",
+      "2021-08-21",
+      "2021-08-22"
+    ],
+    "target_date": "2021-08-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00232",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-21",
+      "2021-08-22",
+      "2021-08-23"
+    ],
+    "target_date": "2021-08-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00233",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-22",
+      "2021-08-23",
+      "2021-08-24"
+    ],
+    "target_date": "2021-08-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00234",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-23",
+      "2021-08-24",
+      "2021-08-25"
+    ],
+    "target_date": "2021-08-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00235",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-24",
+      "2021-08-25",
+      "2021-08-26"
+    ],
+    "target_date": "2021-08-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00236",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-25",
+      "2021-08-26",
+      "2021-08-27"
+    ],
+    "target_date": "2021-08-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00237",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-26",
+      "2021-08-27",
+      "2021-08-28"
+    ],
+    "target_date": "2021-08-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00238",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-27",
+      "2021-08-28",
+      "2021-08-29"
+    ],
+    "target_date": "2021-08-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00239",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-28",
+      "2021-08-29",
+      "2021-08-30"
+    ],
+    "target_date": "2021-08-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00240",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-29",
+      "2021-08-30",
+      "2021-08-31"
+    ],
+    "target_date": "2021-09-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00241",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-30",
+      "2021-08-31",
+      "2021-09-01"
+    ],
+    "target_date": "2021-09-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00242",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-08-31",
+      "2021-09-01",
+      "2021-09-02"
+    ],
+    "target_date": "2021-09-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00243",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-01",
+      "2021-09-02",
+      "2021-09-03"
+    ],
+    "target_date": "2021-09-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00244",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-02",
+      "2021-09-03",
+      "2021-09-04"
+    ],
+    "target_date": "2021-09-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00245",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-03",
+      "2021-09-04",
+      "2021-09-05"
+    ],
+    "target_date": "2021-09-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00246",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-04",
+      "2021-09-05",
+      "2021-09-06"
+    ],
+    "target_date": "2021-09-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00247",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-05",
+      "2021-09-06",
+      "2021-09-07"
+    ],
+    "target_date": "2021-09-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00248",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-06",
+      "2021-09-07",
+      "2021-09-08"
+    ],
+    "target_date": "2021-09-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00249",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-07",
+      "2021-09-08",
+      "2021-09-09"
+    ],
+    "target_date": "2021-09-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00250",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-08",
+      "2021-09-09",
+      "2021-09-10"
+    ],
+    "target_date": "2021-09-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00251",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-09",
+      "2021-09-10",
+      "2021-09-11"
+    ],
+    "target_date": "2021-09-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00252",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-10",
+      "2021-09-11",
+      "2021-09-12"
+    ],
+    "target_date": "2021-09-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00253",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-11",
+      "2021-09-12",
+      "2021-09-13"
+    ],
+    "target_date": "2021-09-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00254",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-12",
+      "2021-09-13",
+      "2021-09-14"
+    ],
+    "target_date": "2021-09-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00255",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-13",
+      "2021-09-14",
+      "2021-09-15"
+    ],
+    "target_date": "2021-09-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00256",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-14",
+      "2021-09-15",
+      "2021-09-16"
+    ],
+    "target_date": "2021-09-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00257",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-15",
+      "2021-09-16",
+      "2021-09-17"
+    ],
+    "target_date": "2021-09-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00258",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-16",
+      "2021-09-17",
+      "2021-09-18"
+    ],
+    "target_date": "2021-09-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00259",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-17",
+      "2021-09-18",
+      "2021-09-19"
+    ],
+    "target_date": "2021-09-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00260",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-18",
+      "2021-09-19",
+      "2021-09-20"
+    ],
+    "target_date": "2021-09-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00261",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-19",
+      "2021-09-20",
+      "2021-09-21"
+    ],
+    "target_date": "2021-09-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00262",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-20",
+      "2021-09-21",
+      "2021-09-22"
+    ],
+    "target_date": "2021-09-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00263",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-21",
+      "2021-09-22",
+      "2021-09-23"
+    ],
+    "target_date": "2021-09-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00264",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-22",
+      "2021-09-23",
+      "2021-09-24"
+    ],
+    "target_date": "2021-09-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00265",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-23",
+      "2021-09-24",
+      "2021-09-25"
+    ],
+    "target_date": "2021-09-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00266",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-24",
+      "2021-09-25",
+      "2021-09-26"
+    ],
+    "target_date": "2021-09-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00267",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-25",
+      "2021-09-26",
+      "2021-09-27"
+    ],
+    "target_date": "2021-09-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00268",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-26",
+      "2021-09-27",
+      "2021-09-28"
+    ],
+    "target_date": "2021-09-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00269",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-27",
+      "2021-09-28",
+      "2021-09-29"
+    ],
+    "target_date": "2021-09-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00270",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-28",
+      "2021-09-29",
+      "2021-09-30"
+    ],
+    "target_date": "2021-10-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00271",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-29",
+      "2021-09-30",
+      "2021-10-01"
+    ],
+    "target_date": "2021-10-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00272",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-09-30",
+      "2021-10-01",
+      "2021-10-02"
+    ],
+    "target_date": "2021-10-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00273",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-01",
+      "2021-10-02",
+      "2021-10-03"
+    ],
+    "target_date": "2021-10-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00274",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-02",
+      "2021-10-03",
+      "2021-10-04"
+    ],
+    "target_date": "2021-10-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00275",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-03",
+      "2021-10-04",
+      "2021-10-05"
+    ],
+    "target_date": "2021-10-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00276",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-04",
+      "2021-10-05",
+      "2021-10-06"
+    ],
+    "target_date": "2021-10-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00277",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-05",
+      "2021-10-06",
+      "2021-10-07"
+    ],
+    "target_date": "2021-10-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00278",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-06",
+      "2021-10-07",
+      "2021-10-08"
+    ],
+    "target_date": "2021-10-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00279",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-07",
+      "2021-10-08",
+      "2021-10-09"
+    ],
+    "target_date": "2021-10-10",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00280",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-08",
+      "2021-10-09",
+      "2021-10-10"
+    ],
+    "target_date": "2021-10-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00281",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-09",
+      "2021-10-10",
+      "2021-10-11"
+    ],
+    "target_date": "2021-10-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00282",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-10",
+      "2021-10-11",
+      "2021-10-12"
+    ],
+    "target_date": "2021-10-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00283",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-11",
+      "2021-10-12",
+      "2021-10-13"
+    ],
+    "target_date": "2021-10-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00284",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-12",
+      "2021-10-13",
+      "2021-10-14"
+    ],
+    "target_date": "2021-10-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00285",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-13",
+      "2021-10-14",
+      "2021-10-15"
+    ],
+    "target_date": "2021-10-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00286",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-14",
+      "2021-10-15",
+      "2021-10-16"
+    ],
+    "target_date": "2021-10-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00287",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-15",
+      "2021-10-16",
+      "2021-10-17"
+    ],
+    "target_date": "2021-10-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00288",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-16",
+      "2021-10-17",
+      "2021-10-18"
+    ],
+    "target_date": "2021-10-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00289",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-17",
+      "2021-10-18",
+      "2021-10-19"
+    ],
+    "target_date": "2021-10-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00290",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-18",
+      "2021-10-19",
+      "2021-10-20"
+    ],
+    "target_date": "2021-10-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00291",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-19",
+      "2021-10-20",
+      "2021-10-21"
+    ],
+    "target_date": "2021-10-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00292",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-20",
+      "2021-10-21",
+      "2021-10-22"
+    ],
+    "target_date": "2021-10-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00293",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-21",
+      "2021-10-22",
+      "2021-10-23"
+    ],
+    "target_date": "2021-10-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00294",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-22",
+      "2021-10-23",
+      "2021-10-24"
+    ],
+    "target_date": "2021-10-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00295",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-23",
+      "2021-10-24",
+      "2021-10-25"
+    ],
+    "target_date": "2021-10-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00296",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-24",
+      "2021-10-25",
+      "2021-10-26"
+    ],
+    "target_date": "2021-10-27",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00297",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-25",
+      "2021-10-26",
+      "2021-10-27"
+    ],
+    "target_date": "2021-10-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00298",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-26",
+      "2021-10-27",
+      "2021-10-28"
+    ],
+    "target_date": "2021-10-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00299",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-27",
+      "2021-10-28",
+      "2021-10-29"
+    ],
+    "target_date": "2021-10-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00300",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-28",
+      "2021-10-29",
+      "2021-10-30"
+    ],
+    "target_date": "2021-10-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00301",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-29",
+      "2021-10-30",
+      "2021-10-31"
+    ],
+    "target_date": "2021-11-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00302",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-30",
+      "2021-10-31",
+      "2021-11-01"
+    ],
+    "target_date": "2021-11-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 13,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00303",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-10-31",
+      "2021-11-01",
+      "2021-11-02"
+    ],
+    "target_date": "2021-11-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00304",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-01",
+      "2021-11-02",
+      "2021-11-03"
+    ],
+    "target_date": "2021-11-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00305",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-02",
+      "2021-11-03",
+      "2021-11-04"
+    ],
+    "target_date": "2021-11-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00306",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-03",
+      "2021-11-04",
+      "2021-11-05"
+    ],
+    "target_date": "2021-11-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00307",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-04",
+      "2021-11-05",
+      "2021-11-06"
+    ],
+    "target_date": "2021-11-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00308",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-05",
+      "2021-11-06",
+      "2021-11-07"
+    ],
+    "target_date": "2021-11-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00309",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-06",
+      "2021-11-07",
+      "2021-11-08"
+    ],
+    "target_date": "2021-11-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00310",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-07",
+      "2021-11-08",
+      "2021-11-09"
+    ],
+    "target_date": "2021-11-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00311",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-08",
+      "2021-11-09",
+      "2021-11-10"
+    ],
+    "target_date": "2021-11-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00312",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-09",
+      "2021-11-10",
+      "2021-11-11"
+    ],
+    "target_date": "2021-11-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00313",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-10",
+      "2021-11-11",
+      "2021-11-12"
+    ],
+    "target_date": "2021-11-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00314",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-11",
+      "2021-11-12",
+      "2021-11-13"
+    ],
+    "target_date": "2021-11-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00315",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-12",
+      "2021-11-13",
+      "2021-11-14"
+    ],
+    "target_date": "2021-11-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00316",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-13",
+      "2021-11-14",
+      "2021-11-15"
+    ],
+    "target_date": "2021-11-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00317",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-14",
+      "2021-11-15",
+      "2021-11-16"
+    ],
+    "target_date": "2021-11-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00318",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-15",
+      "2021-11-16",
+      "2021-11-17"
+    ],
+    "target_date": "2021-11-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00319",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-16",
+      "2021-11-17",
+      "2021-11-18"
+    ],
+    "target_date": "2021-11-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00320",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-17",
+      "2021-11-18",
+      "2021-11-19"
+    ],
+    "target_date": "2021-11-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00321",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-18",
+      "2021-11-19",
+      "2021-11-20"
+    ],
+    "target_date": "2021-11-21",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00322",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-19",
+      "2021-11-20",
+      "2021-11-21"
+    ],
+    "target_date": "2021-11-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00323",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-20",
+      "2021-11-21",
+      "2021-11-22"
+    ],
+    "target_date": "2021-11-23",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00324",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-21",
+      "2021-11-22",
+      "2021-11-23"
+    ],
+    "target_date": "2021-11-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00325",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-22",
+      "2021-11-23",
+      "2021-11-24"
+    ],
+    "target_date": "2021-11-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00326",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-23",
+      "2021-11-24",
+      "2021-11-25"
+    ],
+    "target_date": "2021-11-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00327",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-24",
+      "2021-11-25",
+      "2021-11-26"
+    ],
+    "target_date": "2021-11-27",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00328",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-25",
+      "2021-11-26",
+      "2021-11-27"
+    ],
+    "target_date": "2021-11-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00329",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-26",
+      "2021-11-27",
+      "2021-11-28"
+    ],
+    "target_date": "2021-11-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00330",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-27",
+      "2021-11-28",
+      "2021-11-29"
+    ],
+    "target_date": "2021-11-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00331",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-28",
+      "2021-11-29",
+      "2021-11-30"
+    ],
+    "target_date": "2021-12-01",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00332",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-29",
+      "2021-11-30",
+      "2021-12-01"
+    ],
+    "target_date": "2021-12-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00333",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-11-30",
+      "2021-12-01",
+      "2021-12-02"
+    ],
+    "target_date": "2021-12-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00334",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-01",
+      "2021-12-02",
+      "2021-12-03"
+    ],
+    "target_date": "2021-12-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00335",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-02",
+      "2021-12-03",
+      "2021-12-04"
+    ],
+    "target_date": "2021-12-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00336",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-03",
+      "2021-12-04",
+      "2021-12-05"
+    ],
+    "target_date": "2021-12-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00337",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-04",
+      "2021-12-05",
+      "2021-12-06"
+    ],
+    "target_date": "2021-12-07",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00338",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-05",
+      "2021-12-06",
+      "2021-12-07"
+    ],
+    "target_date": "2021-12-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00339",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-06",
+      "2021-12-07",
+      "2021-12-08"
+    ],
+    "target_date": "2021-12-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00340",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-07",
+      "2021-12-08",
+      "2021-12-09"
+    ],
+    "target_date": "2021-12-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00341",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-08",
+      "2021-12-09",
+      "2021-12-10"
+    ],
+    "target_date": "2021-12-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00342",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-09",
+      "2021-12-10",
+      "2021-12-11"
+    ],
+    "target_date": "2021-12-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00343",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-10",
+      "2021-12-11",
+      "2021-12-12"
+    ],
+    "target_date": "2021-12-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00344",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-11",
+      "2021-12-12",
+      "2021-12-13"
+    ],
+    "target_date": "2021-12-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00345",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-12",
+      "2021-12-13",
+      "2021-12-14"
+    ],
+    "target_date": "2021-12-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00346",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-13",
+      "2021-12-14",
+      "2021-12-15"
+    ],
+    "target_date": "2021-12-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00347",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-14",
+      "2021-12-15",
+      "2021-12-16"
+    ],
+    "target_date": "2021-12-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00348",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-15",
+      "2021-12-16",
+      "2021-12-17"
+    ],
+    "target_date": "2021-12-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00349",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-16",
+      "2021-12-17",
+      "2021-12-18"
+    ],
+    "target_date": "2021-12-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00350",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-17",
+      "2021-12-18",
+      "2021-12-19"
+    ],
+    "target_date": "2021-12-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00351",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-18",
+      "2021-12-19",
+      "2021-12-20"
+    ],
+    "target_date": "2021-12-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00352",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-19",
+      "2021-12-20",
+      "2021-12-21"
+    ],
+    "target_date": "2021-12-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00353",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-20",
+      "2021-12-21",
+      "2021-12-22"
+    ],
+    "target_date": "2021-12-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00354",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-21",
+      "2021-12-22",
+      "2021-12-23"
+    ],
+    "target_date": "2021-12-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00355",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-22",
+      "2021-12-23",
+      "2021-12-24"
+    ],
+    "target_date": "2021-12-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00356",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-23",
+      "2021-12-24",
+      "2021-12-25"
+    ],
+    "target_date": "2021-12-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00357",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-24",
+      "2021-12-25",
+      "2021-12-26"
+    ],
+    "target_date": "2021-12-27",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00358",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-25",
+      "2021-12-26",
+      "2021-12-27"
+    ],
+    "target_date": "2021-12-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00359",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-26",
+      "2021-12-27",
+      "2021-12-28"
+    ],
+    "target_date": "2021-12-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00360",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-27",
+      "2021-12-28",
+      "2021-12-29"
+    ],
+    "target_date": "2021-12-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Nainital_train_L3_00361",
+    "region": "Nainital",
+    "split": "train",
+    "seq_len": 3,
+    "input_dates": [
+      "2021-12-28",
+      "2021-12-29",
+      "2021-12-30"
+    ],
+    "target_date": "2021-12-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  }
+]

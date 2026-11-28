@@ -1,0 +1,5378 @@
+[
+  {
+    "seq_id": "AU_r0_c0_val_L3_00000",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00001",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00002",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00003",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00004",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00005",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00006",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00007",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 18,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00008",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00009",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 20,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00010",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 20,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00011",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00012",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 16,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00013",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00014",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00015",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00016",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00017",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00018",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00019",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00020",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00021",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00022",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00023",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00024",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00025",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00026",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c0_val_L3_00027",
+    "patch_id": "AU_r0_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00000",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00001",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00002",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00003",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00004",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00005",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00006",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00007",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 9
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00008",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 20,
+    "n_positive_target_cells": 9
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00009",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 28,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00010",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 28,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00011",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 27,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00012",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 25,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00013",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00014",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00015",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00016",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00017",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00018",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00019",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00020",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00021",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 20,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00022",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00023",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 26,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00024",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00025",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00026",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 18,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r0_c1_val_L3_00027",
+    "patch_id": "AU_r0_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00000",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00001",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00002",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00003",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00004",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00005",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00006",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00007",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00008",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00009",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00010",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00011",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00012",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00013",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00014",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00015",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00016",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00017",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00018",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00019",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00020",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00021",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00022",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00023",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00024",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00025",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00026",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r0_c2_val_L3_00027",
+    "patch_id": "AU_r0_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00000",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00001",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00002",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00003",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00004",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00005",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00006",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00007",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00008",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00009",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00010",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00011",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00012",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00013",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00014",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00015",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00016",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00017",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00018",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00019",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00020",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00021",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00022",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00023",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00024",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00025",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00026",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c0_val_L3_00027",
+    "patch_id": "AU_r1_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00000",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00001",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00002",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00003",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00004",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00005",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00006",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 10
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00007",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00008",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 16,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00009",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00010",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 8
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00011",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 9
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00012",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00013",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00014",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00015",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00016",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00017",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00018",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00019",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00020",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 5
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00021",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00022",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00023",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00024",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00025",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00026",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c1_val_L3_00027",
+    "patch_id": "AU_r1_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00000",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00001",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00002",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00003",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00004",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00005",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00006",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00007",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00008",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00009",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00010",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00011",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00012",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00013",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00014",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00015",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00016",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00017",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00018",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00019",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00020",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00021",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00022",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00023",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00024",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00025",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00026",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r1_c2_val_L3_00027",
+    "patch_id": "AU_r1_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00000",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00001",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00002",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00003",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00004",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00005",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00006",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00007",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00008",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00009",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00010",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00011",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00012",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00013",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00014",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00015",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00016",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00017",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00018",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00019",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00020",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00021",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00022",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00023",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00024",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00025",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00026",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c0_val_L3_00027",
+    "patch_id": "AU_r2_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00000",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00001",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00002",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00003",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00004",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00005",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00006",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00007",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00008",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00009",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00010",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00011",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00012",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00013",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00014",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00015",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00016",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00017",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00018",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00019",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00020",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00021",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00022",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00023",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00024",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00025",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00026",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c1_val_L3_00027",
+    "patch_id": "AU_r2_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00000",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 11
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00001",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00002",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00003",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00004",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00005",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00006",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00007",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00008",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00009",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00010",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00011",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00012",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00013",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00014",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00015",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00016",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00017",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00018",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00019",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00020",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00021",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00022",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00023",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00024",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00025",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00026",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r2_c2_val_L3_00027",
+    "patch_id": "AU_r2_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00000",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00001",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00002",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00003",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00004",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00005",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00006",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00007",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00008",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00009",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00010",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00011",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00012",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00013",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00014",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00015",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00016",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00017",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00018",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00019",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00020",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00021",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00022",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00023",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00024",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00025",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00026",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c0_val_L3_00027",
+    "patch_id": "AU_r3_c0",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00000",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00001",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00002",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00003",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00004",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00005",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00006",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00007",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00008",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00009",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00010",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00011",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00012",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00013",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00014",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00015",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00016",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00017",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00018",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 3
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00019",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00020",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00021",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00022",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00023",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00024",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00025",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00026",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c1_val_L3_00027",
+    "patch_id": "AU_r3_c1",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00000",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-01",
+      "2020-01-02",
+      "2020-01-03"
+    ],
+    "target_date": "2020-01-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00001",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-02",
+      "2020-01-03",
+      "2020-01-04"
+    ],
+    "target_date": "2020-01-05",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00002",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-03",
+      "2020-01-04",
+      "2020-01-05"
+    ],
+    "target_date": "2020-01-06",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00003",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-04",
+      "2020-01-05",
+      "2020-01-06"
+    ],
+    "target_date": "2020-01-07",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00004",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-05",
+      "2020-01-06",
+      "2020-01-07"
+    ],
+    "target_date": "2020-01-08",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00005",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-06",
+      "2020-01-07",
+      "2020-01-08"
+    ],
+    "target_date": "2020-01-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00006",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-07",
+      "2020-01-08",
+      "2020-01-09"
+    ],
+    "target_date": "2020-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00007",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-08",
+      "2020-01-09",
+      "2020-01-10"
+    ],
+    "target_date": "2020-01-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00008",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-09",
+      "2020-01-10",
+      "2020-01-11"
+    ],
+    "target_date": "2020-01-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00009",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-10",
+      "2020-01-11",
+      "2020-01-12"
+    ],
+    "target_date": "2020-01-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 4
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00010",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-11",
+      "2020-01-12",
+      "2020-01-13"
+    ],
+    "target_date": "2020-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 7
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00011",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-12",
+      "2020-01-13",
+      "2020-01-14"
+    ],
+    "target_date": "2020-01-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 6
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00012",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-13",
+      "2020-01-14",
+      "2020-01-15"
+    ],
+    "target_date": "2020-01-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00013",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-14",
+      "2020-01-15",
+      "2020-01-16"
+    ],
+    "target_date": "2020-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00014",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-15",
+      "2020-01-16",
+      "2020-01-17"
+    ],
+    "target_date": "2020-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00015",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-16",
+      "2020-01-17",
+      "2020-01-18"
+    ],
+    "target_date": "2020-01-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00016",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-17",
+      "2020-01-18",
+      "2020-01-19"
+    ],
+    "target_date": "2020-01-20",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00017",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-18",
+      "2020-01-19",
+      "2020-01-20"
+    ],
+    "target_date": "2020-01-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00018",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-19",
+      "2020-01-20",
+      "2020-01-21"
+    ],
+    "target_date": "2020-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00019",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-20",
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "target_date": "2020-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00020",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-21",
+      "2020-01-22",
+      "2020-01-23"
+    ],
+    "target_date": "2020-01-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00021",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-22",
+      "2020-01-23",
+      "2020-01-24"
+    ],
+    "target_date": "2020-01-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00022",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-23",
+      "2020-01-24",
+      "2020-01-25"
+    ],
+    "target_date": "2020-01-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00023",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-24",
+      "2020-01-25",
+      "2020-01-26"
+    ],
+    "target_date": "2020-01-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00024",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-25",
+      "2020-01-26",
+      "2020-01-27"
+    ],
+    "target_date": "2020-01-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00025",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-26",
+      "2020-01-27",
+      "2020-01-28"
+    ],
+    "target_date": "2020-01-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00026",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-27",
+      "2020-01-28",
+      "2020-01-29"
+    ],
+    "target_date": "2020-01-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0
+  },
+  {
+    "seq_id": "AU_r3_c2_val_L3_00027",
+    "patch_id": "AU_r3_c2",
+    "split": "val",
+    "seq_len": 3,
+    "input_dates": [
+      "2020-01-28",
+      "2020-01-29",
+      "2020-01-30"
+    ],
+    "target_date": "2020-01-31",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1
+  }
+]

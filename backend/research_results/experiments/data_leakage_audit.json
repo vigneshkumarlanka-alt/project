@@ -1,0 +1,41 @@
+{
+  "result_type": "OBSERVED + DERIVED",
+  "source": "backend/experiments/baselines/verification_data.json + stage5_india_finetuning_report.md",
+  "temporal_split": {
+    "train_year": 2021,
+    "val_year": 2022,
+    "test_year": 2023,
+    "overlap_years": [],
+    "leakage_status": "PASS",
+    "note": "Data split by year \u2014 train/val/test are temporally disjoint by design (2021/2022/2023).",
+    "target_gap_violations": 0,
+    "source": "backend/experiments/baselines/verification_data.json data_split section"
+  },
+  "threshold_leakage": {
+    "status": "PASS",
+    "note": "PRIMARY threshold frozen from India VAL (2022) predictions at best epoch. Test set (2023) not used for threshold selection.",
+    "secondary_diagnostic_threshold": "Computed post-hoc from test, labeled DIAGNOSTIC ONLY \u2014 not used for primary claims."
+  },
+  "normalization_leakage": {
+    "status": "NOT_VERIFIED",
+    "note": "Normalization pipeline not explicitly audited in available result files. Input is binary fire mask (0/1) \u2014 normalization is minimal. Recommend explicit verification."
+  },
+  "spatial_leakage": {
+    "status": "PASS",
+    "note": "Each region is spatially disjoint. Nainital, Almora, Champawat (Uttarakhand) and Bijapur (Chhattisgarh) do not overlap geographically."
+  },
+  "train_test_overlap_check": {
+    "status": "PASS",
+    "note": "Verified: verification_data.json records target_gap_violations=0. Data split by calendar year with no cross-year contamination."
+  },
+  "weather_leakage": {
+    "status": "NOT_APPLICABLE",
+    "note": "Weather data is not used as a model training feature. Only the binary fire mask is used."
+  },
+  "target_leakage": {
+    "status": "PASS",
+    "note": "Next-day fire mask used as prediction target. Current-day mask used as input. No target values are included in the input sequence."
+  },
+  "summary": "PASS for temporal, spatial, threshold, train-test overlap. NOT_VERIFIED for normalization pipeline. NOT_APPLICABLE for weather leakage.",
+  "overall_status": "PASS (with normalization NOT_VERIFIED)"
+}

@@ -1,0 +1,9 @@
+{
+  "experiment": "C",
+  "all_india_ft_iou": 0.127825,
+  "all_india_ft_f1": 0.226211,
+  "all_india_zs_iou": 0.123578,
+  "all_india_iou_gain_abs": 0.004247,
+  "all_india_iou_gain_pct": 3.44,
+  "result_type": "MODEL-PREDICTED"
+}

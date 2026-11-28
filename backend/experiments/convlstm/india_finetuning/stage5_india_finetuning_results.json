@@ -1,0 +1,850 @@
+[
+  {
+    "model_name": "ConvLSTM_L3",
+    "seq_len": 3,
+    "n_parameters": 65873,
+    "pretrained_checkpoint": "models/convlstm/checkpoints/ConvLSTM_L3_best.pt",
+    "australia_test_metrics": {
+      "iou": 0.1355,
+      "f1": 0.2386,
+      "pr_auc": 0.0883,
+      "roc_auc": 0.729
+    },
+    "device_used": "mps",
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 737,
+        "n_total_cells": 2389200,
+        "pos_ratio": 0.00030847,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.623186,
+        "primary_metrics": {
+          "iou": 0.02464332036316472,
+          "f1": 0.04810126582278481,
+          "precision": 0.3584905660377358,
+          "recall": 0.025780189959294438,
+          "pr_auc": 0.009973458055665976,
+          "roc_auc": 0.6467711023173223
+        },
+        "secondary_threshold_diagnostic": 0.623581,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.024675324675324677,
+          "f1": 0.048162230671736375,
+          "precision": 0.36538461538461536,
+          "recall": 0.025780189959294438,
+          "pr_auc": 0.009973458055665976,
+          "roc_auc": 0.6467711023173223
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 1,
+          "total_epochs": 8,
+          "training_time_sec": 36.7,
+          "best_val_pr_auc": 0.036344,
+          "best_val_threshold": 0.623186
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 800,
+        "n_total_cells": 2208200,
+        "pos_ratio": 0.00036229,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.625256,
+        "primary_metrics": {
+          "iou": 0.02289156626506024,
+          "f1": 0.0447585394581861,
+          "precision": 0.3877551020408163,
+          "recall": 0.02375,
+          "pr_auc": 0.013684951103551009,
+          "roc_auc": 0.6258391237994926
+        },
+        "secondary_threshold_diagnostic": 0.617462,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.02619047619047619,
+          "f1": 0.05104408352668213,
+          "precision": 0.3548387096774194,
+          "recall": 0.0275,
+          "pr_auc": 0.013684951103551009,
+          "roc_auc": 0.6258391237994926
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 1,
+          "total_epochs": 8,
+          "training_time_sec": 33.9,
+          "best_val_pr_auc": 0.072715,
+          "best_val_threshold": 0.625256
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2313180,
+        "pos_ratio": 0.00028835,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.62436,
+        "primary_metrics": {
+          "iou": 0.03561253561253561,
+          "f1": 0.0687757909215956,
+          "precision": 0.4166666666666667,
+          "recall": 0.037481259370314844,
+          "pr_auc": 0.017192971394053586,
+          "roc_auc": 0.662060048966208
+        },
+        "secondary_threshold_diagnostic": 0.604584,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.037138927097661624,
+          "f1": 0.07161803713527852,
+          "precision": 0.3103448275862069,
+          "recall": 0.04047976011994003,
+          "pr_auc": 0.017192971394053586,
+          "roc_auc": 0.662060048966208
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 1,
+          "total_epochs": 8,
+          "training_time_sec": 36.4,
+          "best_val_pr_auc": 0.086418,
+          "best_val_threshold": 0.62436
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1118,
+        "n_total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.621078,
+        "primary_metrics": {
+          "iou": 0.08444816053511706,
+          "f1": 0.15574402467232074,
+          "precision": 0.5642458100558659,
+          "recall": 0.09033989266547406,
+          "pr_auc": 0.05579515833875889,
+          "roc_auc": 0.6891365749729431
+        },
+        "secondary_threshold_diagnostic": 0.621594,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.08451882845188284,
+          "f1": 0.1558641975308642,
+          "precision": 0.5674157303370787,
+          "recall": 0.09033989266547406,
+          "pr_auc": 0.05579515833875889,
+          "roc_auc": 0.6891365749729431
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 1,
+          "total_epochs": 8,
+          "training_time_sec": 69.5,
+          "best_val_pr_auc": 0.040978,
+          "best_val_threshold": 0.621078
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "ft_macro": {
+          "iou": 0.027716,
+          "f1": 0.053879,
+          "pr_auc": 0.013617,
+          "roc_auc": 0.64489
+        },
+        "zs_macro": {
+          "iou": 0.02979,
+          "f1": 0.057799,
+          "pr_auc": 0.013652,
+          "roc_auc": 0.644791
+        }
+      },
+      "All_India": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "ft_macro": {
+          "iou": 0.041899,
+          "f1": 0.079345,
+          "pr_auc": 0.024162,
+          "roc_auc": 0.655952
+        },
+        "zs_macro": {
+          "iou": 0.043579,
+          "f1": 0.082497,
+          "pr_auc": 0.024153,
+          "roc_auc": 0.655844
+        }
+      }
+    }
+  },
+  {
+    "model_name": "ConvLSTM_L5",
+    "seq_len": 5,
+    "n_parameters": 65873,
+    "pretrained_checkpoint": "models/convlstm/checkpoints/ConvLSTM_L5_best.pt",
+    "australia_test_metrics": {
+      "iou": 0.2169,
+      "f1": 0.3565,
+      "pr_auc": 0.1794,
+      "roc_auc": 0.7799
+    },
+    "device_used": "mps",
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 736,
+        "n_total_cells": 2376000,
+        "pos_ratio": 0.00030976,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.79368,
+        "primary_metrics": {
+          "iou": 0.09529627367135003,
+          "f1": 0.17401003904071388,
+          "precision": 0.14758751182592242,
+          "recall": 0.21195652173913043,
+          "pr_auc": 0.03532005092572989,
+          "roc_auc": 0.6339937571378794
+        },
+        "secondary_threshold_diagnostic": 0.815429,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.09612983770287141,
+          "f1": 0.17539863325740318,
+          "precision": 0.15098039215686274,
+          "recall": 0.20923913043478262,
+          "pr_auc": 0.03532005092572989,
+          "roc_auc": 0.6339937571378794
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 30,
+          "total_epochs": 30,
+          "training_time_sec": 263.0,
+          "best_val_pr_auc": 0.082791,
+          "best_val_threshold": 0.79368
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 795,
+        "n_total_cells": 2196000,
+        "pos_ratio": 0.00036202,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.857313,
+        "primary_metrics": {
+          "iou": 0.08878504672897196,
+          "f1": 0.1630901287553648,
+          "precision": 0.1421889616463985,
+          "recall": 0.19119496855345913,
+          "pr_auc": 0.0378492196796386,
+          "roc_auc": 0.6390148465239112
+        },
+        "secondary_threshold_diagnostic": 0.792678,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.09380234505862646,
+          "f1": 0.17151607963246554,
+          "precision": 0.14432989690721648,
+          "recall": 0.21132075471698114,
+          "pr_auc": 0.0378492196796386,
+          "roc_auc": 0.6390148465239112
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 30,
+          "total_epochs": 30,
+          "training_time_sec": 252.7,
+          "best_val_pr_auc": 0.140243,
+          "best_val_threshold": 0.857313
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2300400,
+        "pos_ratio": 0.00028995,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.831881,
+        "primary_metrics": {
+          "iou": 0.11264685556323428,
+          "f1": 0.20248447204968945,
+          "precision": 0.1728525980911983,
+          "recall": 0.24437781109445278,
+          "pr_auc": 0.05421554755317612,
+          "roc_auc": 0.6568312554080206
+        },
+        "secondary_threshold_diagnostic": 0.838637,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.113273106323836,
+          "f1": 0.2034956304619226,
+          "precision": 0.17433155080213902,
+          "recall": 0.24437781109445278,
+          "pr_auc": 0.05421554755317612,
+          "roc_auc": 0.6568312554080206
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 26,
+          "total_epochs": 30,
+          "training_time_sec": 278.6,
+          "best_val_pr_auc": 0.135357,
+          "best_val_threshold": 0.831881
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1116,
+        "n_total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.86548,
+        "primary_metrics": {
+          "iou": 0.12808510638297874,
+          "f1": 0.22708411920030178,
+          "precision": 0.19609120521172638,
+          "recall": 0.26971326164874554,
+          "pr_auc": 0.11029984140164258,
+          "roc_auc": 0.6971059793551083
+        },
+        "secondary_threshold_diagnostic": 0.868088,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.12901843120445777,
+          "f1": 0.22854973424449507,
+          "precision": 0.19828722002635046,
+          "recall": 0.26971326164874554,
+          "pr_auc": 0.11029984140164258,
+          "roc_auc": 0.6971059793551083
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 18,
+          "total_epochs": 25,
+          "training_time_sec": 413.4,
+          "best_val_pr_auc": 0.086482,
+          "best_val_threshold": 0.86548
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "ft_macro": {
+          "iou": 0.098909,
+          "f1": 0.179862,
+          "pr_auc": 0.042462,
+          "roc_auc": 0.64328
+        },
+        "zs_macro": {
+          "iou": 0.073139,
+          "f1": 0.136198,
+          "pr_auc": 0.028343,
+          "roc_auc": 0.630264
+        }
+      },
+      "All_India": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "ft_macro": {
+          "iou": 0.106203,
+          "f1": 0.191667,
+          "pr_auc": 0.059421,
+          "roc_auc": 0.656736
+        },
+        "zs_macro": {
+          "iou": 0.084529,
+          "f1": 0.155201,
+          "pr_auc": 0.04349,
+          "roc_auc": 0.641744
+        }
+      }
+    }
+  },
+  {
+    "model_name": "AttentionConvLSTM_L3",
+    "seq_len": 3,
+    "n_parameters": 70546,
+    "pretrained_checkpoint": "models/convlstm/checkpoints/AttentionConvLSTM_L3_best.pt",
+    "australia_test_metrics": {
+      "iou": 0.2838,
+      "f1": 0.4421,
+      "pr_auc": 0.246,
+      "roc_auc": 0.7511
+    },
+    "device_used": "mps",
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 737,
+        "n_total_cells": 2389200,
+        "pos_ratio": 0.00030847,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.943825,
+        "primary_metrics": {
+          "iou": 0.1111111111111111,
+          "f1": 0.2,
+          "precision": 0.20193637621023514,
+          "recall": 0.19810040705563092,
+          "pr_auc": 0.0555482840697799,
+          "roc_auc": 0.6567304152624662
+        },
+        "secondary_threshold_diagnostic": 0.941964,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.11186696900982615,
+          "f1": 0.20122365737593473,
+          "precision": 0.2016348773841962,
+          "recall": 0.20081411126187246,
+          "pr_auc": 0.0555482840697799,
+          "roc_auc": 0.6567304152624662
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 28,
+          "total_epochs": 30,
+          "training_time_sec": 197.2,
+          "best_val_pr_auc": 0.116616,
+          "best_val_threshold": 0.943825
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 800,
+        "n_total_cells": 2208200,
+        "pos_ratio": 0.00036229,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.939509,
+        "primary_metrics": {
+          "iou": 0.10972404730617609,
+          "f1": 0.19775014801657786,
+          "precision": 0.18785151856017998,
+          "recall": 0.20875,
+          "pr_auc": 0.05623450175358539,
+          "roc_auc": 0.655014431004802
+        },
+        "secondary_threshold_diagnostic": 0.948133,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.1104457751164338,
+          "f1": 0.19892150988615936,
+          "precision": 0.19102416570771003,
+          "recall": 0.2075,
+          "pr_auc": 0.05623450175358539,
+          "roc_auc": 0.655014431004802
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 26,
+          "total_epochs": 30,
+          "training_time_sec": 179.6,
+          "best_val_pr_auc": 0.177958,
+          "best_val_threshold": 0.939509
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2313180,
+        "pos_ratio": 0.00028835,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.93708,
+        "primary_metrics": {
+          "iou": 0.1373671300081766,
+          "f1": 0.2415528396836808,
+          "precision": 0.23204419889502761,
+          "recall": 0.2518740629685157,
+          "pr_auc": 0.07867421086544642,
+          "roc_auc": 0.687585169220145
+        },
+        "secondary_threshold_diagnostic": 0.934735,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.13846153846153847,
+          "f1": 0.24324324324324326,
+          "precision": 0.2313937753721245,
+          "recall": 0.2563718140929535,
+          "pr_auc": 0.07867421086544642,
+          "roc_auc": 0.687585169220145
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 25,
+          "total_epochs": 30,
+          "training_time_sec": 196.7,
+          "best_val_pr_auc": 0.183386,
+          "best_val_threshold": 0.93708
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1118,
+        "n_total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.960775,
+        "primary_metrics": {
+          "iou": 0.1530977982590886,
+          "f1": 0.2655417406749556,
+          "precision": 0.263668430335097,
+          "recall": 0.26744186046511625,
+          "pr_auc": 0.1317058420020166,
+          "roc_auc": 0.7286091352101657
+        },
+        "secondary_threshold_diagnostic": 0.95998,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.15396341463414634,
+          "f1": 0.2668428005284016,
+          "precision": 0.26279271465741544,
+          "recall": 0.2710196779964222,
+          "pr_auc": 0.1317058420020166,
+          "roc_auc": 0.7286091352101657
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 15,
+          "total_epochs": 22,
+          "training_time_sec": 256.2,
+          "best_val_pr_auc": 0.124971,
+          "best_val_threshold": 0.960775
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "ft_macro": {
+          "iou": 0.119401,
+          "f1": 0.213101,
+          "pr_auc": 0.063486,
+          "roc_auc": 0.666443
+        },
+        "zs_macro": {
+          "iou": 0.115317,
+          "f1": 0.206681,
+          "pr_auc": 0.060479,
+          "roc_auc": 0.594458
+        }
+      },
+      "All_India": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "ft_macro": {
+          "iou": 0.127825,
+          "f1": 0.226211,
+          "pr_auc": 0.080541,
+          "roc_auc": 0.681985
+        },
+        "zs_macro": {
+          "iou": 0.123578,
+          "f1": 0.219607,
+          "pr_auc": 0.077002,
+          "roc_auc": 0.604509
+        }
+      }
+    }
+  },
+  {
+    "model_name": "AttentionConvLSTM_L5",
+    "seq_len": 5,
+    "n_parameters": 70546,
+    "pretrained_checkpoint": "models/convlstm/checkpoints/AttentionConvLSTM_L5_mps_best.pt",
+    "australia_test_metrics": {
+      "iou": 0.2131,
+      "f1": 0.3513,
+      "pr_auc": 0.22,
+      "roc_auc": 0.7648
+    },
+    "device_used": "mps",
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 736,
+        "n_total_cells": 2376000,
+        "pos_ratio": 0.00030976,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.950298,
+        "primary_metrics": {
+          "iou": 0.0943089430894309,
+          "f1": 0.1723625557206538,
+          "precision": 0.1901639344262295,
+          "recall": 0.15760869565217392,
+          "pr_auc": 0.04902618357475361,
+          "roc_auc": 0.6139756067412516
+        },
+        "secondary_threshold_diagnostic": 0.952286,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.095004095004095,
+          "f1": 0.17352281226626776,
+          "precision": 0.1930116472545757,
+          "recall": 0.15760869565217392,
+          "pr_auc": 0.04902618357475361,
+          "roc_auc": 0.6139756067412516
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 20,
+          "total_epochs": 27,
+          "training_time_sec": 232.8,
+          "best_val_pr_auc": 0.10513,
+          "best_val_threshold": 0.950298
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 795,
+        "n_total_cells": 2196000,
+        "pos_ratio": 0.00036202,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.93744,
+        "primary_metrics": {
+          "iou": 0.08717579250720461,
+          "f1": 0.16037110669317428,
+          "precision": 0.16946778711484595,
+          "recall": 0.15220125786163521,
+          "pr_auc": 0.046956736154058834,
+          "roc_auc": 0.6356442895499552
+        },
+        "secondary_threshold_diagnostic": 0.937529,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.08761766835626358,
+          "f1": 0.1611185086551265,
+          "precision": 0.17114568599717114,
+          "recall": 0.15220125786163521,
+          "pr_auc": 0.046956736154058834,
+          "roc_auc": 0.6356442895499552
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 9,
+          "total_epochs": 16,
+          "training_time_sec": 126.4,
+          "best_val_pr_auc": 0.159779,
+          "best_val_threshold": 0.93744
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2300400,
+        "pos_ratio": 0.00028995,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.950371,
+        "primary_metrics": {
+          "iou": 0.11405109489051095,
+          "f1": 0.20475020475020475,
+          "precision": 0.22563176895306858,
+          "recall": 0.1874062968515742,
+          "pr_auc": 0.0643801572286506,
+          "roc_auc": 0.6180699481513569
+        },
+        "secondary_threshold_diagnostic": 0.950031,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.11485870556061988,
+          "f1": 0.20605069501226492,
+          "precision": 0.22661870503597123,
+          "recall": 0.1889055472263868,
+          "pr_auc": 0.0643801572286506,
+          "roc_auc": 0.6180699481513569
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 17,
+          "total_epochs": 24,
+          "training_time_sec": 211.2,
+          "best_val_pr_auc": 0.16704,
+          "best_val_threshold": 0.950371
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1116,
+        "n_total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+        "primary_threshold": 0.91799,
+        "primary_metrics": {
+          "iou": 0.13744588744588745,
+          "f1": 0.241674595623216,
+          "precision": 0.25760649087221094,
+          "recall": 0.22759856630824374,
+          "pr_auc": 0.11689002134752975,
+          "roc_auc": 0.5840294389963203
+        },
+        "secondary_threshold_diagnostic": 0.945024,
+        "secondary_metrics_diagnostic": {
+          "iou": 0.1405135520684736,
+          "f1": 0.24640400250156347,
+          "precision": 0.4078674948240166,
+          "recall": 0.17652329749103943,
+          "pr_auc": 0.11689002134752975,
+          "roc_auc": 0.5840294389963203
+        },
+        "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+        "train_result": {
+          "best_epoch": 5,
+          "total_epochs": 12,
+          "training_time_sec": 190.5,
+          "best_val_pr_auc": 0.100025,
+          "best_val_threshold": 0.91799
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "ft_macro": {
+          "iou": 0.098512,
+          "f1": 0.179161,
+          "pr_auc": 0.053454,
+          "roc_auc": 0.622563
+        },
+        "zs_macro": {
+          "iou": 0.079618,
+          "f1": 0.147402,
+          "pr_auc": 0.040159,
+          "roc_auc": 0.630904
+        }
+      },
+      "All_India": {
+        "regions": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "ft_macro": {
+          "iou": 0.108245,
+          "f1": 0.19479,
+          "pr_auc": 0.069313,
+          "roc_auc": 0.61293
+        },
+        "zs_macro": {
+          "iou": 0.093301,
+          "f1": 0.16977,
+          "pr_auc": 0.055678,
+          "roc_auc": 0.634766
+        }
+      }
+    }
+  }
+]

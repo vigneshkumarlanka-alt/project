@@ -1,0 +1,3 @@
+direction,train_region,test_region,iou,f1,precision,recall,status
+D1,Uttarakhand,Chhattisgarh_Bijapur,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED
+D2,Chhattisgarh_Bijapur,Uttarakhand,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED,NOT_IMPLEMENTED

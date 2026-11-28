@@ -1,0 +1,704 @@
+{
+  "bugs": [],
+  "fixes": [],
+  "results": {},
+  "implementation_map": {
+    "Split constants": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\__init__.py",
+    "Split assignment": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\splits.py",
+    "Grid / rasterisation": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\grid.py",
+    "Sequence construction": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\sequences.py",
+    "Dataset builder": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\builder.py",
+    "Data quality": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\app\\services\\dataset\\quality.py",
+    "CLI build script": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\scripts\\build_dataset.py",
+    "Metrics": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\metrics.py",
+    "Data loader": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\data_loader.py",
+    "Persistence": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\persistence.py",
+    "Random Forest": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\random_forest.py",
+    "CNN": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\cnn.py",
+    "LSTM": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\baselines\\lstm_baseline.py",
+    "Training runner": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\scripts\\train_baselines.py",
+    "Phase 3A tests": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\tests",
+    "Phase 3B tests": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\tests\\test_baselines.py",
+    "Audit regression tests": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\tests\\test_baseline_audit.py",
+    "Results JSON": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\baselines\\baseline_results.json",
+    "Comparison MD": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\reports\\baselines\\comparison.md"
+  },
+  "data_split": {
+    "train_year": 2021,
+    "val_year": 2022,
+    "test_year": 2023,
+    "target_gap_violations": 0,
+    "train_date_years": [
+      2021
+    ],
+    "val_date_years": [
+      2022
+    ],
+    "test_date_years": [
+      2023
+    ]
+  },
+  "prediction_masks": {
+    "L3": {
+      "regions": {
+        "Nainital": {
+          "Persistence": {
+            "TP": 162,
+            "FP": 574,
+            "FN": 575,
+            "TN": 2387889,
+            "precision": 0.22010869565217392,
+            "recall": 0.2198100407055631,
+            "f1": 0.219959266802444,
+            "iou": 0.12356979405034325
+          },
+          "RF": {
+            "TP": 162,
+            "FP": 574,
+            "FN": 575,
+            "TN": 2387889,
+            "precision": 0.22010869565217392,
+            "recall": 0.2198100407055631,
+            "f1": 0.219959266802444,
+            "iou": 0.12356979405034325
+          },
+          "CNN": {
+            "TP": 161,
+            "FP": 559,
+            "FN": 576,
+            "TN": 2387904,
+            "precision": 0.22361111111111112,
+            "recall": 0.21845318860244234,
+            "f1": 0.22100205902539466,
+            "iou": 0.12422839506172839
+          },
+          "LSTM": {
+            "TP": 162,
+            "FP": 574,
+            "FN": 575,
+            "TN": 2387889,
+            "precision": 0.22010869565217392,
+            "recall": 0.2198100407055631,
+            "f1": 0.219959266802444,
+            "iou": 0.12356979405034325
+          },
+          "same_rf": 100.0,
+          "same_cnn": 99.99924660974385,
+          "same_lstm": 100.0
+        },
+        "Almora": {
+          "Persistence": {
+            "TP": 176,
+            "FP": 620,
+            "FN": 624,
+            "TN": 2206780,
+            "precision": 0.22110552763819097,
+            "recall": 0.22,
+            "f1": 0.22055137844611528,
+            "iou": 0.12394366197183099
+          },
+          "RF": {
+            "TP": 176,
+            "FP": 620,
+            "FN": 624,
+            "TN": 2206780,
+            "precision": 0.22110552763819097,
+            "recall": 0.22,
+            "f1": 0.22055137844611528,
+            "iou": 0.12394366197183099
+          },
+          "CNN": {
+            "TP": 170,
+            "FP": 593,
+            "FN": 630,
+            "TN": 2206807,
+            "precision": 0.22280471821756226,
+            "recall": 0.2125,
+            "f1": 0.21753039027511198,
+            "iou": 0.12203876525484565
+          },
+          "LSTM": {
+            "TP": 176,
+            "FP": 620,
+            "FN": 624,
+            "TN": 2206780,
+            "precision": 0.22110552763819097,
+            "recall": 0.22,
+            "f1": 0.22055137844611528,
+            "iou": 0.12394366197183099
+          },
+          "same_rf": 100.0,
+          "same_cnn": 99.99841499864142,
+          "same_lstm": 100.0
+        },
+        "Champawat": {
+          "Persistence": {
+            "TP": 179,
+            "FP": 488,
+            "FN": 488,
+            "TN": 2312025,
+            "precision": 0.2683658170914543,
+            "recall": 0.2683658170914543,
+            "f1": 0.2683658170914543,
+            "iou": 0.15497835497835497
+          },
+          "RF": {
+            "TP": 179,
+            "FP": 488,
+            "FN": 488,
+            "TN": 2312025,
+            "precision": 0.2683658170914543,
+            "recall": 0.2683658170914543,
+            "f1": 0.2683658170914543,
+            "iou": 0.15497835497835497
+          },
+          "CNN": {
+            "TP": 177,
+            "FP": 466,
+            "FN": 490,
+            "TN": 2312047,
+            "precision": 0.27527216174183516,
+            "recall": 0.2653673163418291,
+            "f1": 0.27022900763358776,
+            "iou": 0.1562224183583407
+          },
+          "LSTM": {
+            "TP": 179,
+            "FP": 488,
+            "FN": 488,
+            "TN": 2312025,
+            "precision": 0.2683658170914543,
+            "recall": 0.2683658170914543,
+            "f1": 0.2683658170914543,
+            "iou": 0.15497835497835497
+          },
+          "same_rf": 100.0,
+          "same_cnn": 99.99896246725287,
+          "same_lstm": 100.0
+        },
+        "Bijapur": {
+          "Persistence": {
+            "TP": 319,
+            "FP": 799,
+            "FN": 799,
+            "TN": 3791843,
+            "precision": 0.2853309481216458,
+            "recall": 0.2853309481216458,
+            "f1": 0.2853309481216458,
+            "iou": 0.1664058424621805
+          },
+          "RF": {
+            "TP": 319,
+            "FP": 799,
+            "FN": 799,
+            "TN": 3791843,
+            "precision": 0.2853309481216458,
+            "recall": 0.2853309481216458,
+            "f1": 0.2853309481216458,
+            "iou": 0.1664058424621805
+          },
+          "CNN": {
+            "TP": 303,
+            "FP": 755,
+            "FN": 815,
+            "TN": 3791887,
+            "precision": 0.28638941398865786,
+            "recall": 0.2710196779964222,
+            "f1": 0.27849264705882354,
+            "iou": 0.16177255739455418
+          },
+          "LSTM": {
+            "TP": 319,
+            "FP": 799,
+            "FN": 799,
+            "TN": 3791843,
+            "precision": 0.2853309481216458,
+            "recall": 0.2853309481216458,
+            "f1": 0.2853309481216458,
+            "iou": 0.1664058424621805
+          },
+          "same_rf": 100.0,
+          "same_cnn": 99.99836573742145,
+          "same_lstm": 100.0
+        }
+      },
+      "UK_agg": {
+        "pred_pos_p": 2199,
+        "pred_pos_rf": 2199,
+        "pred_pos_cnn": 2126,
+        "pred_pos_lstm": 2199,
+        "pix_same_rf": 0,
+        "pix_same_cnn": 0,
+        "pix_same_lstm": 0,
+        "total": 27642320,
+        "TP_p": 517,
+        "FP_p": 1682,
+        "FN_p": 1687,
+        "TN_p": 6906694,
+        "TP_rf": 517,
+        "FP_rf": 1682,
+        "FN_rf": 1687,
+        "TN_rf": 6906694,
+        "TP_cnn": 508,
+        "FP_cnn": 1618,
+        "FN_cnn": 1696,
+        "TN_cnn": 6906758,
+        "TP_lstm": 517,
+        "FP_lstm": 1682,
+        "FN_lstm": 1687,
+        "TN_lstm": 6906694
+      },
+      "All_agg": {
+        "pred_pos_p": 3317,
+        "pred_pos_rf": 3317,
+        "pred_pos_cnn": 3184,
+        "pred_pos_lstm": 3317,
+        "pix_same_rf": 0,
+        "pix_same_cnn": 0,
+        "pix_same_lstm": 0,
+        "total": 42817360,
+        "TP_p": 836,
+        "FP_p": 2481,
+        "FN_p": 2486,
+        "TN_p": 10698537,
+        "TP_rf": 836,
+        "FP_rf": 2481,
+        "FN_rf": 2486,
+        "TN_rf": 10698537,
+        "TP_cnn": 811,
+        "FP_cnn": 2373,
+        "FN_cnn": 2511,
+        "TN_cnn": 10698645,
+        "TP_lstm": 836,
+        "FP_lstm": 2481,
+        "FN_lstm": 2486,
+        "TN_lstm": 10698537
+      }
+    },
+    "L5": {
+      "regions": {
+        "Nainital": {
+          "Persistence": {
+            "TP": 162,
+            "FP": 574,
+            "FN": 574,
+            "TN": 2374690,
+            "precision": 0.22010869565217392,
+            "recall": 0.22010869565217392,
+            "f1": 0.22010869565217392,
+            "iou": 0.12366412213740458
+          },
+          "RF": {
+            "TP": 162,
+            "FP": 570,
+            "FN": 574,
+            "TN": 2374694,
+            "precision": 0.22131147540983606,
+            "recall": 0.22010869565217392,
+            "f1": 0.220708446866485,
+            "iou": 0.12404287901990811
+          },
+          "CNN": {
+            "TP": 161,
+            "FP": 564,
+            "FN": 575,
+            "TN": 2374700,
+            "precision": 0.22206896551724137,
+            "recall": 0.21875,
+            "f1": 0.22039698836413413,
+            "iou": 0.12384615384615384
+          },
+          "LSTM": {
+            "TP": 162,
+            "FP": 608,
+            "FN": 574,
+            "TN": 2374656,
+            "precision": 0.21038961038961038,
+            "recall": 0.22010869565217392,
+            "f1": 0.2151394422310757,
+            "iou": 0.12053571428571429
+          },
+          "same_rf": 99.99983164983165,
+          "same_cnn": 99.99953703703703,
+          "same_lstm": 99.99856902356903
+        },
+        "Almora": {
+          "Persistence": {
+            "TP": 176,
+            "FP": 619,
+            "FN": 619,
+            "TN": 2194586,
+            "precision": 0.22138364779874214,
+            "recall": 0.22138364779874214,
+            "f1": 0.22138364779874214,
+            "iou": 0.12446958981612447
+          },
+          "RF": {
+            "TP": 175,
+            "FP": 614,
+            "FN": 620,
+            "TN": 2194591,
+            "precision": 0.2217997465145754,
+            "recall": 0.22012578616352202,
+            "f1": 0.22095959595959597,
+            "iou": 0.1242015613910575
+          },
+          "CNN": {
+            "TP": 174,
+            "FP": 610,
+            "FN": 621,
+            "TN": 2194595,
+            "precision": 0.22193877551020408,
+            "recall": 0.2188679245283019,
+            "f1": 0.22039265357821405,
+            "iou": 0.12384341637010676
+          },
+          "LSTM": {
+            "TP": 176,
+            "FP": 653,
+            "FN": 619,
+            "TN": 2194552,
+            "precision": 0.21230398069963813,
+            "recall": 0.22138364779874214,
+            "f1": 0.2167487684729064,
+            "iou": 0.12154696132596685
+          },
+          "same_rf": 99.99972677595629,
+          "same_cnn": 99.999043715847,
+          "same_lstm": 99.99845173041895
+        },
+        "Champawat": {
+          "Persistence": {
+            "TP": 179,
+            "FP": 488,
+            "FN": 488,
+            "TN": 2299245,
+            "precision": 0.2683658170914543,
+            "recall": 0.2683658170914543,
+            "f1": 0.2683658170914543,
+            "iou": 0.15497835497835497
+          },
+          "RF": {
+            "TP": 178,
+            "FP": 485,
+            "FN": 489,
+            "TN": 2299248,
+            "precision": 0.2684766214177979,
+            "recall": 0.26686656671664166,
+            "f1": 0.2676691729323309,
+            "iou": 0.1545138888888889
+          },
+          "CNN": {
+            "TP": 170,
+            "FP": 452,
+            "FN": 497,
+            "TN": 2299281,
+            "precision": 0.2733118971061093,
+            "recall": 0.25487256371814093,
+            "f1": 0.2637703646237393,
+            "iou": 0.15192135835567472
+          },
+          "LSTM": {
+            "TP": 179,
+            "FP": 525,
+            "FN": 488,
+            "TN": 2299208,
+            "precision": 0.25426136363636365,
+            "recall": 0.2683658170914543,
+            "f1": 0.26112326768781907,
+            "iou": 0.15016778523489932
+          },
+          "same_rf": 99.99982611719702,
+          "same_cnn": 99.99795687706485,
+          "same_lstm": 99.99839158407234
+        },
+        "Bijapur": {
+          "Persistence": {
+            "TP": 319,
+            "FP": 798,
+            "FN": 797,
+            "TN": 3770886,
+            "precision": 0.2855863921217547,
+            "recall": 0.28584229390681004,
+            "f1": 0.28571428571428575,
+            "iou": 0.16666666666666666
+          },
+          "RF": {
+            "TP": 317,
+            "FP": 794,
+            "FN": 799,
+            "TN": 3770890,
+            "precision": 0.28532853285328535,
+            "recall": 0.2840501792114695,
+            "f1": 0.2846879209699147,
+            "iou": 0.16596858638743456
+          },
+          "CNN": {
+            "TP": 316,
+            "FP": 843,
+            "FN": 800,
+            "TN": 3770841,
+            "precision": 0.272648835202761,
+            "recall": 0.2831541218637993,
+            "f1": 0.2778021978021978,
+            "iou": 0.1613067891781521
+          },
+          "LSTM": {
+            "TP": 323,
+            "FP": 871,
+            "FN": 793,
+            "TN": 3770813,
+            "precision": 0.2705192629815745,
+            "recall": 0.289426523297491,
+            "f1": 0.2796536796536796,
+            "iou": 0.16255661801711122
+          },
+          "same_rf": 99.99984096692111,
+          "same_cnn": 99.99766751484309,
+          "same_lstm": 99.9979590754877
+        }
+      },
+      "UK_agg": {
+        "pred_pos_p": 2198,
+        "pred_pos_rf": 2184,
+        "pred_pos_cnn": 2131,
+        "pred_pos_lstm": 2303,
+        "pix_same_rf": 0,
+        "pix_same_cnn": 0,
+        "pix_same_lstm": 0,
+        "total": 27489600,
+        "TP_p": 517,
+        "FP_p": 1681,
+        "FN_p": 1681,
+        "TN_p": 6868521,
+        "TP_rf": 515,
+        "FP_rf": 1669,
+        "FN_rf": 1683,
+        "TN_rf": 6868533,
+        "TP_cnn": 505,
+        "FP_cnn": 1626,
+        "FN_cnn": 1693,
+        "TN_cnn": 6868576,
+        "TP_lstm": 517,
+        "FP_lstm": 1786,
+        "FN_lstm": 1681,
+        "TN_lstm": 6868416
+      },
+      "All_agg": {
+        "pred_pos_p": 3315,
+        "pred_pos_rf": 3295,
+        "pred_pos_cnn": 3290,
+        "pred_pos_lstm": 3497,
+        "pix_same_rf": 0,
+        "pix_same_cnn": 0,
+        "pix_same_lstm": 0,
+        "total": 42580800,
+        "TP_p": 836,
+        "FP_p": 2479,
+        "FN_p": 2478,
+        "TN_p": 10639407,
+        "TP_rf": 832,
+        "FP_rf": 2463,
+        "FN_rf": 2482,
+        "TN_rf": 10639423,
+        "TP_cnn": 821,
+        "FP_cnn": 2469,
+        "FN_cnn": 2493,
+        "TN_cnn": 10639417,
+        "TP_lstm": 840,
+        "FP_lstm": 2657,
+        "FN_lstm": 2474,
+        "TN_lstm": 10639229
+      }
+    }
+  },
+  "class_balance": {
+    "L3_Nainital": {
+      "total": 2389200,
+      "pos": 737,
+      "neg": 2388463,
+      "ratio": 0.00030847145488029467
+    },
+    "L3_Almora": {
+      "total": 2208200,
+      "pos": 800,
+      "neg": 2207400,
+      "ratio": 0.0003622860248165927
+    },
+    "L3_Champawat": {
+      "total": 2313180,
+      "pos": 667,
+      "neg": 2312513,
+      "ratio": 0.0002883476426391375
+    },
+    "L3_Bijapur": {
+      "total": 3793760,
+      "pos": 1118,
+      "neg": 3792642,
+      "ratio": 0.0002946944456159588
+    },
+    "L5_Nainital": {
+      "total": 2376000,
+      "pos": 736,
+      "neg": 2375264,
+      "ratio": 0.00030976430976430977
+    },
+    "L5_Almora": {
+      "total": 2196000,
+      "pos": 795,
+      "neg": 2195205,
+      "ratio": 0.0003620218579234973
+    },
+    "L5_Champawat": {
+      "total": 2300400,
+      "pos": 667,
+      "neg": 2299733,
+      "ratio": 0.0002899495739871327
+    },
+    "L5_Bijapur": {
+      "total": 3772800,
+      "pos": 1116,
+      "neg": 3771684,
+      "ratio": 0.00029580152671755726
+    }
+  },
+  "shapes": {
+    "L3_Nainital": {
+      "N": 362,
+      "L": 3,
+      "H": 60,
+      "W": 110,
+      "X_shape": [
+        362,
+        3,
+        60,
+        110
+      ],
+      "y_shape": [
+        362,
+        60,
+        110
+      ]
+    },
+    "L3_Almora": {
+      "N": 362,
+      "L": 3,
+      "H": 61,
+      "W": 100,
+      "X_shape": [
+        362,
+        3,
+        61,
+        100
+      ],
+      "y_shape": [
+        362,
+        61,
+        100
+      ]
+    },
+    "L3_Champawat": {
+      "N": 362,
+      "L": 3,
+      "H": 90,
+      "W": 71,
+      "X_shape": [
+        362,
+        3,
+        90,
+        71
+      ],
+      "y_shape": [
+        362,
+        90,
+        71
+      ]
+    },
+    "L3_Bijapur": {
+      "N": 362,
+      "L": 3,
+      "H": 131,
+      "W": 80,
+      "X_shape": [
+        362,
+        3,
+        131,
+        80
+      ],
+      "y_shape": [
+        362,
+        131,
+        80
+      ]
+    },
+    "L5_Nainital": {
+      "N": 360,
+      "L": 5,
+      "H": 60,
+      "W": 110,
+      "X_shape": [
+        360,
+        5,
+        60,
+        110
+      ],
+      "y_shape": [
+        360,
+        60,
+        110
+      ]
+    },
+    "L5_Almora": {
+      "N": 360,
+      "L": 5,
+      "H": 61,
+      "W": 100,
+      "X_shape": [
+        360,
+        5,
+        61,
+        100
+      ],
+      "y_shape": [
+        360,
+        61,
+        100
+      ]
+    },
+    "L5_Champawat": {
+      "N": 360,
+      "L": 5,
+      "H": 90,
+      "W": 71,
+      "X_shape": [
+        360,
+        5,
+        90,
+        71
+      ],
+      "y_shape": [
+        360,
+        90,
+        71
+      ]
+    },
+    "L5_Bijapur": {
+      "N": 360,
+      "L": 5,
+      "H": 131,
+      "W": 80,
+      "X_shape": [
+        360,
+        5,
+        131,
+        80
+      ],
+      "y_shape": [
+        360,
+        131,
+        80
+      ]
+    }
+  },
+  "final_status": "APPROVED"
+}

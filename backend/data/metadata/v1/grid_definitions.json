@@ -1,0 +1,102 @@
+{
+  "Nainital": {
+    "region_name": "Nainital",
+    "bbox": [
+      78.9,
+      29.1,
+      80.0,
+      29.7
+    ],
+    "bbox_labels": [
+      "west",
+      "south",
+      "east",
+      "north"
+    ],
+    "crs": "EPSG:4326",
+    "cell_size_deg": 0.01,
+    "origin_lat": 29.1,
+    "origin_lon": 78.9,
+    "n_rows": 60,
+    "n_cols": 110,
+    "n_cells": 6600,
+    "approx_cell_size_km_lat": 1.11,
+    "approx_cell_size_km_lon_at_south": 0.97,
+    "row_convention": "row_0_is_southernmost"
+  },
+  "Almora": {
+    "region_name": "Almora",
+    "bbox": [
+      79.0,
+      29.4,
+      80.0,
+      30.0
+    ],
+    "bbox_labels": [
+      "west",
+      "south",
+      "east",
+      "north"
+    ],
+    "crs": "EPSG:4326",
+    "cell_size_deg": 0.01,
+    "origin_lat": 29.4,
+    "origin_lon": 79.0,
+    "n_rows": 61,
+    "n_cols": 100,
+    "n_cells": 6100,
+    "approx_cell_size_km_lat": 1.11,
+    "approx_cell_size_km_lon_at_south": 0.967,
+    "row_convention": "row_0_is_southernmost"
+  },
+  "Champawat": {
+    "region_name": "Champawat",
+    "bbox": [
+      80.0,
+      29.0,
+      80.7,
+      29.9
+    ],
+    "bbox_labels": [
+      "west",
+      "south",
+      "east",
+      "north"
+    ],
+    "crs": "EPSG:4326",
+    "cell_size_deg": 0.01,
+    "origin_lat": 29.0,
+    "origin_lon": 80.0,
+    "n_rows": 90,
+    "n_cols": 71,
+    "n_cells": 6390,
+    "approx_cell_size_km_lat": 1.11,
+    "approx_cell_size_km_lon_at_south": 0.971,
+    "row_convention": "row_0_is_southernmost"
+  },
+  "Bijapur": {
+    "region_name": "Bijapur",
+    "bbox": [
+      80.5,
+      17.5,
+      81.3,
+      18.8
+    ],
+    "bbox_labels": [
+      "west",
+      "south",
+      "east",
+      "north"
+    ],
+    "crs": "EPSG:4326",
+    "cell_size_deg": 0.01,
+    "origin_lat": 17.5,
+    "origin_lon": 80.5,
+    "n_rows": 131,
+    "n_cols": 80,
+    "n_cells": 10480,
+    "approx_cell_size_km_lat": 1.11,
+    "approx_cell_size_km_lon_at_south": 1.059,
+    "row_convention": "row_0_is_southernmost"
+  }
+}

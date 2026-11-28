@@ -1,0 +1,1 @@
+"""FireSight AI — models package."""

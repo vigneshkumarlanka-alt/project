@@ -1,0 +1,521 @@
+{
+  "dataset_version": "v1",
+  "build_date": "2026-09-01",
+  "source": "NASA FIRMS VIIRS_SNPP_SP (2021\u20132023)",
+  "audit_period": "2021-01-01 \u2192 2023-12-31",
+  "regions": [
+    "Nainital",
+    "Almora",
+    "Champawat",
+    "Bijapur"
+  ],
+  "split_strategy": "year_based_chronological",
+  "split_years": {
+    "train": 2021,
+    "val": 2022,
+    "test": 2023
+  },
+  "seq_lengths": [
+    3,
+    5
+  ],
+  "stride": 1,
+  "grid_cell_size_deg": 0.01,
+  "crs": "EPSG:4326",
+  "grids": {
+    "Nainital": {
+      "shape": [
+        60,
+        110
+      ],
+      "n_cells": 6600
+    },
+    "Almora": {
+      "shape": [
+        61,
+        100
+      ],
+      "n_cells": 6100
+    },
+    "Champawat": {
+      "shape": [
+        90,
+        71
+      ],
+      "n_cells": 6390
+    },
+    "Bijapur": {
+      "shape": [
+        131,
+        80
+      ],
+      "n_cells": 10480
+    }
+  },
+  "centroid_approximation_note": "Phase 3A rasters are built from Phase 2 event centroids, not raw detection positions. Multi-detection events are collapsed to one cell. Phase 3B will replace this with per-detection rasterization.",
+  "target_definition": "Binary raster for day t+1 derived from FIRMS satellite observations. This is a satellite-observation-derived PROXY TARGET, not ground truth. Limitations: cloud cover, overpass timing, confidence filtering, 375-m VIIRS pixels, sub-canopy fire misses.",
+  "quality_summary": {
+    "passed": true,
+    "n_issues": 0,
+    "cross_region_duplicates": 883,
+    "temporal_leakage_issues": 0,
+    "spatial_leakage_candidates": 7,
+    "train_test_overlap": 0
+  },
+  "sequence_counts": {
+    "total_by_split_len": {
+      "L3_train": 1448,
+      "L5_train": 1440,
+      "L3_val": 1448,
+      "L5_val": 1440,
+      "L3_test": 1448,
+      "L5_test": 1440
+    },
+    "usable_by_split_len": {
+      "L3_train": 764,
+      "L5_train": 838,
+      "L3_val": 759,
+      "L5_val": 828,
+      "L3_test": 847,
+      "L5_test": 939
+    }
+  },
+  "sequence_summaries": {
+    "Nainital": {
+      "train": [
+        {
+          "region": "Nainital",
+          "split": "train",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 217,
+          "n_nonusable_sequences": 145,
+          "n_sequences_with_positive_target": 171,
+          "n_sequences_usable_and_positive_target": 159,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Nainital",
+          "split": "train",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 238,
+          "n_nonusable_sequences": 122,
+          "n_sequences_with_positive_target": 171,
+          "n_sequences_usable_and_positive_target": 163,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "val": [
+        {
+          "region": "Nainital",
+          "split": "val",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 218,
+          "n_nonusable_sequences": 144,
+          "n_sequences_with_positive_target": 166,
+          "n_sequences_usable_and_positive_target": 157,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Nainital",
+          "split": "val",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 233,
+          "n_nonusable_sequences": 127,
+          "n_sequences_with_positive_target": 166,
+          "n_sequences_usable_and_positive_target": 158,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "test": [
+        {
+          "region": "Nainital",
+          "split": "test",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 241,
+          "n_nonusable_sequences": 121,
+          "n_sequences_with_positive_target": 171,
+          "n_sequences_usable_and_positive_target": 153,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Nainital",
+          "split": "test",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 267,
+          "n_nonusable_sequences": 93,
+          "n_sequences_with_positive_target": 170,
+          "n_sequences_usable_and_positive_target": 164,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ]
+    },
+    "Almora": {
+      "train": [
+        {
+          "region": "Almora",
+          "split": "train",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 135,
+          "n_nonusable_sequences": 227,
+          "n_sequences_with_positive_target": 113,
+          "n_sequences_usable_and_positive_target": 106,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Almora",
+          "split": "train",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 148,
+          "n_nonusable_sequences": 212,
+          "n_sequences_with_positive_target": 113,
+          "n_sequences_usable_and_positive_target": 109,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "val": [
+        {
+          "region": "Almora",
+          "split": "val",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 168,
+          "n_nonusable_sequences": 194,
+          "n_sequences_with_positive_target": 122,
+          "n_sequences_usable_and_positive_target": 109,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Almora",
+          "split": "val",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 190,
+          "n_nonusable_sequences": 170,
+          "n_sequences_with_positive_target": 122,
+          "n_sequences_usable_and_positive_target": 115,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "test": [
+        {
+          "region": "Almora",
+          "split": "test",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 217,
+          "n_nonusable_sequences": 145,
+          "n_sequences_with_positive_target": 161,
+          "n_sequences_usable_and_positive_target": 148,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Almora",
+          "split": "test",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 236,
+          "n_nonusable_sequences": 124,
+          "n_sequences_with_positive_target": 159,
+          "n_sequences_usable_and_positive_target": 153,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ]
+    },
+    "Champawat": {
+      "train": [
+        {
+          "region": "Champawat",
+          "split": "train",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 145,
+          "n_nonusable_sequences": 217,
+          "n_sequences_with_positive_target": 119,
+          "n_sequences_usable_and_positive_target": 112,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Champawat",
+          "split": "train",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 159,
+          "n_nonusable_sequences": 201,
+          "n_sequences_with_positive_target": 119,
+          "n_sequences_usable_and_positive_target": 114,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "val": [
+        {
+          "region": "Champawat",
+          "split": "val",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 124,
+          "n_nonusable_sequences": 238,
+          "n_sequences_with_positive_target": 84,
+          "n_sequences_usable_and_positive_target": 72,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Champawat",
+          "split": "val",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 145,
+          "n_nonusable_sequences": 215,
+          "n_sequences_with_positive_target": 84,
+          "n_sequences_usable_and_positive_target": 76,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "test": [
+        {
+          "region": "Champawat",
+          "split": "test",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 154,
+          "n_nonusable_sequences": 208,
+          "n_sequences_with_positive_target": 111,
+          "n_sequences_usable_and_positive_target": 99,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Champawat",
+          "split": "test",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 176,
+          "n_nonusable_sequences": 184,
+          "n_sequences_with_positive_target": 111,
+          "n_sequences_usable_and_positive_target": 102,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ]
+    },
+    "Bijapur": {
+      "train": [
+        {
+          "region": "Bijapur",
+          "split": "train",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 267,
+          "n_nonusable_sequences": 95,
+          "n_sequences_with_positive_target": 213,
+          "n_sequences_usable_and_positive_target": 197,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Bijapur",
+          "split": "train",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 293,
+          "n_nonusable_sequences": 67,
+          "n_sequences_with_positive_target": 212,
+          "n_sequences_usable_and_positive_target": 204,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "val": [
+        {
+          "region": "Bijapur",
+          "split": "val",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 249,
+          "n_nonusable_sequences": 113,
+          "n_sequences_with_positive_target": 196,
+          "n_sequences_usable_and_positive_target": 187,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Bijapur",
+          "split": "val",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 260,
+          "n_nonusable_sequences": 100,
+          "n_sequences_with_positive_target": 194,
+          "n_sequences_usable_and_positive_target": 191,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ],
+      "test": [
+        {
+          "region": "Bijapur",
+          "split": "test",
+          "seq_len": 3,
+          "stride": 1,
+          "n_total_sequences": 362,
+          "n_usable_sequences": 235,
+          "n_nonusable_sequences": 127,
+          "n_sequences_with_positive_target": 182,
+          "n_sequences_usable_and_positive_target": 167,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 120,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        },
+        {
+          "region": "Bijapur",
+          "split": "test",
+          "seq_len": 5,
+          "stride": 1,
+          "n_total_sequences": 360,
+          "n_usable_sequences": 260,
+          "n_nonusable_sequences": 100,
+          "n_sequences_with_positive_target": 180,
+          "n_sequences_usable_and_positive_target": 173,
+          "n_sequences_with_missing_input_day": 0,
+          "n_nonoverlapping_approx": 72,
+          "note_missing_days": "Missing-day rasters are all-zero (no fire detected). This is expected for monsoon/off-season days and is NOT a pipeline error."
+        }
+      ]
+    }
+  },
+  "files_written": [
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Nainital/train/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/train/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/train/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/train/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/train/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Nainital/val/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/val/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/val/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/val/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/val/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Nainital/test/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/test/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/test/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/test/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Nainital/test/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Almora/train/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/train/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/train/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/train/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/train/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Almora/val/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/val/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/val/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/val/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/val/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Almora/test/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/test/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/test/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/test/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Almora/test/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Champawat/train/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/train/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/train/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/train/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/train/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Champawat/val/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/val/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/val/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/val/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/val/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Champawat/test/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/test/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/test/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/test/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Champawat/test/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Bijapur/train/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/train/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/train/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/train/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/train/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Bijapur/val/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/val/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/val/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/val/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/val/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/processed/v1/Bijapur/test/daily_rasters.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/test/sequences_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/test/sequences_L3_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/test/sequences_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/v1/Bijapur/test/sequences_L5_meta.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/split_manifest.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/feature_schema.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/quality_report.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/grid_definitions.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/dataset_manifest.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/v1/README.json"
+  ]
+}

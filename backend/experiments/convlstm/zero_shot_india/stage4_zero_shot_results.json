@@ -1,0 +1,1006 @@
+[
+  {
+    "model_name": "ConvLSTM_L3",
+    "seq_len": 3,
+    "checkpoint_path": "models/convlstm/checkpoints/ConvLSTM_L3_best.pt",
+    "n_parameters": 65873,
+    "device_used": "mps",
+    "australia_test_metrics": {
+      "iou": 0.1355,
+      "f1": 0.2386,
+      "pr_auc": 0.0883,
+      "roc_auc": 0.729
+    },
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 737,
+        "n_total_cells": 2389200,
+        "pos_ratio": 0.00030847,
+        "threshold_used": 0.630029,
+        "pred_prob_mean": 0.023327,
+        "pred_prob_max": 0.632238,
+        "pred_above_threshold": 52,
+        "metrics": {
+          "iou": 0.024675324675324677,
+          "f1": 0.048162230671736375,
+          "precision": 0.36538461538461536,
+          "recall": 0.025780189959294438,
+          "pr_auc": 0.009982796602395297,
+          "roc_auc": 0.6467332243392026
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 800,
+        "n_total_cells": 2208200,
+        "pos_ratio": 0.00036229,
+        "threshold_used": 0.607494,
+        "pred_prob_mean": 0.023371,
+        "pred_prob_max": 0.632238,
+        "pred_above_threshold": 72,
+        "metrics": {
+          "iou": 0.027090694935217905,
+          "f1": 0.052752293577981654,
+          "precision": 0.3194444444444444,
+          "recall": 0.02875,
+          "pr_auc": 0.013666390425100481,
+          "roc_auc": 0.6257268086889555
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2313180,
+        "pos_ratio": 0.00028835,
+        "threshold_used": 0.608673,
+        "pred_prob_mean": 0.023317,
+        "pred_prob_max": 0.632238,
+        "pred_above_threshold": 78,
+        "metrics": {
+          "iou": 0.037604456824512536,
+          "f1": 0.07248322147651007,
+          "precision": 0.34615384615384615,
+          "recall": 0.04047976011994003,
+          "pr_auc": 0.017306048227818168,
+          "roc_auc": 0.6619126298832766
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1118,
+        "n_total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "threshold_used": 0.628535,
+        "pred_prob_mean": 0.023248,
+        "pred_prob_max": 0.632248,
+        "pred_above_threshold": 172,
+        "metrics": {
+          "iou": 0.08494533221194281,
+          "f1": 0.15658914728682172,
+          "precision": 0.5872093023255814,
+          "recall": 0.09033989266547406,
+          "pr_auc": 0.055658303362460367,
+          "roc_auc": 0.6890041180189785
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "group": "Uttarakhand",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "n_regions": 3,
+        "total_sequences": 1086,
+        "total_fire_cells": 2204,
+        "total_cells": 6910580,
+        "pos_ratio": 0.00031893,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.024675324675324677,
+            "f1": 0.048162230671736375,
+            "precision": 0.36538461538461536,
+            "recall": 0.025780189959294438,
+            "pr_auc": 0.009982796602395297,
+            "roc_auc": 0.6467332243392026
+          },
+          "Almora": {
+            "iou": 0.027090694935217905,
+            "f1": 0.052752293577981654,
+            "precision": 0.3194444444444444,
+            "recall": 0.02875,
+            "pr_auc": 0.013666390425100481,
+            "roc_auc": 0.6257268086889555
+          },
+          "Champawat": {
+            "iou": 0.037604456824512536,
+            "f1": 0.07248322147651007,
+            "precision": 0.34615384615384615,
+            "recall": 0.04047976011994003,
+            "pr_auc": 0.017306048227818168,
+            "roc_auc": 0.6619126298832766
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.02979,
+          "f1": 0.057799,
+          "precision": 0.343661,
+          "recall": 0.03167,
+          "pr_auc": 0.013652,
+          "roc_auc": 0.644791
+        }
+      },
+      "Chhattisgarh_Bijapur": {
+        "group": "Chhattisgarh_Bijapur",
+        "regions_included": [
+          "Bijapur"
+        ],
+        "n_regions": 1,
+        "total_sequences": 362,
+        "total_fire_cells": 1118,
+        "total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "per_region_metrics": {
+          "Bijapur": {
+            "iou": 0.08494533221194281,
+            "f1": 0.15658914728682172,
+            "precision": 0.5872093023255814,
+            "recall": 0.09033989266547406,
+            "pr_auc": 0.055658303362460367,
+            "roc_auc": 0.6890041180189785
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.084945,
+          "f1": 0.156589,
+          "precision": 0.587209,
+          "recall": 0.09034,
+          "pr_auc": 0.055658,
+          "roc_auc": 0.689004
+        }
+      },
+      "All_India": {
+        "group": "All_India",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "n_regions": 4,
+        "total_sequences": 1448,
+        "total_fire_cells": 3322,
+        "total_cells": 10704340,
+        "pos_ratio": 0.00031034,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.024675324675324677,
+            "f1": 0.048162230671736375,
+            "precision": 0.36538461538461536,
+            "recall": 0.025780189959294438,
+            "pr_auc": 0.009982796602395297,
+            "roc_auc": 0.6467332243392026
+          },
+          "Almora": {
+            "iou": 0.027090694935217905,
+            "f1": 0.052752293577981654,
+            "precision": 0.3194444444444444,
+            "recall": 0.02875,
+            "pr_auc": 0.013666390425100481,
+            "roc_auc": 0.6257268086889555
+          },
+          "Champawat": {
+            "iou": 0.037604456824512536,
+            "f1": 0.07248322147651007,
+            "precision": 0.34615384615384615,
+            "recall": 0.04047976011994003,
+            "pr_auc": 0.017306048227818168,
+            "roc_auc": 0.6619126298832766
+          },
+          "Bijapur": {
+            "iou": 0.08494533221194281,
+            "f1": 0.15658914728682172,
+            "precision": 0.5872093023255814,
+            "recall": 0.09033989266547406,
+            "pr_auc": 0.055658303362460367,
+            "roc_auc": 0.6890041180189785
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.043579,
+          "f1": 0.082497,
+          "precision": 0.404548,
+          "recall": 0.046337,
+          "pr_auc": 0.024153,
+          "roc_auc": 0.655844
+        }
+      }
+    },
+    "transfer_gaps_all_india": {
+      "iou": 0.091921,
+      "f1": 0.156103,
+      "pr_auc": 0.064147,
+      "roc_auc": 0.073156
+    }
+  },
+  {
+    "model_name": "ConvLSTM_L5",
+    "seq_len": 5,
+    "checkpoint_path": "models/convlstm/checkpoints/ConvLSTM_L5_best.pt",
+    "n_parameters": 65873,
+    "device_used": "mps",
+    "australia_test_metrics": {
+      "iou": 0.2169,
+      "f1": 0.3565,
+      "pr_auc": 0.1794,
+      "roc_auc": 0.7799
+    },
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 736,
+        "n_total_cells": 2376000,
+        "pos_ratio": 0.00030976,
+        "threshold_used": 0.898013,
+        "pred_prob_mean": 0.006584,
+        "pred_prob_max": 0.993877,
+        "pred_above_threshold": 1365,
+        "metrics": {
+          "iou": 0.07030056036678553,
+          "f1": 0.1313660161827701,
+          "precision": 0.1010989010989011,
+          "recall": 0.1875,
+          "pr_auc": 0.023404100649497453,
+          "roc_auc": 0.6132928536872753
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 795,
+        "n_total_cells": 2196000,
+        "pos_ratio": 0.00036202,
+        "threshold_used": 0.898013,
+        "pred_prob_mean": 0.007,
+        "pred_prob_max": 0.993877,
+        "pred_above_threshold": 1556,
+        "metrics": {
+          "iou": 0.06476449275362318,
+          "f1": 0.12165036154827732,
+          "precision": 0.09190231362467867,
+          "recall": 0.17987421383647798,
+          "pr_auc": 0.023690924227269032,
+          "roc_auc": 0.6349759463590162
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2300400,
+        "pos_ratio": 0.00028995,
+        "threshold_used": 0.898221,
+        "pred_prob_mean": 0.006492,
+        "pred_prob_max": 0.993883,
+        "pred_above_threshold": 1287,
+        "metrics": {
+          "iou": 0.08435072142064373,
+          "f1": 0.1555783009211873,
+          "precision": 0.11810411810411811,
+          "recall": 0.22788605697151423,
+          "pr_auc": 0.0379353945676566,
+          "roc_auc": 0.6425228653637768
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1116,
+        "n_total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "threshold_used": 0.916918,
+        "pred_prob_mean": 0.00651,
+        "pred_prob_max": 0.994165,
+        "pred_above_threshold": 948,
+        "metrics": {
+          "iou": 0.11869918699186992,
+          "f1": 0.21220930232558138,
+          "precision": 0.2310126582278481,
+          "recall": 0.19623655913978494,
+          "pr_auc": 0.0889300134740054,
+          "roc_auc": 0.6761840765648471
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "group": "Uttarakhand",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "n_regions": 3,
+        "total_sequences": 1080,
+        "total_fire_cells": 2198,
+        "total_cells": 6872400,
+        "pos_ratio": 0.00031983,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.07030056036678553,
+            "f1": 0.1313660161827701,
+            "precision": 0.1010989010989011,
+            "recall": 0.1875,
+            "pr_auc": 0.023404100649497453,
+            "roc_auc": 0.6132928536872753
+          },
+          "Almora": {
+            "iou": 0.06476449275362318,
+            "f1": 0.12165036154827732,
+            "precision": 0.09190231362467867,
+            "recall": 0.17987421383647798,
+            "pr_auc": 0.023690924227269032,
+            "roc_auc": 0.6349759463590162
+          },
+          "Champawat": {
+            "iou": 0.08435072142064373,
+            "f1": 0.1555783009211873,
+            "precision": 0.11810411810411811,
+            "recall": 0.22788605697151423,
+            "pr_auc": 0.0379353945676566,
+            "roc_auc": 0.6425228653637768
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.073139,
+          "f1": 0.136198,
+          "precision": 0.103702,
+          "recall": 0.19842,
+          "pr_auc": 0.028343,
+          "roc_auc": 0.630264
+        }
+      },
+      "Chhattisgarh_Bijapur": {
+        "group": "Chhattisgarh_Bijapur",
+        "regions_included": [
+          "Bijapur"
+        ],
+        "n_regions": 1,
+        "total_sequences": 360,
+        "total_fire_cells": 1116,
+        "total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "per_region_metrics": {
+          "Bijapur": {
+            "iou": 0.11869918699186992,
+            "f1": 0.21220930232558138,
+            "precision": 0.2310126582278481,
+            "recall": 0.19623655913978494,
+            "pr_auc": 0.0889300134740054,
+            "roc_auc": 0.6761840765648471
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.118699,
+          "f1": 0.212209,
+          "precision": 0.231013,
+          "recall": 0.196237,
+          "pr_auc": 0.08893,
+          "roc_auc": 0.676184
+        }
+      },
+      "All_India": {
+        "group": "All_India",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "n_regions": 4,
+        "total_sequences": 1440,
+        "total_fire_cells": 3314,
+        "total_cells": 10645200,
+        "pos_ratio": 0.00031131,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.07030056036678553,
+            "f1": 0.1313660161827701,
+            "precision": 0.1010989010989011,
+            "recall": 0.1875,
+            "pr_auc": 0.023404100649497453,
+            "roc_auc": 0.6132928536872753
+          },
+          "Almora": {
+            "iou": 0.06476449275362318,
+            "f1": 0.12165036154827732,
+            "precision": 0.09190231362467867,
+            "recall": 0.17987421383647798,
+            "pr_auc": 0.023690924227269032,
+            "roc_auc": 0.6349759463590162
+          },
+          "Champawat": {
+            "iou": 0.08435072142064373,
+            "f1": 0.1555783009211873,
+            "precision": 0.11810411810411811,
+            "recall": 0.22788605697151423,
+            "pr_auc": 0.0379353945676566,
+            "roc_auc": 0.6425228653637768
+          },
+          "Bijapur": {
+            "iou": 0.11869918699186992,
+            "f1": 0.21220930232558138,
+            "precision": 0.2310126582278481,
+            "recall": 0.19623655913978494,
+            "pr_auc": 0.0889300134740054,
+            "roc_auc": 0.6761840765648471
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.084529,
+          "f1": 0.155201,
+          "precision": 0.135529,
+          "recall": 0.197874,
+          "pr_auc": 0.04349,
+          "roc_auc": 0.641744
+        }
+      }
+    },
+    "transfer_gaps_all_india": {
+      "iou": 0.132371,
+      "f1": 0.201299,
+      "pr_auc": 0.13591,
+      "roc_auc": 0.138156
+    }
+  },
+  {
+    "model_name": "AttentionConvLSTM_L3",
+    "seq_len": 3,
+    "checkpoint_path": "models/convlstm/checkpoints/AttentionConvLSTM_L3_best.pt",
+    "n_parameters": 70546,
+    "device_used": "mps",
+    "australia_test_metrics": {
+      "iou": 0.2838,
+      "f1": 0.4421,
+      "pr_auc": 0.246,
+      "roc_auc": 0.7511
+    },
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 737,
+        "n_total_cells": 2389200,
+        "pos_ratio": 0.00030847,
+        "threshold_used": 0.977226,
+        "pred_prob_mean": 0.084445,
+        "pred_prob_max": 0.999889,
+        "pred_above_threshold": 676,
+        "metrics": {
+          "iou": 0.11084905660377359,
+          "f1": 0.19957537154989385,
+          "precision": 0.20857988165680474,
+          "recall": 0.19131614654002713,
+          "pr_auc": 0.053761466615835106,
+          "roc_auc": 0.5658513167314073
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 800,
+        "n_total_cells": 2208200,
+        "pos_ratio": 0.00036229,
+        "threshold_used": 0.977226,
+        "pred_prob_mean": 0.084156,
+        "pred_prob_max": 0.999886,
+        "pred_above_threshold": 784,
+        "metrics": {
+          "iou": 0.1076923076923077,
+          "f1": 0.19444444444444445,
+          "precision": 0.19642857142857142,
+          "recall": 0.1925,
+          "pr_auc": 0.055316764051662366,
+          "roc_auc": 0.6139850262186282
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2313180,
+        "pos_ratio": 0.00028835,
+        "threshold_used": 0.975441,
+        "pred_prob_mean": 0.08473,
+        "pred_prob_max": 0.999887,
+        "pred_above_threshold": 678,
+        "metrics": {
+          "iou": 0.12740989103101424,
+          "f1": 0.22602230483271377,
+          "precision": 0.22418879056047197,
+          "recall": 0.22788605697151423,
+          "pr_auc": 0.07235784166713446,
+          "roc_auc": 0.6035380456074275
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 3,
+        "n_sequences": 362,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1118,
+        "n_total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "threshold_used": 0.975441,
+        "pred_prob_mean": 0.088511,
+        "pred_prob_max": 0.999888,
+        "pred_above_threshold": 1088,
+        "metrics": {
+          "iou": 0.14836022904737117,
+          "f1": 0.2583862194016319,
+          "precision": 0.2619485294117647,
+          "recall": 0.2549194991055456,
+          "pr_auc": 0.1265715950794286,
+          "roc_auc": 0.6346617592479622
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "group": "Uttarakhand",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "n_regions": 3,
+        "total_sequences": 1086,
+        "total_fire_cells": 2204,
+        "total_cells": 6910580,
+        "pos_ratio": 0.00031893,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.11084905660377359,
+            "f1": 0.19957537154989385,
+            "precision": 0.20857988165680474,
+            "recall": 0.19131614654002713,
+            "pr_auc": 0.053761466615835106,
+            "roc_auc": 0.5658513167314073
+          },
+          "Almora": {
+            "iou": 0.1076923076923077,
+            "f1": 0.19444444444444445,
+            "precision": 0.19642857142857142,
+            "recall": 0.1925,
+            "pr_auc": 0.055316764051662366,
+            "roc_auc": 0.6139850262186282
+          },
+          "Champawat": {
+            "iou": 0.12740989103101424,
+            "f1": 0.22602230483271377,
+            "precision": 0.22418879056047197,
+            "recall": 0.22788605697151423,
+            "pr_auc": 0.07235784166713446,
+            "roc_auc": 0.6035380456074275
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.115317,
+          "f1": 0.206681,
+          "precision": 0.209732,
+          "recall": 0.203901,
+          "pr_auc": 0.060479,
+          "roc_auc": 0.594458
+        }
+      },
+      "Chhattisgarh_Bijapur": {
+        "group": "Chhattisgarh_Bijapur",
+        "regions_included": [
+          "Bijapur"
+        ],
+        "n_regions": 1,
+        "total_sequences": 362,
+        "total_fire_cells": 1118,
+        "total_cells": 3793760,
+        "pos_ratio": 0.00029469,
+        "per_region_metrics": {
+          "Bijapur": {
+            "iou": 0.14836022904737117,
+            "f1": 0.2583862194016319,
+            "precision": 0.2619485294117647,
+            "recall": 0.2549194991055456,
+            "pr_auc": 0.1265715950794286,
+            "roc_auc": 0.6346617592479622
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.14836,
+          "f1": 0.258386,
+          "precision": 0.261949,
+          "recall": 0.254919,
+          "pr_auc": 0.126572,
+          "roc_auc": 0.634662
+        }
+      },
+      "All_India": {
+        "group": "All_India",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "n_regions": 4,
+        "total_sequences": 1448,
+        "total_fire_cells": 3322,
+        "total_cells": 10704340,
+        "pos_ratio": 0.00031034,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.11084905660377359,
+            "f1": 0.19957537154989385,
+            "precision": 0.20857988165680474,
+            "recall": 0.19131614654002713,
+            "pr_auc": 0.053761466615835106,
+            "roc_auc": 0.5658513167314073
+          },
+          "Almora": {
+            "iou": 0.1076923076923077,
+            "f1": 0.19444444444444445,
+            "precision": 0.19642857142857142,
+            "recall": 0.1925,
+            "pr_auc": 0.055316764051662366,
+            "roc_auc": 0.6139850262186282
+          },
+          "Champawat": {
+            "iou": 0.12740989103101424,
+            "f1": 0.22602230483271377,
+            "precision": 0.22418879056047197,
+            "recall": 0.22788605697151423,
+            "pr_auc": 0.07235784166713446,
+            "roc_auc": 0.6035380456074275
+          },
+          "Bijapur": {
+            "iou": 0.14836022904737117,
+            "f1": 0.2583862194016319,
+            "precision": 0.2619485294117647,
+            "recall": 0.2549194991055456,
+            "pr_auc": 0.1265715950794286,
+            "roc_auc": 0.6346617592479622
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.123578,
+          "f1": 0.219607,
+          "precision": 0.222786,
+          "recall": 0.216655,
+          "pr_auc": 0.077002,
+          "roc_auc": 0.604509
+        }
+      }
+    },
+    "transfer_gaps_all_india": {
+      "iou": 0.160222,
+      "f1": 0.222493,
+      "pr_auc": 0.168998,
+      "roc_auc": 0.146591
+    }
+  },
+  {
+    "model_name": "AttentionConvLSTM_L5",
+    "seq_len": 5,
+    "checkpoint_path": "models/convlstm/checkpoints/AttentionConvLSTM_L5_mps_best.pt",
+    "n_parameters": 70546,
+    "device_used": "mps",
+    "australia_test_metrics": {
+      "iou": 0.2131,
+      "f1": 0.3513,
+      "pr_auc": 0.22,
+      "roc_auc": 0.7648
+    },
+    "region_results": [
+      {
+        "region": "Nainital",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          60,
+          110
+        ],
+        "n_fire_cells": 736,
+        "n_total_cells": 2376000,
+        "pos_ratio": 0.00030976,
+        "threshold_used": 0.774543,
+        "pred_prob_mean": 0.316869,
+        "pred_prob_max": 0.997034,
+        "pred_above_threshold": 1239,
+        "metrics": {
+          "iou": 0.07512248230811105,
+          "f1": 0.13974683544303798,
+          "precision": 0.11138014527845036,
+          "recall": 0.1875,
+          "pr_auc": 0.033119497939059266,
+          "roc_auc": 0.5943441364742029
+        }
+      },
+      {
+        "region": "Almora",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          61,
+          100
+        ],
+        "n_fire_cells": 795,
+        "n_total_cells": 2196000,
+        "pos_ratio": 0.00036202,
+        "threshold_used": 0.765977,
+        "pred_prob_mean": 0.315872,
+        "pred_prob_max": 0.997034,
+        "pred_above_threshold": 1455,
+        "metrics": {
+          "iou": 0.07347328244274809,
+          "f1": 0.1368888888888889,
+          "precision": 0.10584192439862543,
+          "recall": 0.19371069182389938,
+          "pr_auc": 0.03596806493801889,
+          "roc_auc": 0.6531483598493165
+        }
+      },
+      {
+        "region": "Champawat",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          90,
+          71
+        ],
+        "n_fire_cells": 667,
+        "n_total_cells": 2300400,
+        "pos_ratio": 0.00028995,
+        "threshold_used": 0.778152,
+        "pred_prob_mean": 0.319983,
+        "pred_prob_max": 0.997034,
+        "pred_above_threshold": 1157,
+        "metrics": {
+          "iou": 0.09025702331141662,
+          "f1": 0.16557017543859648,
+          "precision": 0.13050993949870354,
+          "recall": 0.22638680659670166,
+          "pr_auc": 0.051389308224662096,
+          "roc_auc": 0.6452195873874574
+        }
+      },
+      {
+        "region": "Bijapur",
+        "seq_len": 5,
+        "n_sequences": 360,
+        "spatial_shape": [
+          131,
+          80
+        ],
+        "n_fire_cells": 1116,
+        "n_total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "threshold_used": 0.946827,
+        "pred_prob_mean": 0.336408,
+        "pred_prob_max": 0.997034,
+        "pred_above_threshold": 446,
+        "metrics": {
+          "iou": 0.13435003631082063,
+          "f1": 0.23687580025608196,
+          "precision": 0.4147982062780269,
+          "recall": 0.16577060931899643,
+          "pr_auc": 0.1022343572719698,
+          "roc_auc": 0.64635130214921
+        }
+      }
+    ],
+    "aggregates": {
+      "Uttarakhand": {
+        "group": "Uttarakhand",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat"
+        ],
+        "n_regions": 3,
+        "total_sequences": 1080,
+        "total_fire_cells": 2198,
+        "total_cells": 6872400,
+        "pos_ratio": 0.00031983,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.07512248230811105,
+            "f1": 0.13974683544303798,
+            "precision": 0.11138014527845036,
+            "recall": 0.1875,
+            "pr_auc": 0.033119497939059266,
+            "roc_auc": 0.5943441364742029
+          },
+          "Almora": {
+            "iou": 0.07347328244274809,
+            "f1": 0.1368888888888889,
+            "precision": 0.10584192439862543,
+            "recall": 0.19371069182389938,
+            "pr_auc": 0.03596806493801889,
+            "roc_auc": 0.6531483598493165
+          },
+          "Champawat": {
+            "iou": 0.09025702331141662,
+            "f1": 0.16557017543859648,
+            "precision": 0.13050993949870354,
+            "recall": 0.22638680659670166,
+            "pr_auc": 0.051389308224662096,
+            "roc_auc": 0.6452195873874574
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.079618,
+          "f1": 0.147402,
+          "precision": 0.115911,
+          "recall": 0.202532,
+          "pr_auc": 0.040159,
+          "roc_auc": 0.630904
+        }
+      },
+      "Chhattisgarh_Bijapur": {
+        "group": "Chhattisgarh_Bijapur",
+        "regions_included": [
+          "Bijapur"
+        ],
+        "n_regions": 1,
+        "total_sequences": 360,
+        "total_fire_cells": 1116,
+        "total_cells": 3772800,
+        "pos_ratio": 0.0002958,
+        "per_region_metrics": {
+          "Bijapur": {
+            "iou": 0.13435003631082063,
+            "f1": 0.23687580025608196,
+            "precision": 0.4147982062780269,
+            "recall": 0.16577060931899643,
+            "pr_auc": 0.1022343572719698,
+            "roc_auc": 0.64635130214921
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.13435,
+          "f1": 0.236876,
+          "precision": 0.414798,
+          "recall": 0.165771,
+          "pr_auc": 0.102234,
+          "roc_auc": 0.646351
+        }
+      },
+      "All_India": {
+        "group": "All_India",
+        "regions_included": [
+          "Nainital",
+          "Almora",
+          "Champawat",
+          "Bijapur"
+        ],
+        "n_regions": 4,
+        "total_sequences": 1440,
+        "total_fire_cells": 3314,
+        "total_cells": 10645200,
+        "pos_ratio": 0.00031131,
+        "per_region_metrics": {
+          "Nainital": {
+            "iou": 0.07512248230811105,
+            "f1": 0.13974683544303798,
+            "precision": 0.11138014527845036,
+            "recall": 0.1875,
+            "pr_auc": 0.033119497939059266,
+            "roc_auc": 0.5943441364742029
+          },
+          "Almora": {
+            "iou": 0.07347328244274809,
+            "f1": 0.1368888888888889,
+            "precision": 0.10584192439862543,
+            "recall": 0.19371069182389938,
+            "pr_auc": 0.03596806493801889,
+            "roc_auc": 0.6531483598493165
+          },
+          "Champawat": {
+            "iou": 0.09025702331141662,
+            "f1": 0.16557017543859648,
+            "precision": 0.13050993949870354,
+            "recall": 0.22638680659670166,
+            "pr_auc": 0.051389308224662096,
+            "roc_auc": 0.6452195873874574
+          },
+          "Bijapur": {
+            "iou": 0.13435003631082063,
+            "f1": 0.23687580025608196,
+            "precision": 0.4147982062780269,
+            "recall": 0.16577060931899643,
+            "pr_auc": 0.1022343572719698,
+            "roc_auc": 0.64635130214921
+          }
+        },
+        "macro_avg_metrics": {
+          "iou": 0.093301,
+          "f1": 0.16977,
+          "precision": 0.190633,
+          "recall": 0.193342,
+          "pr_auc": 0.055678,
+          "roc_auc": 0.634766
+        }
+      }
+    },
+    "transfer_gaps_all_india": {
+      "iou": 0.119799,
+      "f1": 0.18153,
+      "pr_auc": 0.164322,
+      "roc_auc": 0.130034
+    }
+  }
+]

@@ -1,0 +1,5 @@
+Region,Zero-Shot IoU,Fine-Tuned IoU,Absolute IoU Gain,Relative IoU Gain (%),Zero-Shot F1,Fine-Tuned F1,F1 Gain,Result Type
+Nainital (Uttarakhand),0.1108,0.1111,0.0003,0.24%,0.1996,0.2000,0.0004,MODEL-PREDICTED
+Almora (Uttarakhand),0.1077,0.1097,0.0020,1.89%,0.1944,0.1978,0.0033,MODEL-PREDICTED
+Champawat (Uttarakhand),0.1274,0.1374,0.0100,7.82%,0.2260,0.2416,0.0155,MODEL-PREDICTED
+Bijapur (Chhattisgarh),0.1484,0.1531,0.0047,3.19%,0.2584,0.2655,0.0072,MODEL-PREDICTED

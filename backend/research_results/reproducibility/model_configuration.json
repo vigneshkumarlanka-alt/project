@@ -1,0 +1,116 @@
+{
+  "production_model": "AttentionConvLSTM_L3",
+  "architecture_class": "AttentionConvLSTMModel",
+  "n_parameters": 70546,
+  "input_shape": "[B, T, 1, H, W]  (B=batch, T=3, C=1 binary fire mask, H=region_height, W=region_width)",
+  "seq_len": 3,
+  "channels": 1,
+  "input_feature": "binary fire mask (0.0 / 1.0)",
+  "hidden_channels": [
+    32,
+    16
+  ],
+  "kernel_size": 3,
+  "dropout": 0.1,
+  "spatial_resolution_deg_per_pixel": "approx 0.01 degrees (~1.1 km at Indian latitudes)",
+  "pretraining": {
+    "dataset": "Australia_NSW_BlackSummer",
+    "source": "NASA FIRMS VIIRS_SNPP_SP",
+    "period": "2019-09-01 to 2020-03-31",
+    "train_n": 1428,
+    "val_n": 336,
+    "test_n": 684,
+    "batch_size": 8,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR",
+    "max_epochs": 50,
+    "patience": 7,
+    "early_stopping_metric": "val PR-AUC",
+    "pos_weight_cap": 200.0,
+    "loss_function": "BCEWithLogitsLoss",
+    "seed": 42,
+    "best_epoch": 7,
+    "total_epochs_run": 14,
+    "training_time_sec": 1753.4,
+    "device": "cpu"
+  },
+  "fine_tuning": {
+    "dataset": "India (Nainital, Almora, Champawat, Bijapur) \u2014 per-region models",
+    "train_year": 2021,
+    "val_year": 2022,
+    "test_year": 2023,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.0001,
+    "batch_size": 8,
+    "max_epochs": 30,
+    "patience": 7,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR",
+    "gradient_clip_max_norm": 1.0,
+    "seed": 42,
+    "scope": "Full model (all layers unfrozen)",
+    "threshold_protocol": "PRIMARY: frozen from India VAL (2022) predictions at best epoch",
+    "device": "mps"
+  },
+  "regions": {
+    "Nainital": {
+      "bbox_deg": {
+        "west": 79.0,
+        "south": 29.0,
+        "east": 80.0,
+        "north": 30.0
+      },
+      "grid_shape": [
+        60,
+        110
+      ]
+    },
+    "Almora": {
+      "bbox_deg": {
+        "west": 79.3,
+        "south": 29.4,
+        "east": 80.3,
+        "north": 30.4
+      },
+      "grid_shape": [
+        61,
+        100
+      ]
+    },
+    "Champawat": {
+      "bbox_deg": {
+        "west": 79.9,
+        "south": 29.2,
+        "east": 80.6,
+        "north": 30.1
+      },
+      "grid_shape": [
+        90,
+        71
+      ]
+    },
+    "Bijapur": {
+      "bbox_deg": {
+        "west": 80.7,
+        "south": 18.5,
+        "east": 81.5,
+        "north": 19.8
+      },
+      "grid_shape": [
+        131,
+        80
+      ]
+    }
+  },
+  "result_type": "OBSERVED",
+  "source_files": [
+    "backend/experiments/convlstm/all_experiments_results.json",
+    "backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json",
+    "backend/models/convlstm/convlstm.py",
+    "backend/models/convlstm/attention_convlstm.py",
+    "backend/models/convlstm/trainer.py",
+    "backend/app/services/spread_predictor.py"
+  ]
+}

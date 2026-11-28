@@ -1,0 +1,5 @@
+Experiment,Description,Training Data,Test Data,Status
+A,International baseline — Australia pretraining,Australia NSW 2019-2020,Australia NSW held-out test set,COMPLETED
+B,Zero-shot India transfer,Australia NSW 2019-2020 (no Indian data),India regions 2023,COMPLETED
+C,India region fine-tuning,India 2021 (per region) + Australia pretrain,India 2023 (per region),COMPLETED
+D,"Cross-region transfer (UK→CG, CG→UK)",N/A,N/A,NOT_IMPLEMENTED

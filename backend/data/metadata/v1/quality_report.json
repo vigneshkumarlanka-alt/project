@@ -1,0 +1,218 @@
+{
+  "version": "v1",
+  "regions_checked": [
+    "Nainital",
+    "Almora",
+    "Champawat",
+    "Bijapur"
+  ],
+  "total_events_checked": 8477,
+  "overall_passed": true,
+  "n_issues_total": 0,
+  "n_issues_by_check": {},
+  "n_cross_region_duplicates": 883,
+  "cross_region_duplicate_pairs": [
+    {
+      "region_a": "Nainital",
+      "event_a_id": "5",
+      "region_b": "Almora",
+      "event_b_id": "0",
+      "centroid_lat": 29.4049,
+      "centroid_lon": 79.5222,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "6",
+      "region_b": "Almora",
+      "event_b_id": "2",
+      "centroid_lat": 29.4937,
+      "centroid_lon": 79.91420000000001,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "7",
+      "region_b": "Almora",
+      "event_b_id": "3",
+      "centroid_lat": 29.5406,
+      "centroid_lon": 79.4434,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "8",
+      "region_b": "Almora",
+      "event_b_id": "4",
+      "centroid_lat": 29.614600000000003,
+      "centroid_lon": 79.18560000000001,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "9",
+      "region_b": "Almora",
+      "event_b_id": "5",
+      "centroid_lat": 29.6365,
+      "centroid_lon": 79.8318,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "12",
+      "region_b": "Almora",
+      "event_b_id": "14",
+      "centroid_lat": 29.6236,
+      "centroid_lon": 79.56280000000001,
+      "start": "2021-01-01",
+      "end": "2021-01-02"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "13",
+      "region_b": "Almora",
+      "event_b_id": "15",
+      "centroid_lat": 29.689500000000002,
+      "centroid_lon": 79.3121,
+      "start": "2021-01-01",
+      "end": "2021-01-01"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "15",
+      "region_b": "Almora",
+      "event_b_id": "23",
+      "centroid_lat": 29.648200000000003,
+      "centroid_lon": 79.4798,
+      "start": "2021-01-02",
+      "end": "2021-01-02"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "16",
+      "region_b": "Almora",
+      "event_b_id": "30",
+      "centroid_lat": 29.578400000000002,
+      "centroid_lon": 79.1703,
+      "start": "2021-01-08",
+      "end": "2021-01-08"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "17",
+      "region_b": "Almora",
+      "event_b_id": "33",
+      "centroid_lat": 29.697100000000002,
+      "centroid_lon": 79.5044,
+      "start": "2021-01-10",
+      "end": "2021-01-10"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "18",
+      "region_b": "Almora",
+      "event_b_id": "37",
+      "centroid_lat": 29.4233,
+      "centroid_lon": 79.7947,
+      "start": "2021-01-11",
+      "end": "2021-01-11"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "20",
+      "region_b": "Almora",
+      "event_b_id": "38",
+      "centroid_lat": 29.697300000000002,
+      "centroid_lon": 79.6096,
+      "start": "2021-01-12",
+      "end": "2021-01-12"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "21",
+      "region_b": "Almora",
+      "event_b_id": "40",
+      "centroid_lat": 29.442800000000002,
+      "centroid_lon": 79.7398,
+      "start": "2021-01-13",
+      "end": "2021-01-13"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "23",
+      "region_b": "Almora",
+      "event_b_id": "41",
+      "centroid_lat": 29.4417,
+      "centroid_lon": 79.7326,
+      "start": "2021-01-16",
+      "end": "2021-01-16"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "24",
+      "region_b": "Almora",
+      "event_b_id": "42",
+      "centroid_lat": 29.633100000000002,
+      "centroid_lon": 79.49300000000001,
+      "start": "2021-01-16",
+      "end": "2021-01-16"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "25",
+      "region_b": "Almora",
+      "event_b_id": "43",
+      "centroid_lat": 29.672700000000003,
+      "centroid_lon": 79.0899,
+      "start": "2021-01-17",
+      "end": "2021-01-17"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "26",
+      "region_b": "Almora",
+      "event_b_id": "44",
+      "centroid_lat": 29.675600000000003,
+      "centroid_lon": 79.23190000000001,
+      "start": "2021-01-17",
+      "end": "2021-01-17"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "29",
+      "region_b": "Almora",
+      "event_b_id": "48",
+      "centroid_lat": 29.544500000000003,
+      "centroid_lon": 79.6406,
+      "start": "2021-01-20",
+      "end": "2021-01-20"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "30",
+      "region_b": "Almora",
+      "event_b_id": "50",
+      "centroid_lat": 29.578000000000003,
+      "centroid_lon": 79.7658,
+      "start": "2021-01-21",
+      "end": "2021-01-22"
+    },
+    {
+      "region_a": "Nainital",
+      "event_a_id": "32",
+      "region_b": "Almora",
+      "event_b_id": "55",
+      "centroid_lat": 29.468500000000002,
+      "centroid_lon": 79.4002,
+      "start": "2021-01-21",
+      "end": "2021-01-21"
+    }
+  ],
+  "train_test_overlap_violations": [],
+  "issues_sample": []
+}

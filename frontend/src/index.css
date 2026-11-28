@@ -1,0 +1,668 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design Tokens ─────────────────────────────────────────────────────── */
+/* Default: LIGHT theme */
+:root {
+  --bg-base:         #f0f4f8;
+  --bg-surface:      rgba(255,255,255,0.96);
+  --bg-surface2:     rgba(248,250,253,0.98);
+  --bg-glass:        rgba(255,255,255,0.82);
+  --bg-glass-hover:  rgba(255,255,255,0.94);
+  --border:          rgba(0,0,0,0.07);
+  --border-strong:   rgba(0,0,0,0.13);
+  --text-primary:    #1a1e24;
+  --text-secondary:  rgba(26,30,36,0.62);
+  --text-tertiary:   rgba(26,30,36,0.40);
+
+  --ember:           #c93f1a;
+  --ember-glow:      rgba(201,63,26,0.22);
+  --ember-dim:       rgba(201,63,26,0.09);
+
+  --spread:          #d05020;
+  --spread-glow:     rgba(208,80,32,0.18);
+
+  --smoke:           #0082a0;
+  --smoke-dim:       rgba(0,130,160,0.09);
+
+  --green:           #1a9940;
+  --yellow:          #a07600;
+  --blue:            #005fcc;
+
+  --shadow-panel:    0 6px 28px rgba(0,0,0,0.10), 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-sm:       0 2px 8px rgba(0,0,0,0.08);
+
+  --radius-panel:    16px;
+  --radius-btn:      10px;
+  --transition:      all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Light map — crisp, no filter applied */
+  --map-filter: brightness(1.01) contrast(0.99) saturate(0.92);
+
+  /* Icon backgrounds for light theme */
+  --icon-bg:         rgba(255,255,255,0.90);
+  --icon-bg-dark:    rgba(255,255,255,0.85);
+}
+
+/* ─── Global Resets ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Leaflet Cinematic Styling ─────────────────────────────────────────── */
+.leaflet-container {
+  background: var(--bg-base);
+  font-family: inherit;
+  height: 100%;
+  width: 100%;
+}
+
+.leaflet-container img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+/* Apply tile filter (identity in light mode, cinematic in dark) */
+.map-tile-layer {
+  filter: var(--map-filter);
+  transition: filter 0.5s ease;
+}
+
+/* Custom popup styling */
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--bg-glass) !important;
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  color: var(--text-primary) !important;
+  box-shadow: var(--shadow-panel) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 14px !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+.leaflet-popup-content {
+  margin: 0 !important;
+}
+.leaflet-popup-close-button {
+  color: var(--text-tertiary) !important;
+  font-size: 18px !important;
+  top: 10px !important;
+  right: 12px !important;
+  transition: color 0.2s;
+}
+.leaflet-popup-close-button:hover {
+  color: var(--text-primary) !important;
+}
+
+/* Zoom controls hidden — custom ones used */
+.leaflet-control-zoom {
+  display: none !important;
+}
+
+/* Attribution – minimal */
+.leaflet-control-attribution {
+  background: transparent !important;
+  color: var(--text-tertiary) !important;
+  font-size: 10px !important;
+  text-shadow: none;
+  border: none !important;
+}
+.leaflet-control-attribution a {
+  color: var(--text-secondary) !important;
+}
+
+/* ─── Leaflet Tooltip ───────────────────────────────────────────────────── */
+.leaflet-tooltip {
+  background: var(--bg-surface2) !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--text-primary) !important;
+  border-radius: 8px !important;
+  font-size: 12px !important;
+  font-family: inherit !important;
+  box-shadow: var(--shadow-sm) !important;
+  padding: 6px 12px !important;
+  backdrop-filter: blur(8px);
+}
+.leaflet-tooltip-bottom::before,
+.leaflet-tooltip-top::before {
+  border-bottom-color: var(--border-strong) !important;
+  border-top-color: var(--border-strong) !important;
+}
+
+/* ─── Glass Utility ─────────────────────────────────────────────────────── */
+.glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-panel);
+  transition: var(--transition);
+}
+
+.glass-sm {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+/* ─── Scrollbars ────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 2px; }
+
+/* ─── Advanced Fire Animation (SVG/CSS) ─────────────────────────────────── */
+@keyframes fireCorePulse {
+  0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 10px 4px rgba(255,160,60,0.8), 0 0 4px 2px rgba(255,80,0,1); }
+  50%       { opacity: 0.88; transform: scale(0.88); box-shadow: 0 0 16px 6px rgba(255,160,60,0.9), 0 0 6px 3px rgba(255,80,0,1); }
+}
+
+@keyframes fireGlowPulse {
+  0%, 100% { opacity: 0.55; transform: scale(1);    }
+  50%       { opacity: 0.80; transform: scale(1.08); }
+}
+
+@keyframes fireHaloExpand {
+  0%   { transform: scale(0.7); opacity: 0.7; }
+  60%  { opacity: 0.25; }
+  100% { transform: scale(2.8); opacity: 0; }
+}
+
+/* Heat shimmer */
+@keyframes heatShimmer {
+  0%, 100% { filter: blur(2px) brightness(1);   opacity: 0.5; }
+  50%       { filter: blur(4px) brightness(1.15); opacity: 0.7; }
+}
+
+/* ─── Spread Contours Animation ─────────────────────────────────────────── */
+@keyframes contourPulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.98); }
+  50%       { opacity: 0.6; transform: scale(1.02); }
+}
+
+@keyframes flowGradient {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes particleDrift {
+  0%   { transform: translate(0, 0) scale(1); opacity: 0; }
+  20%  { opacity: 0.8; }
+  80%  { opacity: 0.8; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0; }
+}
+
+/* ─── Evacuation Route Lines ─────────────────────────────────────────────── */
+/* Route line styles are applied via Leaflet Polyline pathOptions in MapView.jsx */
+/* Solid = OSRM road route, Dashed = straight-line estimate */
+
+/* ─── UI Keyframes ──────────────────────────────────────────────────────── */
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes slideRight {
+  from { transform: translateX(-20px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+@keyframes slideLeft {
+  from { transform: translateX(20px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to   { transform: scale(1);    opacity: 1; }
+}
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+.anim-slide-up    { animation: slideUp   0.4s cubic-bezier(0.25,0.46,0.45,0.94) both; }
+.anim-slide-right { animation: slideRight 0.4s cubic-bezier(0.25,0.46,0.45,0.94) both; }
+.anim-slide-left  { animation: slideLeft  0.4s cubic-bezier(0.25,0.46,0.45,0.94) both; }
+.anim-fade-in     { animation: fadeIn    0.5s ease both; }
+.anim-scale-in    { animation: scaleIn   0.3s cubic-bezier(0.25,0.46,0.45,0.94) both; }
+
+/* ─── Reduced motion ────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.1ms !important;
+  }
+}
+
+/* ─── Timeline ──────────────────────────────────────────────────────────── */
+input[type="range"].timeline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border-strong);
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"].timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 0 3px var(--ember-glow);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+input[type="range"].timeline-slider::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 0 5px var(--ember-glow);
+}
+
+/* ─── Popup card ────────────────────────────────────────────────────────── */
+.fire-popup { padding: 16px 18px; min-width: 240px; }
+.fire-popup-header {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ember);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fire-popup-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 4px 0;
+}
+.fire-popup-row span:last-child {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-family: var(--font-mono);
+}
+
+/* ─── Data Freshness Status Badges ─────────────────────────────────────── */
+.badge-live {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--green); background: rgba(26,153,64,0.10);
+  border: 1px solid rgba(26,153,64,0.28); border-radius: 5px;
+  padding: 2px 7px;
+}
+.badge-delayed {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--yellow); background: rgba(160,118,0,0.10);
+  border: 1px solid rgba(160,118,0,0.28); border-radius: 5px;
+  padding: 2px 7px;
+}
+.badge-stale, .badge-offline {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--ember); background: var(--ember-dim);
+  border: 1px solid rgba(201,63,26,0.28); border-radius: 5px;
+  padding: 2px 7px;
+}
+.badge-demo {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--smoke); background: var(--smoke-dim);
+  border: 1px solid rgba(0,130,160,0.28); border-radius: 5px;
+  padding: 2px 7px;
+}
+
+/* ─── Alert Toast ────────────────────────────────────────────────────── */
+@keyframes toastIn {
+  from { transform: translateY(12px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+.alert-toast {
+  animation: toastIn 0.35s cubic-bezier(0.25,0.46,0.45,0.94) both;
+}
+
+/* ─── Shelter availability-unknown label ─────────────────────────────── */
+.shelter-availability-unknown {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+/* ─── Monitoring panel scrollbar override ────────────────────────────── */
+.live-monitoring-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* ─── Source attribution text ─────────────────────────────────────────── */
+.source-attribution {
+  font-size: 9px;
+  color: var(--text-tertiary);
+  text-align: right;
+  margin-top: 4px;
+}
+
+/* ─── Dashboard Page Layout ──────────────────────────────────────────────── */
+.dashboard-page {
+  min-height: 100vh;
+  background: var(--bg-base);
+  overflow-y: auto;
+}
+
+/* ─── Stats Pill ─────────────────────────────────────────────────────────── */
+.stats-pill {
+  position: relative;
+  z-index: 950;
+}
+
+/* ─── Page Transitions ───────────────────────────────────────────────────── */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.page-enter {
+  animation: pageFadeIn 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+/* ─── Responsive: Tablet (≤ 1024px) ────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .map-left-rail { gap: 8px; }
+}
+
+/* ─── Responsive: Mobile (≤ 768px) ──────────────────────────────────────── */
+@media (max-width: 768px) {
+  /* Hide the left rail on mobile — use the stats pill to access dashboard */
+  .map-left-rail { display: none !important; }
+
+  .stats-pill { transform: scale(0.9); transform-origin: bottom center; }
+}
+
+/* ─── Map Left Rail (class used by media queries) ───────────────────────── */
+.map-left-rail {
+  /* positioning is set inline in MapPage.jsx */
+}
+
+/* ─── Forest Status Badge ────────────────────────────────────────────────── */
+.badge-forest {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--green); background: rgba(26,153,64,0.10);
+  border: 1px solid rgba(26,153,64,0.28); border-radius: 5px;
+  padding: 2px 7px;
+}
+
+/* ─── Loading indicator (light theme compliant) ──────────────────────────── */
+.loading-banner {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── Intelligence Page Layout ───────────────────────────────────────────── */
+
+/* Two-column grid for intelligence sections */
+.intel-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+/* Column inside the grid */
+.intel-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0; /* prevent overflow */
+}
+
+/* Shelter + mini-map side-by-side grid */
+.intel-shelter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* Hide text labels in narrow header contexts */
+.intel-nav-label {
+  display: inline;
+}
+
+/* ─── Dashboard responsive grid ──────────────────────────────────────────── */
+.dashboard-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* ─── Responsive: Tablet (≤ 900px) ──────────────────────────────────────── */
+@media (max-width: 900px) {
+  .intel-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .intel-shelter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Responsive: Mobile (≤ 600px) ──────────────────────────────────────── */
+@media (max-width: 600px) {
+  .intel-nav-label {
+    display: none; /* hide text labels in header, keep icons only */
+  }
+
+  .intel-two-col {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .intel-shelter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Intelligence page: reduce padding */
+  .intel-two-col + .intel-two-col {
+    margin-top: 12px;
+  }
+}
+
+/* ─── AppHeader Responsive ───────────────────────────────────────────────── */
+
+/* Hide descriptive subtitle and status strip on tablet */
+@media (max-width: 900px) {
+  .header-subtitle { display: none; }
+  .header-status-strip { display: none !important; }
+  .header-right-gap { display: none; }
+}
+
+/* Compact header on mobile */
+@media (max-width: 600px) {
+  .header-brand-text { display: none; }
+  .header-status-strip { display: none !important; }
+}
+
+/* ─── FireDetailPanel responsive body ───────────────────────────────────── */
+@media (max-width: 899px) {
+  /* Bottom sheet panel — ensure no horizontal overflow */
+  .fire-panel-body {
+    padding: 12px !important;
+    overflow-x: hidden;
+  }
+}
+
+/* ─── Dashboard Page Responsive ─────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .dashboard-grid-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start !important;
+  }
+  .dashboard-search-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .dashboard-fire-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .dashboard-section-card {
+    padding: 12px !important;
+  }
+}
+
+/* ─── No horizontal overflow anywhere ───────────────────────────────────── */
+html {
+  overflow-x: hidden;
+}
+body {
+  overflow-x: hidden;
+}
+* {
+  max-width: 100%;
+}
+/* But allow map tiles to exceed — Leaflet needs this */
+.leaflet-container img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+/* ─── Map bottom-sheet: prevent nav overlap ──────────────────────────────── */
+@media (max-width: 899px) {
+  /* StatsPill hides on very small screens if panel is open */
+  .stats-pill-hidden-mobile {
+    display: none;
+  }
+}
+
+/* ─── Intelligence page mobile ───────────────────────────────────────────── */
+@media (max-width: 500px) {
+  .intel-card {
+    padding: 12px 14px !important;
+  }
+  .intel-card-header {
+    font-size: 11px !important;
+  }
+}
+
+/* ─── AI Proof page responsive ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .ai-proof-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ai-proof-fire-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .ai-proof-evidence-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* ─── Smoke visualization responsive ────────────────────────────────────── */
+.smoke-canvas-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+@media (max-width: 600px) {
+  .smoke-canvas-container canvas {
+    max-width: 100%;
+    height: auto !important;
+  }
+}
+
+/* ─── Button min tap target (accessibility) ─────────────────────────────── */
+button {
+  min-height: 32px;
+}
+@media (max-width: 768px) {
+  button {
+    min-height: 40px;
+  }
+  /* Wider tap targets for fire panel action buttons */
+  .fire-action-btn {
+    padding: 12px 0 !important;
+    font-size: 13px !important;
+  }
+}
+
+/* ─── Responsive map controls ────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  /* StatsPill: scale down less aggressively */
+  .stats-pill {
+    transform: scale(0.85);
+    transform-origin: bottom center;
+  }
+}
+
+/* ─── Dashboard fire row responsive ─────────────────────────────────────── */
+@media (max-width: 480px) {
+  .dashboard-fire-row {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+  .dashboard-fire-row-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .dashboard-fire-row-actions button {
+    flex: 1;
+    min-width: 80px;
+  }
+}
+
+/* ─── Prevent text overflow in cards ────────────────────────────────────── */
+.card-content {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+pre, code {
+  max-width: 100%;
+  overflow-x: auto;
+  word-break: break-all;
+}
+
+/* ─── Selected fire marker ring animation ───────────────────────────────── */
+@keyframes selectedFireRing {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(255,255,255,0.9), 0 0 0 6px rgba(255,92,43,0.6), 0 0 20px 8px rgba(255,92,43,0.3); }
+  50%       { box-shadow: 0 0 0 3px rgba(255,255,255,1.0), 0 0 0 8px rgba(255,92,43,0.8), 0 0 28px 12px rgba(255,92,43,0.4); }
+}
+.fire-marker-selected {
+  animation: selectedFireRing 1.8s ease-in-out infinite;
+  z-index: 1000 !important;
+}

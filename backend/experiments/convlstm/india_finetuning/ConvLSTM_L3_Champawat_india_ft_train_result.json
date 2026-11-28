@@ -1,0 +1,95 @@
+{
+  "best_epoch": 1,
+  "total_epochs": 8,
+  "training_time_sec": 36.4,
+  "best_val_pr_auc": 0.086418,
+  "best_val_metrics": {
+    "n_total": 2313180,
+    "n_positives": 477,
+    "n_negatives": 2312703,
+    "pos_ratio": 0.00020620963349155707,
+    "precision": 0.648936170212766,
+    "recall": 0.1278825995807128,
+    "f1": 0.2136602451838879,
+    "iou": 0.11960784313725491,
+    "roc_auc": 0.7217550304163634,
+    "pr_auc": 0.0864184022891089
+  },
+  "best_val_threshold": 0.62436,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.313926,
+      "lr": 4.986e-05,
+      "val_pr_auc": 0.086418,
+      "val_f1": 0.21366,
+      "val_iou": 0.119608,
+      "val_threshold": 0.62436
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.309066,
+      "lr": 4.946e-05,
+      "val_pr_auc": 0.08266,
+      "val_f1": 0.212174,
+      "val_iou": 0.118677,
+      "val_threshold": 0.619589
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.313658,
+      "lr": 4.879e-05,
+      "val_pr_auc": 0.076834,
+      "val_f1": 0.191654,
+      "val_iou": 0.105983,
+      "val_threshold": 0.614808
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.306538,
+      "lr": 4.786e-05,
+      "val_pr_auc": 0.047181,
+      "val_f1": 0.191654,
+      "val_iou": 0.105983,
+      "val_threshold": 0.612396
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.296864,
+      "lr": 4.668e-05,
+      "val_pr_auc": 0.0472,
+      "val_f1": 0.191654,
+      "val_iou": 0.105983,
+      "val_threshold": 0.611616
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.296464,
+      "lr": 4.527e-05,
+      "val_pr_auc": 0.045435,
+      "val_f1": 0.191358,
+      "val_iou": 0.105802,
+      "val_threshold": 0.611668
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.278037,
+      "lr": 4.364e-05,
+      "val_pr_auc": 0.048294,
+      "val_f1": 0.191063,
+      "val_iou": 0.105622,
+      "val_threshold": 0.611311
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.285157,
+      "lr": 4.181e-05,
+      "val_pr_auc": 0.048265,
+      "val_f1": 0.191781,
+      "val_iou": 0.106061,
+      "val_threshold": 0.608673
+    }
+  ],
+  "checkpoint_path": "experiments/convlstm/india_finetuning/ConvLSTM_L3_Champawat_india_ft_best.pt",
+  "config_path": "experiments/convlstm/india_finetuning/ConvLSTM_L3_Champawat_india_ft_config.json"
+}

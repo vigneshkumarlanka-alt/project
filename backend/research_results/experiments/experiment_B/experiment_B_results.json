@@ -1,0 +1,104 @@
+{
+  "experiment": "B",
+  "description": "Zero-shot transfer from Australia to India \u2014 no Indian training data",
+  "model": "AttentionConvLSTM_L3",
+  "pretrained_on": "Australia_NSW_BlackSummer",
+  "result_type": "MODEL-PREDICTED",
+  "source_file": "backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json",
+  "uttarakhand": {
+    "iou": 0.115317,
+    "f1": 0.206681,
+    "precision": 0.209732,
+    "recall": 0.203901,
+    "pr_auc": 0.060479,
+    "roc_auc": 0.594458,
+    "bootstrap_ci_iou": {
+      "mean": 0.115317,
+      "median": 0.110849,
+      "std": 0.010591,
+      "ci_lower": 0.107692,
+      "ci_upper": 0.12741,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 3
+    }
+  },
+  "chhattisgarh_bijapur": {
+    "iou": 0.14836,
+    "f1": 0.258386,
+    "precision": 0.261949,
+    "recall": 0.254919,
+    "pr_auc": 0.126572,
+    "roc_auc": 0.634662,
+    "bootstrap_ci_iou": {
+      "mean": 0.14836,
+      "median": 0.14836,
+      "std": 0.0,
+      "ci_lower": 0.14836,
+      "ci_upper": 0.14836,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 1
+    }
+  },
+  "all_india": {
+    "iou": 0.123578,
+    "f1": 0.219607,
+    "precision": 0.222786,
+    "recall": 0.216655,
+    "pr_auc": 0.077002,
+    "roc_auc": 0.604509,
+    "bootstrap_ci_iou": {
+      "mean": 0.123578,
+      "median": 0.119129,
+      "std": 0.018648,
+      "ci_lower": 0.109271,
+      "ci_upper": 0.138982,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 4
+    }
+  },
+  "per_region": [
+    {
+      "Nainital": {
+        "iou": 0.11084905660377359,
+        "f1": 0.19957537154989385,
+        "precision": 0.20857988165680474,
+        "recall": 0.19131614654002713,
+        "pr_auc": 0.053761466615835106,
+        "roc_auc": 0.5658513167314073
+      }
+    },
+    {
+      "Almora": {
+        "iou": 0.1076923076923077,
+        "f1": 0.19444444444444445,
+        "precision": 0.19642857142857142,
+        "recall": 0.1925,
+        "pr_auc": 0.055316764051662366,
+        "roc_auc": 0.6139850262186282
+      }
+    },
+    {
+      "Champawat": {
+        "iou": 0.12740989103101424,
+        "f1": 0.22602230483271377,
+        "precision": 0.22418879056047197,
+        "recall": 0.22788605697151423,
+        "pr_auc": 0.07235784166713446,
+        "roc_auc": 0.6035380456074275
+      }
+    },
+    {
+      "Bijapur": {
+        "iou": 0.14836022904737117,
+        "f1": 0.2583862194016319,
+        "precision": 0.2619485294117647,
+        "recall": 0.2549194991055456,
+        "pr_auc": 0.1265715950794286,
+        "roc_auc": 0.6346617592479622
+      }
+    }
+  ]
+}

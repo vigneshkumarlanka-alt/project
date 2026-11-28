@@ -1,0 +1,95 @@
+{
+  "best_epoch": 1,
+  "total_epochs": 8,
+  "training_time_sec": 36.7,
+  "best_val_pr_auc": 0.036344,
+  "best_val_metrics": {
+    "n_total": 2389200,
+    "n_positives": 906,
+    "n_negatives": 2388294,
+    "pos_ratio": 0.00037920642893018584,
+    "precision": 0.5,
+    "recall": 0.06512141280353201,
+    "f1": 0.115234375,
+    "iou": 0.061139896373056994,
+    "roc_auc": 0.7011425007575258,
+    "pr_auc": 0.036344466670741156
+  },
+  "best_val_threshold": 0.623186,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.411942,
+      "lr": 4.986e-05,
+      "val_pr_auc": 0.036344,
+      "val_f1": 0.115234,
+      "val_iou": 0.06114,
+      "val_threshold": 0.623186
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.401143,
+      "lr": 4.946e-05,
+      "val_pr_auc": 0.035226,
+      "val_f1": 0.111111,
+      "val_iou": 0.058824,
+      "val_threshold": 0.62085
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.402283,
+      "lr": 4.879e-05,
+      "val_pr_auc": 0.015556,
+      "val_f1": 0.104235,
+      "val_iou": 0.054983,
+      "val_threshold": 0.5948
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.386576,
+      "lr": 4.786e-05,
+      "val_pr_auc": 0.017212,
+      "val_f1": 0.103226,
+      "val_iou": 0.054422,
+      "val_threshold": 0.596458
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.36735,
+      "lr": 4.668e-05,
+      "val_pr_auc": 0.017841,
+      "val_f1": 0.104334,
+      "val_iou": 0.055038,
+      "val_threshold": 0.599384
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.356242,
+      "lr": 4.527e-05,
+      "val_pr_auc": 0.018305,
+      "val_f1": 0.104575,
+      "val_iou": 0.055172,
+      "val_threshold": 0.604721
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.33769,
+      "lr": 4.364e-05,
+      "val_pr_auc": 0.018478,
+      "val_f1": 0.104918,
+      "val_iou": 0.055363,
+      "val_threshold": 0.605692
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.340422,
+      "lr": 4.181e-05,
+      "val_pr_auc": 0.018737,
+      "val_f1": 0.103653,
+      "val_iou": 0.054659,
+      "val_threshold": 0.610276
+    }
+  ],
+  "checkpoint_path": "experiments/convlstm/india_finetuning/ConvLSTM_L3_Nainital_india_ft_best.pt",
+  "config_path": "experiments/convlstm/india_finetuning/ConvLSTM_L3_Nainital_india_ft_config.json"
+}

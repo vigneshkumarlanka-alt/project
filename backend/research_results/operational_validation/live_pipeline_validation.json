@@ -1,0 +1,30 @@
+{
+  "validation_report_generated": "2026-09-15T17:22:32",
+  "result_type": "OBSERVED",
+  "source_file": "backend/scripts/validation_report.txt",
+  "raw_firms_detections": 39,
+  "india_valid_detections": 39,
+  "north_india_detections": 28,
+  "forest_qualified_detections": 17,
+  "non_forest_rejected": 11,
+  "grouped_hotspots": 10,
+  "north_india_percentage_derived": 71.79,
+  "forest_qualification_percentage_derived": 60.71,
+  "non_forest_rejection_percentage_derived": 39.29,
+  "grouping_reduction_percentage_derived": 41.18,
+  "firms_key_status": "CONFIGURED_LIVE",
+  "openweather_key_status": "CONFIGURED (live test not re-run during this report generation)",
+  "nominatim_status": "LIVE (observed in validation_report.txt)",
+  "osrm_status": "architecture_verified_not_live_tested",
+  "forest_filter_source": "development_approximation",
+  "forest_filter_polygons": 27,
+  "shelter_data_status": "reference_data",
+  "smoke_module_status": "weather_proxy",
+  "notes": [
+    "Forest filter is marked development_approximation \u2014 NOT FSI official boundaries",
+    "Shelters are reference/demo data \u2014 NOT official emergency shelter registry",
+    "Smoke assessment is weather-based proxy \u2014 NOT validated atmospheric dispersion model",
+    "OpenWeather key is configured but live round-trip was not re-executed during this report run",
+    "OSRM routing architecture verified in code; live routing call status NOT independently verified here"
+  ]
+}

@@ -1,0 +1,5 @@
+region,state,total_detections,unique_detection_dates,n_events,n_events_ge3d,n_events_ge5d,mean_duration_days,median_duration_days,max_duration_days,usable_sequences_3d,usable_sequences_5d,pct_zero_detection_days,n_potential_data_gap_runs_7d
+Nainital,Uttarakhand,10119,512,2127,204,48,1.45,1,32,226,149,53.2,17
+Almora,Uttarakhand,10034,400,1992,214,47,1.5,1,16,174,116,63.5,9
+Champawat,Uttarakhand,10268,316,1471,140,39,1.48,1,29,141,96,71.1,12
+Bijapur,Chhattisgarh,17458,599,2887,309,64,1.48,1,23,252,164,45.3,14

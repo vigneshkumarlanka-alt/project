@@ -1,0 +1,55 @@
+{
+  "investigation": "Phase B3 Objective 1: Zero-Shot Threshold Provenance",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\convlstm\\checkpoints\\AttentionConvLSTM_L3_best.pt",
+  "finding": "test_set_threshold_leakage",
+  "all_regions_match_test_optimal": true,
+  "australia_val_threshold": null,
+  "per_region": {
+    "Nainital": {
+      "thresh_test_optimal": 0.9772257208824158,
+      "thresh_stored_in_json": 0.977226,
+      "thresh_match": true,
+      "iou_at_test_optimal": 0.11084905660377359,
+      "iou_at_stored": 0.10988142292490119,
+      "f1_at_test_optimal": 0.19957537154989385,
+      "p_flat_min": 1.1899016494343329e-10,
+      "p_flat_max": 0.99988853931427,
+      "p_flat_mean": 0.0844452977180481
+    },
+    "Almora": {
+      "thresh_test_optimal": 0.9772257208824158,
+      "thresh_stored_in_json": 0.977226,
+      "thresh_match": true,
+      "iou_at_test_optimal": 0.1076923076923077,
+      "iou_at_stored": 0.10714285714285714,
+      "f1_at_test_optimal": 0.19444444444444445,
+      "p_flat_min": 9.049347382550366e-10,
+      "p_flat_max": 0.999886155128479,
+      "p_flat_mean": 0.08415692299604416
+    },
+    "Champawat": {
+      "thresh_test_optimal": 0.975440502166748,
+      "thresh_stored_in_json": 0.975441,
+      "thresh_match": true,
+      "iou_at_test_optimal": 0.12740989103101424,
+      "iou_at_stored": 0.12573344509639564,
+      "f1_at_test_optimal": 0.22602230483271377,
+      "p_flat_min": 5.634920655084308e-11,
+      "p_flat_max": 0.9998867511749268,
+      "p_flat_mean": 0.08473033457994461
+    },
+    "Bijapur": {
+      "thresh_test_optimal": 0.975440502166748,
+      "thresh_stored_in_json": 0.975441,
+      "thresh_match": true,
+      "iou_at_test_optimal": 0.14836022904737117,
+      "iou_at_stored": 0.14791666666666667,
+      "f1_at_test_optimal": 0.2583862194016319,
+      "p_flat_min": 9.761279284870028e-11,
+      "p_flat_max": 0.9998879432678223,
+      "p_flat_mean": 0.08851198852062225
+    }
+  },
+  "frozen_val_comparison": null,
+  "conclusion": "Stage 4 used find_optimal_threshold(y_india_test, probs) per-region, not a frozen Australia-derived threshold. The stored thresholds (0.977226, 0.975441) are test-optimal values, NOT pre-determined. This is acknowledged as a limitation in the Stage 4 report (Section 10.5) but the Phase B report incorrectly described it as 'frozen from Australia VAL'."
+}

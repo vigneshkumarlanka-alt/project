@@ -1,0 +1,40 @@
+paper_section,table_or_figure,metric,value,unit,source,calculation,verified,safe_to_publish,notes
+Dataset,Table IV,Uttarakhand total FIRMS detections,30421,count,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,2021-2023 VIIRS_SNPP_SP
+Dataset,Table IV,Chhattisgarh/Bijapur total FIRMS detections,17458,count,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,2021-2023 VIIRS_SNPP_SP
+Dataset,Table IV,Uttarakhand fire-event clusters,5590,count,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,DBSCAN eps=5km/2d
+Dataset,Table IV,Chhattisgarh fire-event clusters,2887,count,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,DBSCAN eps=5km/2d
+Dataset,Table IV,Uttarakhand events >=3 days,558,count,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Chhattisgarh events >=3 days,309,count,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Uttarakhand events >=5 days,134,count,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Chhattisgarh events >=5 days,64,count,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Uttarakhand mean event duration,1.47,days,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Chhattisgarh mean event duration,1.48,days,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Uttarakhand median event duration,1,days,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Uttarakhand usable 3-day sequences,541,count,backend/data/feasibility/uttarakhand_aggregate.json,OBSERVED,YES,YES,
+Dataset,Table IV,Chhattisgarh usable 3-day sequences,252,count,backend/data/feasibility/chhattisgarh_aggregate.json,OBSERVED,YES,YES,
+Exp A,Table V,AttentionConvLSTM_L3 IoU (Australia test),0.2838,ratio,backend/experiments/convlstm/all_experiments_results.json,MODEL-PREDICTED,YES,YES,Best model on Australia held-out test
+Exp A,Table V,AttentionConvLSTM_L3 F1 (Australia test),0.4421,ratio,backend/experiments/convlstm/all_experiments_results.json,MODEL-PREDICTED,YES,YES,
+Exp A,Table V,AttentionConvLSTM_L3 Precision (Australia test),0.4217,ratio,backend/experiments/convlstm/all_experiments_results.json,MODEL-PREDICTED,YES,YES,
+Exp A,Table V,AttentionConvLSTM_L3 Recall (Australia test),0.4646,ratio,backend/experiments/convlstm/all_experiments_results.json,MODEL-PREDICTED,YES,YES,
+Exp B,Table V,ZS IoU — Uttarakhand,0.1153,ratio,backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json,MODEL-PREDICTED,YES,YES,Macro-avg 3 regions
+Exp B,Table V,ZS IoU — Chhattisgarh/Bijapur,0.1484,ratio,backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json,MODEL-PREDICTED,YES,YES,Bijapur only
+Exp B,Table V,ZS IoU — All India,0.1236,ratio,backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json,MODEL-PREDICTED,YES,YES,Macro-avg 4 regions
+Exp B,Table V,ZS F1 — All India,0.2196,ratio,backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json,MODEL-PREDICTED,YES,YES,
+Exp C,Table V,FT IoU — Uttarakhand,0.1194,ratio,backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json,MODEL-PREDICTED,YES,YES,Primary threshold (val-frozen)
+Exp C,Table V,FT IoU — Chhattisgarh/Bijapur,0.1531,ratio,backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json,MODEL-PREDICTED,YES,YES,
+Exp C,Table V,FT IoU — All India,0.1278,ratio,backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json,MODEL-PREDICTED,YES,YES,Macro-avg 4 regions
+Exp C,Table VI,IoU improvement abs — Uttarakhand,0.0041,ratio,DERIVED from ZS and FT results,0.1194 - 0.1153,YES,YES,
+Exp C,Table VI,IoU improvement pct — Uttarakhand,3.54,%,DERIVED,(FT-ZS)/ZS * 100,YES,YES,
+Exp C,Table VI,IoU improvement abs — All India,0.0042,ratio,DERIVED from ZS and FT results,0.1278 - 0.1236,YES,YES,
+Exp C,Table VI,IoU improvement pct — All India,3.44,%,DERIVED,(FT-ZS)/ZS * 100,YES,YES,
+Exp D,Table VII,D1 Train UK Test CG — IoU,NOT_IMPLEMENTED,N/A,NOT_IMPLEMENTED,N/A,NO,NO,Requires separate experiment run
+Exp D,Table VII,D2 Train CG Test UK — IoU,NOT_IMPLEMENTED,N/A,NOT_IMPLEMENTED,N/A,NO,NO,Requires separate experiment run
+Operational,Table III,Raw FIRMS detections,39,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES,Generated 2026-09-15
+Operational,Table III,India-valid detections,39,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES,
+Operational,Table III,North India detections,28,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES,
+Operational,Table III,Forest-qualified detections,17,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES (with caveat),Forest filter is development_approximation
+Operational,Table III,Non-forest rejected,11,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES (with caveat),
+Operational,Table III,Grouped hotspots,10,count,backend/scripts/validation_report.txt,OBSERVED,YES,YES,After DBSCAN clustering
+Operational,Table III,North India % of India-valid,71.79,%,DERIVED: 28/39*100,DERIVED,YES,YES,
+Operational,Table III,Forest qualification % of N.India,60.71,%,DERIVED: 17/28*100,DERIVED,YES,YES (with caveat),approx filter
+Operational,Table III,Grouping reduction %,41.18,%,DERIVED: (1-10/17)*100,DERIVED,YES,YES,

@@ -1,0 +1,915 @@
+%% FireSight AI — IEEE manuscript, Revision 5 (Phase E: threshold disclosure, D2 precision,
+%%   limitations expanded, OSRM correction; see firesight_ieee_original_backup.tex for Rev 4)
+%% Compile: pdflatex firesight_ieee.tex  (x3)
+\documentclass[conference,10pt]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{textcomp}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{balance}
+\usepackage{url}
+
+\hyphenation{Attention-Conv-LSTM spatio-temporal Utta-rakhand Chhat-tis-garh}
+
+\newcommand{\prov}[1]{\textsc{\footnotesize #1}}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\arrayrulewidth}{0.5pt}
+\setlength{\tabcolsep}{3pt}
+
+\begin{document}
+
+\title{FireSight AI: Cross-Region Domain Adaptation for\\ Wildfire-Spread Prediction and Community-Level\\ Disaster Intelligence in India}
+
+\author{
+\IEEEauthorblockN{Kishore\IEEEauthorrefmark{1},
+[Author 2]\IEEEauthorrefmark{1},
+[Author 3]\IEEEauthorrefmark{1},
+[Author 4]\IEEEauthorrefmark{1}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}[Department], [Institution name]\\
+\relax[City, State, PIN], India\\
+Supervisor: [Name and designation]\\
+Corresponding author: [email] \quad Registration/Roll No.: [to be completed]}
+\thanks{Bracketed fields are not fabricated; they mark information the authors must
+supply before submission. This manuscript is prepared for submission and has not been
+reviewed, accepted or published by any venue.}
+}
+
+\maketitle
+
+\begin{abstract}
+Spatiotemporal wildfire-spread models are developed and benchmarked almost exclusively
+on North American and Australian fire records, leaving their behaviour under Indian
+forest conditions untested. This paper measures that gap directly. An AttentionConvLSTM
+architecture was pretrained on a purpose-built VIIRS corpus of the 2019--2020 Australian
+Black Summer fires; the strongest variant (70,546 parameters) was evaluated zero-shot
+and after fine-tuning across four districts in two ecologically distinct Indian regions.
+A feasibility audit over 2021--2023 catalogued 47,879 VIIRS thermal-anomaly detections
+consolidated into 8,477 candidate fire events; the actual modelling corpus is a separate
+daily sliding-window set of 362 three-day sequences per district per year. The pretrained
+network reached IoU 0.2838 on its Australian held-out split (threshold selected post-hoc
+on the Australian test split) but only IoU 0.1236 zero-shot on India (post-hoc per-region
+thresholds; 0.1193 with a uniform validation-history threshold), a loss of 0.1602 IoU
+(56.45\% relative). Fine-tuning on one Indian year raised
+this to 0.1278 (+3.44\% relative), directionally consistent across all four districts but
+not distinguishable from zero under bootstrap resampling, and still below four simple
+India-trained baselines reaching 0.1411--0.1422 IoU. Experiment~D measured cross-region transfer
+between the two Indian regions using source-region fine-tuning (not zero-shot):
+training on Uttarakhand and evaluating on Bijapur
+(D1: IoU 0.1636, F1 0.2812), and the reverse direction
+(D2: macro IoU 0.1196, macro F1 0.2135). Both directions use a threshold
+frozen from the source-region validation set before any target-test data was accessed.
+Independently, a live ingestion pipeline reduced 39 raw detections to 10 candidate
+fire events, attaching weather, air-quality, smoke-risk, locality-risk, shelter and route
+layers, each tagged by evidentiary status. No accuracy figure is reported for this
+operational layer, and none is implied.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Wildfire-spread prediction, domain transfer, ConvLSTM, attention mechanism, NASA FIRMS,
+VIIRS, spatiotemporal clustering, disaster-response systems, provenance labelling, India.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Locating an active fire from orbit is largely solved: a satellite pass usually flags a
+thermal anomaly within hours. Anticipating where that fire is headed is harder, since a
+wind shift can redirect a front within minutes, smoke can travel well past the visible
+flame, and the settlements most exposed are often kilometres from the pixel where the
+anomaly was first seen.
+
+Two capabilities exist largely in isolation. NASA's FIRMS supplies a dependable record of
+where a thermal anomaly occurred \cite{firms,schroeder}, while the machine-learning
+literature has produced ConvLSTM and attention-augmented architectures that estimate
+next-day fire extent from a short history of spatial masks \cite{masrur,marjani,huot}.
+What is largely missing is a documented attempt to connect the two, and to check whether
+either transfers to Indian conditions rather than the North American or Australian
+conditions in which they were developed.
+
+India already runs meaningful fire-monitoring infrastructure: the Forest Survey of India
+(FSI) computes a Fire Weather Index rating over a 5\,km national grid using MODIS and
+SNPP-VIIRS passes \cite{fsiweb,isfr2023}, and nothing here competes with that service.
+The gap targeted here sits downstream of detection: an FSI danger score does not, by
+itself, produce a predicted spread pattern, a fire-associated smoke estimate, or a short
+list of nearby settlements phrased plainly enough to act on.
+
+The contribution is not a new modelling technique. It is, first, a measured account of
+how far an internationally pretrained spread model degrades on Indian data and how
+little fine-tuning recovers; second, a working prototype in which every number shown to
+a user is tagged with where it came from. The two halves are kept apart:
+Sections~\ref{sec:model}--\ref{sec:results} report the scientific measurement, and
+Section~\ref{sec:live} reports the engineered system around it.
+
+\section{Research Gap and Contributions}
+
+\subsection{Geographic mismatch in existing spread models}
+Every strong published spread-prediction architecture located in this review was trained
+outside India. Masrur \emph{et al.} \cite{masrur} build an attention-augmented ConvLSTM
+around Californian percolation-style data; Marjani \emph{et al.} \cite{marjani} evaluate
+a CNN--BiLSTM against a single Queensland event; the benchmark of Huot \emph{et al.}
+\cite{huot} is assembled entirely from continental-US observations. None establishes
+whether the approach holds on Himalayan slopes or central-Indian dry-deciduous terrain,
+where fuel, topography and a monsoon-anchored fire season differ in ways that are
+plausible but, before this work, unmeasured. Broader reviews flag cross-region
+generalisation as open \cite{eaturu} without converting it into a number for an Indian
+domain.
+
+\subsection{Disconnected signals and missing community context}
+Fire detection and air-quality monitoring in most deployed tools run as separate systems
+never designed to be read together, even though isolating fire-attributable smoke from
+other combustion genuinely requires reasoning about wind transport rather than a bare
+pollution threshold \cite{childs} -- a difficulty sharpened in India, where the fire
+season overlaps agricultural residue burning and studies over Uttarakhand already
+document fire, aerosol loading and transported smoke as entangled signals
+\cite{verma,singhn}. A related gap concerns what happens after a fire is predicted:
+closing the loop from a boundary to an evacuation plan has mostly been worked out for
+dense North American road networks \cite{cova,ramos}, not for an Indian hill village
+with a single road out.
+
+\subsection{Susceptibility mapping is not spread prediction}
+Indian wildfire research is not sparse, but most of it addresses a different question.
+Hang \emph{et al.} \cite{hang} build a stacking ensemble with post-hoc explainability for
+Nainital, one of the districts studied here, and Singh and Jeganathan \cite{singhjeg}
+apply ensemble learning across Madhya Pradesh and Chhattisgarh. Both produce a static
+classification of which locations are generally fire-prone; neither addresses how an
+already-ignited fire moves over subsequent days conditioned on its own recent footprint,
+a sequence-aware problem rather than a one-shot classification, and the problem this
+paper measures.
+
+\subsection{Research questions}
+\textbf{R1:} how much accuracy does an internationally pretrained model lose zero-shot on
+Indian forest conditions? \textbf{R2:} how much of that loss does in-domain fine-tuning
+recover? \textbf{R3:} does adaptation in one Indian region carry to an ecologically
+distinct second region? \textbf{R4:} can the prediction be embedded in a pipeline where
+every downstream number is traceable to its evidentiary source? R1, R2 and R4 are
+answered with measurements here; R3 is answered by Experiment~D (D1 IoU 0.1636,
+D2 macro IoU 0.1196) reported in Section~VI-C. Three things are explicitly \emph{not} claimed
+anywhere: a new state-of-the-art architecture, coverage representative of India as a
+whole, or any form of operational emergency authority.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig1_architecture.pdf}
+\caption{End-to-end system architecture. Public sources feed one ingestion service;
+detections pass geographic gates and a development-approximation forest layer, are
+grouped into candidate fire events, and fan out to parallel enrichment before converging
+in the fire-intelligence engine and dashboard.}
+\label{fig:arch}
+\end{figure}
+
+\section{System Architecture}
+Fig.~\ref{fig:arch} shows the architecture as implemented. Data pass through a FastAPI
+ingestion service and two geographic filters -- India boundary validation, then North
+India region selection -- ahead of a forest-qualification step. Survivors are grouped by
+spatiotemporal clustering into candidate fire events, the unit the rest of the system
+operates on. Each event is processed in three parallel branches: the AttentionConvLSTM
+spread model, an exact-coordinate weather and air-quality join, and an FSI-aligned danger
+score computed independently and never fed back into the model. These converge in a
+fire-intelligence engine producing the smoke-risk proxy, a rule-based risk score,
+locality-level risk, reference-shelter proximity and route estimates, rendered through a
+Leaflet map over OpenStreetMap tiles.
+
+Model inference does not run synchronously with requests; predictions are computed on a
+schedule and cached in memory, keeping hosting costs low while matching FIRMS's own
+update cadence. No externally verified relational database sits behind the deployed
+configuration and none is claimed here.
+
+\section{Data and Methodology}
+
+\subsection{Data sources}
+Fire activity is drawn from the NASA FIRMS Area API \cite{firms}, using the 375\,m VIIRS
+SNPP product \cite{schroeder} rather than the coarser MODIS product because the finer
+footprint matters more at village scale. Live weather and air-quality readings come from
+the OpenWeather current-conditions and Air Pollution endpoints at the exact fire
+coordinates, and route estimates use OSRM \cite{osrm}. The forest-qualification layer is
+a development approximation of 27 hand-drawn polygons covering North India, with an
+estimated accuracy of roughly $\pm$5--15\,km; it is not an official FSI forest-boundary
+product, and this distinction is maintained throughout. ERA5 \cite{era5}, MODIS NDVI
+\cite{huete} and SRTM elevation \cite{farr} are contextual layers only; as
+Section~\ref{sec:model} states, none reaches the trained model.
+
+\subsection{From raw detections to candidate fire events}
+A FIRMS record deserves precision: NASA's documentation notes a single detection can be
+an active flame front, hot smoke, agricultural burning, or another thermal anomaly, not
+confirmation of a wildfire \cite{firms}. This paper therefore calls raw records
+satellite-derived thermal-anomaly detections, and the result of grouping them a
+\emph{candidate fire event}. Grouping uses DBSCAN with a 5\,km spatial radius and a 2-day
+temporal window, \texttt{min\_samples}~=~1, the temporal axis rescaled so one distance
+threshold governs both dimensions. These parameters were fixed before any model result
+was examined, to prevent tuning toward a preferred outcome.
+
+\subsection{Study regions and dataset summary}
+Two regions were selected for ecological contrast: three districts of Uttarakhand in the
+Kumaon Himalaya -- Nainital, Almora and Champawat -- representing temperate Himalayan
+forest with a pre-monsoon fire peak, and Bijapur, Chhattisgarh, a dry-deciduous
+central-Indian landscape with a different fire calendar. The three Uttarakhand districts
+are treated separately, giving four evaluation regions; every macro-average in this paper
+is an unweighted mean over those four.
+
+The feasibility audit spans 2021-01-01 to 2023-12-31 using VIIRS\_SNPP\_SP.
+Table~\ref{tab:data} reports the outcome: 47,879 thermal-anomaly detections consolidate
+into 8,477 candidate events, of which 867 persist three days or longer. This feasibility
+count is a separate quantity from the corpus the model actually consumed. The feasibility
+audit reports 793 ``usable three-day sequences'', counting sliding windows containing at
+least one fire day divided by window length -- a statistic that exists only to justify
+that the study was worth running, not the training corpus. The modelling corpus is built
+by rasterising each district into a daily binary grid at 0.01$^\circ$ resolution
+($\approx$1.1\,km per cell) and extracting overlapping sequences with stride one across
+every calendar day; a 365-day year therefore yields exactly 362 three-day sequences per
+district regardless of how many days contained a fire, giving 4,344 sequences across the
+four districts and three splits (2021 train, 2022 validation, 2023 test). Table~\ref{tab:data}
+reports both quantities side by side to avoid the conflation.
+
+Two properties of this representation matter for every later result. Rasters are built
+from event \emph{centroids}: a clustered event lights exactly one grid cell per day at
+its mean detection location, so a fire spanning several square kilometres collapses to a
+single active cell. The resulting positive-class density is extremely low -- 226 positive
+cells out of 11,206,656 on the Australian test split, a ratio of $2.0 \times 10^{-5}$ --
+so an IoU computed here behaves differently from an IoU on a densely labelled
+segmentation task and should not be compared against the latter.
+
+\begin{table}[!t]
+\caption{Dataset Summary: Feasibility Audit (Observed) and Modelling Corpus (Observed)}
+\label{tab:data}
+\centering
+\scriptsize
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+\textbf{Region} & \textbf{Detections} & \textbf{Cand.} & \textbf{Events} & \textbf{Model} \\
+ & \textbf{(2021--23)} & \textbf{events} & \textbf{$\geq$3d} & \textbf{seq. ($L$=3)} \\
+\hline
+Nainital (UK)      & 10,119 & 2,127 & 204 & 362 \\
+\hline
+Almora (UK)        & 10,034 & 1,992 & 214 & 362 \\
+\hline
+Champawat (UK)     & 10,268 & 1,471 & 140 & 362 \\
+\hline
+\textbf{Uttarakhand} & \textbf{30,421} & \textbf{5,590} & \textbf{558} & \textbf{1,086} \\
+\hline
+Bijapur (CG)       & 17,458 & 2,887 & 309 & 362 \\
+\hline
+\textbf{Combined}  & \textbf{47,879} & \textbf{8,477} & \textbf{867} & \textbf{4,344} \\
+\hline
+\end{tabular}
+
+\vspace{3pt}
+\noindent\begin{minipage}{\columnwidth}
+\raggedright\scriptsize Model sequences are per-district totals across all 3 splits
+(2021/2022/2023), 362 per split. Grid sizes range from $60\times110$ (Nainital) to
+$131\times80$ (Bijapur) cells. Australia (pretraining): 207,375 detections,
+2019-09-01--2020-03-31, tiled into twelve $128\times128$ patches (1,428/336/684
+train/val/test sequences, $L$=3).
+\end{minipage}
+\end{table}
+
+\section{Model Architecture and Experimental Design}
+\label{sec:model}
+
+\subsection{Network architecture}
+Fig.~\ref{fig:model} shows AttentionConvLSTM\_L3, the strongest configuration studied.
+Its input is a three-day sequence of binary fire masks for days $t-2$, $t-1$, $t$. A
+three-layer ConvLSTM encoder with hidden-channel widths $[32,16]$, $3\times3$ kernels and
+dropout 0.1 extracts spatial and temporal structure jointly; a temporal-attention block
+reweights the three encoded steps; a final $1\times1$ convolution with sigmoid activation
+produces the next-day fire-probability surface. The reported configuration has 70,546
+trainable parameters and a fixed seed of 42; the plain ConvLSTM variant, without
+attention, has 65,873.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.9\columnwidth]{figs/fig2_model.pdf}
+\caption{AttentionConvLSTM\_L3. A three-day binary fire-mask sequence is encoded by a
+three-layer ConvLSTM, reweighted by temporal attention, and mapped to a next-day
+fire-probability surface. Weather, terrain, fuel and NDVI are not inputs.}
+\label{fig:model}
+\end{figure}
+
+\textbf{The trained network sees only the binary fire mask.} No weather, terrain,
+elevation, NDVI, fuel or wind measurement is passed to the ConvLSTM at training or
+inference time. Those layers exist only in the live intelligence layer of
+Section~\ref{sec:live}, enriching a prediction already made rather than informing how it
+is made. This is the most consequential scoping decision in the study, since it caps what
+fine-tuning on the same input representation could plausibly achieve.
+
+\subsection{Four-part experimental protocol}
+Fig.~\ref{fig:exp} summarises the four experiments. Experiment~A establishes an
+international baseline entirely within the Australian domain: the Black Summer VIIRS
+corpus is split by season phase into 122, 31 and 60 days and tiled into twelve
+$128\times128$ patches, training, validation and test each confined to disjoint days.
+Experiment~B applies that Australian checkpoint to Indian test data with zero Indian
+training examples. Experiment~C fine-tunes the same architecture on each district's 2021
+data and evaluates on 2023. Experiment~D measures cross-region transfer between
+Uttarakhand and Chhattisgarh directly, in both directions, using thresholds frozen
+from the source-region validation split.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig3_experiments.pdf}
+\caption{Cross-region evaluation protocol. Experiments A--D were all executed.
+D1 trains on Uttarakhand and evaluates on Bijapur (IoU 0.1636); D2 trains on
+Bijapur and evaluates on Uttarakhand (macro IoU 0.1196; pooled 0.1189). Both
+use thresholds frozen from the source-region validation split.}
+\label{fig:exp}
+\end{figure}
+
+\subsection{Metrics, thresholding and uncertainty}
+The primary metric is Intersection-over-Union,
+\begin{equation}
+\mathrm{IoU} = \frac{|P \cap G|}{|P \cup G|},
+\label{eq:iou}
+\end{equation}
+reported with precision, recall, F1 and, where available, ROC-AUC and PR-AUC. None of
+these is classification accuracy; accuracy itself was never computed in any experiment.
+
+The decision threshold is not handled identically across experiments, and this asymmetry
+is disclosed rather than smoothed over. Experiment~C (fine-tuning) and Experiment~D
+freeze their thresholds from the validation split at the best epoch, then apply them
+unchanged to the held-out test year, which is the scientifically preferred protocol.
+Experiment~A (Australia) and Experiment~B (India zero-shot) instead select their
+threshold by maximising F1 on the test split itself (post-hoc test-optimal selection).
+This has two concrete consequences. First, the zero-shot IoU of 0.1236 in Experiment~B
+is an upper bound: under a uniform frozen threshold taken from the stored Australia
+validation history ($\hat{\theta}=0.979$), the all-India zero-shot IoU is 0.1193,
+widening the apparent B-versus-C gap. Second, the B-versus-C comparison is biased
+\emph{in favour of the zero-shot baseline}; the fine-tuning gain of 3.44\% should be
+read as conservative rather than inflated. Similarly, the Australian test IoU of 0.2838
+was obtained with a test-optimal threshold; the ranked metrics PR-AUC (0.2460) and
+ROC-AUC (0.7511) are threshold-independent and carry more inferential weight.
+Matching all arms to a single threshold protocol is required future work; the
+validation-history threshold ($\hat{\theta}=0.979$) is the best available approximation
+because the Australia validation dataset is not archived separately.
+
+Statistical uncertainty is estimated by percentile bootstrap resampling of per-region IoU
+values (1,000 resamples, seed 42). Each aggregate rests on only three or four underlying
+values, so the resulting intervals are wide by construction and describe the sample
+rather than functioning as tight inferential bounds.
+
+\section{Results and Discussion}
+\label{sec:results}
+Every value below carries an explicit evidentiary tag: \prov{observed} for values read
+from experiment logs or validation reports; \prov{derived} for arithmetic on observed
+quantities; \prov{model-predicted} for a trained checkpoint's output; \prov{reference}
+for demonstration data; \prov{routing estimate} for OSRM output. Anything absent from the
+results package is reported as unavailable, not approximated.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figs/fig5_iou_bar.pdf}
+\caption{Measured IoU across the international baseline (A), Indian zero-shot transfer
+(B) and Indian fine-tuning (C), by region. Error bars are 95\% bootstrap intervals shown
+only where the chart's bar is exactly the aggregation the interval was computed over
+(Table~\ref{tab:boot}); bars without a matching aggregation are shown without an error
+bar rather than borrowing an unrelated interval.}
+\label{fig:ioubar}
+\end{figure*}
+
+\subsection{Experiment A: the international baseline}
+AttentionConvLSTM\_L3 was the strongest of four trained variants, reaching IoU 0.2838 on
+the held-out Australian test split (F1 0.4421, precision 0.4217, recall 0.4646, ROC-AUC
+0.7511, PR-AUC 0.2460; Table~\ref{tab:results}, Fig.~\ref{fig:ioubar}); training took
+1,753.4\,s on CPU and selected epoch 7 of 14. Across variants the ordering was
+AttentionConvLSTM\_L3 (0.2838), ConvLSTM\_L5 (0.2169), AttentionConvLSTM\_L5 (0.2131) and
+ConvLSTM\_L3 (0.1355): attention at the shallower depth performed best, and the deeper
+configuration did not dominate. Given the extreme imbalance of Section~IV-C, this IoU
+range is a low-precision, high-specificity outcome, as the low PR-AUC of 0.2460 confirms.
+
+\subsection{Experiment B: zero-shot transfer to India}
+With no Indian training examples, the Australian checkpoint reached a Uttarakhand
+macro-average IoU of 0.1153 and Bijapur IoU of 0.1484, an all-India macro-average
+of 0.1236 (F1 0.2196, precision 0.2228, recall 0.2167).
+\emph{Important caveat:} these values were obtained with post-hoc, per-region
+test-optimal thresholds (Section~\ref{sec:model}). Under a uniform frozen threshold
+of 0.979 derived from the stored Australia validation history, the all-India
+macro-average falls to IoU 0.1193, Uttarakhand macro 0.1101, Bijapur 0.1469.
+Both figures are reported; the primary narrative uses 0.1236 (test-optimal) as the
+upper-bound reference because it matches the protocol used for Australia.
+
+Measured against the Australian IoU, the absolute transfer gap is
+\begin{equation}
+\Delta_{\mathrm{IoU}} = \mathrm{IoU}_A - \mathrm{IoU}_{B,\mathrm{all}}
+                       = 0.2838 - 0.1236 = 0.1602,
+\label{eq:gap}
+\end{equation}
+a relative loss of
+\begin{equation}
+\mathcal{L}_{\mathrm{rel}} = \frac{\Delta_{\mathrm{IoU}}}{\mathrm{IoU}_A} \times 100
+                            = \frac{0.1602}{0.2838} \times 100 = 56.45\%.
+\label{eq:relloss}
+\end{equation}
+More than half of the Australian performance does not carry over to Indian conditions.
+The model has not failed outright -- an IoU near 0.12 against a positive rate far below
+0.01\% is well above chance -- but it has lost most of its calibrated skill. Both PR-AUC
+(0.2460 to 0.0770) and ROC-AUC (0.7511 to 0.6045) fall sharply, and because both are
+threshold-independent, their decline confirms a genuine loss of discriminative power
+rather than an artefact of the thresholding asymmetry of Section~\ref{sec:model}.
+
+A regional pattern is visible in Fig.~\ref{fig:ioubar}: Bijapur, dry-deciduous, transfers
+better than any Uttarakhand district in both experiments (0.1484 versus a 0.1153
+Uttarakhand average), with Almora (0.1077) and Nainital (0.1108) pulling the average down
+further than Champawat (0.1274). This is consistent with steeper, more fragmented
+Himalayan terrain being harder for a centroid-based mask to represent, but it is a
+plausible explanation rather than a demonstrated cause -- no experiment here isolates
+terrain -- and with four regions the difference is not statistically distinguishable.
+
+\subsection{Experiment C: fine-tuning on Indian data}
+\label{sec:ft}
+Table~\ref{tab:results} sets each district's fine-tuned IoU against its zero-shot value.
+The all-India macro-average rises from 0.1236 to 0.1278, a gain of
+\begin{equation}
+\Delta_{\mathrm{FT}} = \mathrm{IoU}_{C} - \mathrm{IoU}_{B} = 0.1278 - 0.1236 = 0.0042,
+\label{eq:ftgain}
+\end{equation}
+or, relative to the zero-shot value,
+\begin{equation}
+\mathcal{G}_{\mathrm{rel}} = \frac{\Delta_{\mathrm{FT}}}{\mathrm{IoU}_{B}} \times 100
+                            = \frac{0.0042}{0.1236} \times 100 = 3.44\%,
+\label{eq:ftrel}
+\end{equation}
+with F1 rising from 0.2196 to 0.2262. Every district improves: Nainital by 0.0003
+(0.24\%), Almora by 0.0020 (1.89\%), Champawat by 0.0100 (7.82\%) and Bijapur by 0.0047
+(3.19\%). The ratio of the transfer gap to the recovered gain is
+\begin{equation}
+R = \frac{\Delta_{\mathrm{IoU}}}{\Delta_{\mathrm{FT}}} = \frac{0.1602}{0.0042} \approx 37.7,
+\label{eq:ratio}
+\end{equation}
+so the gap is roughly 37.7 times larger than what one year of Indian fine-tuning
+recovers. Three factors bound what fine-tuning could achieve here: one training year per
+district, an input limited to the fire mask, and the centroid rasterisation of
+Section~IV-C, which discards most spatial extent. This modest result is itself
+informative: it bounds what naive fine-tuning buys and points toward a larger multi-year
+corpus, added covariates, or an explicit adaptation objective, rather than more epochs.
+
+Four reference models -- persistence, Random Forest, a plain CNN and a plain LSTM -- were
+trained and evaluated directly on Indian data using the same 2021-train, 2023-test split.
+Table~\ref{tab:results} places their results in the same table as the transfer model for
+direct comparison. All four in-domain baselines reach a higher IoU than the fine-tuned
+transfer model: 0.1422 for persistence, Random Forest and LSTM, and 0.1411 for the CNN,
+against 0.1278. This is the least flattering result in the paper and is reported without
+softening: a model pretrained in Australia and fine-tuned on one Indian year does not
+beat predicting that tomorrow's fire mask equals today's. One consideration favours the
+transferred model -- the baselines train entirely in-domain while AttentionConvLSTM
+carries a foreign pretraining step -- so the comparison speaks to task difficulty rather
+than a controlled architecture contest. A second observation cuts the other way:
+persistence, Random Forest and LSTM report identical IoU, F1, precision and recall to
+four decimal places, suggesting all three collapse onto the same thresholded decision
+even though ROC-AUC and PR-AUC differ slightly. The likely explanation is that the
+centroid-based mask does not carry enough signal for any model to move meaningfully past
+persistence -- a property of the representation, not of any one architecture.
+
+\begin{table}[!t]
+\caption{Main Results: IoU, F1, and PR-AUC for Experiments A--D, Per-District
+Fine-Tuning, and Indian Baselines (Model-Predicted Unless Noted)}
+\label{tab:results}
+\centering
+\scriptsize
+\begin{tabular}{|l|r|r|r|}
+\hline
+\textbf{Model / region} & \textbf{IoU} & \textbf{F1} & \textbf{PR-AUC} \\
+\hline
+\multicolumn{4}{|l|}{\textit{Exp. A -- Australia (model-predicted)}} \\
+\hline
+Australia held-out & 0.2838 & 0.4421 & 0.2460 \\
+\hline
+\multicolumn{4}{|l|}{\textit{Exp. B -- India zero-shot (model-predicted)}} \\
+\hline
+Uttarakhand (macro) & 0.1153 & 0.2067 & 0.0605 \\
+\hline
+Bijapur (CG) & 0.1484 & 0.2584 & 0.1266 \\
+\hline
+\textbf{All India (macro)} & \textbf{0.1236} & \textbf{0.2196} & \textbf{0.0770} \\
+\hline
+\multicolumn{4}{|l|}{\textit{Exp. C -- India fine-tuned (model-predicted)}} \\
+\hline
+Nainital & 0.1111 & 0.2000 & --- \\
+\hline
+Almora & 0.1097 & 0.1978 & --- \\
+\hline
+Champawat & 0.1374 & 0.2416 & --- \\
+\hline
+Bijapur (CG) & 0.1531 & 0.2655 & 0.1317 \\
+\hline
+\textbf{All India (macro)} & \textbf{0.1278} & \textbf{0.2262} & --- \\
+\hline
+\multicolumn{4}{|l|}{\textit{Exp. D -- Cross-region source-fine-tuned transfer (model-predicted)}} \\
+\hline
+D1: Uttarakhand$\to$Bijapur & 0.1636 & 0.2812 & 0.1348 \\
+\hline
+D2: Bijapur$\to$Uttarakhand$^\dagger$ & 0.1196 & 0.2135 & 0.0640 \\
+\hline
+\multicolumn{4}{|l|}{\textit{Indian baselines (observed; train 2021 / test 2023)}} \\
+\hline
+Persistence & 0.1422 & 0.2486 & 0.0629 \\
+\hline
+Random Forest & 0.1422 & 0.2486 & 0.0821 \\
+\hline
+LSTM & 0.1422 & 0.2486 & 0.0828 \\
+\hline
+CNN & 0.1411 & 0.2468 & 0.0849 \\
+\hline
+\end{tabular}
+
+\vspace{3pt}
+\noindent\begin{minipage}{\columnwidth}
+\raggedright\scriptsize ``---'' denotes not available at the reported aggregation
+level; full precision/recall/ROC-AUC per district are in the results archive.
+Exp.~B values are post-hoc test-optimal thresholds (upper bound);
+Exp.~C and D values use validation-frozen thresholds.
+$^\dagger$D2 macro over Nainital (IoU 0.1141), Almora (0.1103), Champawat (0.1345);
+all verified by independent re-evaluation (delta $<5\times10^{-5}$).
+\end{minipage}
+\end{table}
+
+\subsection{Statistical confidence}
+Table~\ref{tab:boot} lists bootstrap intervals. The all-India zero-shot interval,
+$[0.1093, 0.1390]$, and the fine-tuned interval, $[0.1104, 0.1452]$, overlap almost
+completely: the 3.44\% improvement is \emph{not} separable from zero at any conventional
+confidence level, and is reported as a directionally consistent effect rather than a
+statistically demonstrated one. The Australian interval is built from four genuinely
+distinct architecture variants rather than four correlated regions of one evaluation set,
+which is why it carries more information despite an identical sample size of four.
+
+\begin{table}[!t]
+\caption{Bootstrap Confidence Intervals for IoU (Derived; 1,000 Resamples, Seed 42)}
+\label{tab:boot}
+\centering
+\footnotesize
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Estimate} & \textbf{Mean IoU} & \textbf{95\% interval} & \textbf{$n$} \\
+\hline
+Australia (4 variants) & 0.2123 & [0.1558, 0.2661] & 4 \\
+\hline
+All-India zero-shot & 0.1236 & [0.1093, 0.1390] & 4 \\
+\hline
+All-India fine-tuned & 0.1278 & [0.1104, 0.1452] & 4 \\
+\hline
+Uttarakhand zero-shot & 0.1153 & [0.1077, 0.1274] & 3 \\
+\hline
+Uttarakhand fine-tuned & 0.1194 & [0.1097, 0.1374] & 3 \\
+\hline
+D1 (UK$\to$CG) & 0.1636 & \multicolumn{2}{c|}{$n{=}1$, no interval} \\
+\hline
+D2 (CG$\to$UK) & 0.1196 & \multicolumn{2}{c|}{$n{=}1$, no interval} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Experiment D: Cross-Region Indian Transfer}
+Experiment~D tests whether adaptation learned in one Indian region transfers to the
+other. Two directions were evaluated, each using a threshold frozen from the source
+region's 2022 validation split before the target 2023 test split was loaded.
+
+\textbf{D1 (Uttarakhand $\to$ Bijapur).} The model trained on combined
+Nainital$+$Almora$+$Champawat data (2021) reached source-validation PR-AUC 0.1674 at
+epoch~5 (early stopping at epoch~12, patience 7). Applied to Bijapur's 2023 test split
+(362 sequences, 1,118 fire cells) with frozen threshold 0.9654, the model achieved
+\textbf{IoU 0.1636}, F1 0.2812, precision 0.2870, recall 0.2755,
+PR-AUC 0.1348, ROC-AUC 0.6660.
+
+\textbf{D2 (Bijapur $\to$ Uttarakhand).} The model trained on Bijapur alone (2021)
+ran for all 30 epochs, with best source-validation PR-AUC 0.1251 at epoch~30
+(LR decayed to $5\times10^{-7}$; training considered converged). Applied separately to
+each Uttarakhand district (Nainital: 362 sequences, 737 fire cells; Almora: 362, 800;
+Champawat: 362, 667) with the single frozen threshold 0.9550, the model achieved
+per-region IoU of 0.1141 (Nainital), 0.1103 (Almora) and 0.1345 (Champawat);
+\textbf{macro-average IoU 0.1196}, macro F1 0.2135, macro precision 0.2096,
+macro recall 0.2177, macro PR-AUC 0.0640, macro ROC-AUC 0.6636.
+Pooled metrics (pixel-count weighted) are IoU 0.1189, F1 0.2125; pooled and macro
+values are reported separately because region pixel counts differ.
+
+D1 IoU (0.1636) exceeds Experiment~C Bijapur (0.1531) and Experiment~B Bijapur
+(0.1484, post-hoc threshold) by 0.0105 and 0.0152 respectively, measured at the
+same target site under the same test year. D2 macro IoU (0.1196) is comparable
+to zero-shot Uttarakhand (B: 0.1153) and fine-tuned Uttarakhand (C: 0.1194).
+Note that D1/D2 use validation-frozen thresholds while Experiment B uses
+test-optimal thresholds, which biases B upward; D1 and D2 are therefore not
+unfavourably affected by this protocol difference. These are descriptive differences
+between single observations; no statistical significance test is warranted with
+$n{=}1$ per direction.
+
+R3 is now answered with measurements: Indian$\to$Indian cross-region source-fine-tuned
+transfer is measurably positive in the Uttarakhand$\to$Bijapur direction (D1 exceeds
+both zero-shot and fine-tuned Bijapur results) and comparable to zero-shot in the
+Bijapur$\to$Uttarakhand direction, under the constraint that the threshold is frozen
+from the source validation region before any target-test data is accessed.
+
+\section{Live Fire-Intelligence System}
+\label{sec:live}
+Fig.~\ref{fig:live} traces the operational data flow. A live run on 2026-09-15 returned
+39 thermal-anomaly records in 3.2\,s. All 39 passed India boundary validation; 28
+(71.79\%) fell inside the North India monitoring region; 17 (60.71\%) passed the
+development-approximation forest layer while 11 (39.29\%) were rejected as non-forest;
+DBSCAN clustering consolidated the 17 forest-qualified detections into 10 candidate fire
+events, a 41.18\% reduction (Table~\ref{tab:live}). Every count is \prov{observed}; every
+percentage derived from it is \prov{derived}. Three qualifications apply: passing the
+forest layer means consistency with an approximate polygon set, not confirmation by an
+authoritative source; the counts describe one run on one day, not a seasonal statistic or
+model accuracy; and because the 39 records are thermal anomalies, the 10 grouped outputs
+remain candidate fire events, not verified wildfires.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig4_live_pipeline.pdf}
+\caption{Live fire-intelligence pipeline. Each stage carries an evidentiary tag in the
+deployed interface. The forest layer is a development approximation of 27 hand-drawn
+polygons ($\approx\pm$5--15\,km accuracy), not an official FSI product; route output is a
+research-generated estimate and shelters are reference data, not official sources.}
+\label{fig:live}
+\end{figure}
+
+\subsection{What each enrichment layer actually does}
+Every candidate event is enriched by several parallel modules, described as implemented
+rather than as originally envisioned. \textbf{Smoke risk} is a \emph{fire-associated
+smoke-risk proxy}, not smoke detection or a validated dispersion model. When the
+OpenWeather Air Pollution API returns a reading at the fire's coordinates, the composite
+AQI index maps onto a three-level risk band (index $\geq 4$ high, $=3$ medium, $\leq 2$
+low); otherwise a fallback uses wind speed, humidity and precipitation. No
+smoke-prediction accuracy is produced, and the proxy cannot separate fire smoke from
+pre-existing pollution since it is compared against no seasonal background; a more
+rigorous design in the spirit of Childs \emph{et al.} \cite{childs} is left as future
+work and is \emph{not} implemented here.
+
+\textbf{Risk scoring} combines FIRMS confidence, fire radiative power, recency,
+temperature, humidity, wind and nearby-event count into a documented rule-based weighted
+sum. These weights are implementation choices, not findings. No SHAP value or other
+attribution-theoretic explainer is computed anywhere in the pipeline; any earlier
+description of this component as SHAP-based was inaccurate and is withdrawn.
+
+\textbf{Locality linkage} uses reverse geocoding at the exact detection coordinates and
+reports a locality as unavailable on failure. \textbf{Shelter data} is explicitly
+\emph{reference demonstration data}: three government buildings in the Nainital pilot
+area, with capacity null and availability unknown; none should be presented as a verified
+emergency-shelter registry. \textbf{Route estimation} calls OSRM \cite{osrm} between a
+fire and a candidate shelter and returns a \emph{research-generated route estimate}, not
+an official evacuation instruction. When the OSRM call fails the implementation returns
+\texttt{route\_unavailable} without a route geometry, which is the defensible
+behaviour and the intended design. Closures, bridge outages and traffic are
+not modelled, and no route output should be treated as an actual road route unless it
+was produced by a successful OSRM call.
+
+\begin{table}[!t]
+\caption{Live-Run Summary: Pipeline Stage Counts and Operational Verification
+(Validation Run, 2026-09-15)}
+\label{tab:live}
+\centering
+\scriptsize
+\begin{tabular}{|l|c|l|}
+\hline
+\textbf{Stage} & \textbf{Count} & \textbf{Verification status} \\
+\hline
+Raw FIRMS detections & 39 & Verified live (3.2\,s) \\
+\hline
+India-valid & 39 & Verified (39/39) \\
+\hline
+North India & 28 & Verified (28/39, 71.79\%) \\
+\hline
+Forest-qualified & 17 & Verified; dev. approximation \\
+\hline
+Grouped candidate events & 10 & Verified (17$\rightarrow$10, 41.18\%) \\
+\hline
+Weather / air quality & --- & Configured; not re-tested \\
+\hline
+Smoke-risk proxy & --- & AQI-threshold proxy only \\
+\hline
+Rule-based risk score & --- & Verified by code audit \\
+\hline
+Reference shelters & 3 records & Reference data only \\
+\hline
+OSRM route estimation & --- & Architecture verified only \\
+\hline
+Normalisation leakage audit & --- & Not verified (open item) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Practical implications for deployment}
+Read together, the results in Sections VI and VII point to a specific division of
+trust for anyone operating this system today. The spread prediction should be treated as
+a weak directional signal, not a forecast: with IoU below the simplest persistence
+baseline, a forest officer gains more from watching where a fire has already been over
+the past three days than from the model's probability surface. The upstream geographic
+and forest filters, by contrast, are doing real, verifiable work -- the live run
+discarded 29 of 39 raw detections before any prediction was made, and that filtering is
+independently checkable against the stated polygon set. The safest operational reading of
+the current prototype is therefore: trust the detection and filtering pipeline as
+engineered infrastructure, trust the danger score and smoke proxy only as much as their
+rule-based, non-learned construction warrants, and treat the spread map as a research
+artefact pending the representation change identified above. Any future deployment
+decision should be made against this ordering of trust rather than against a single
+aggregate accuracy figure, since no such figure yet exists for the system as a whole.
+
+\section{Limitations and Responsible AI}
+Each value is typed by source: \prov{observed} for FIRMS records and directly retrieved
+weather or air-quality readings; \prov{derived} for clustering, forest qualification,
+risk scores, the smoke-risk proxy and every percentage; \prov{model-predicted} for the
+ConvLSTM's spread surface; \prov{reference} for shelter listings; \prov{routing estimate}
+for OSRM output. This discipline stops a thermal anomaly from becoming a confirmed
+wildfire, an AQI threshold from becoming smoke detection, three demonstration buildings
+from becoming an emergency registry, and an unexecuted experiment from being estimated
+into existence. \textbf{FireSight AI is a decision-support prototype, not an operational
+emergency-warning system}, and its output supplements rather than replaces FSI or state
+disaster-management guidance.
+
+\begin{itemize}\itemsep1.1pt
+\item Fire masks use a centroid approximation in which each event lights one cell per
+day regardless of true extent, so burned area is systematically under-represented.
+This property plausibly bounds the IoU ceiling for all models studied.
+\item The model receives only a binary fire mask, with no weather, terrain, fuel or
+vegetation covariate; fine-tuning used a single Indian year per district (2021);
+all experiments were run with a single random seed (42). No uncertainty estimate
+from multiple seeds is available.
+\item Experiments~A (Australia) and~B (India zero-shot) threshold on the test split
+itself (post-hoc test-optimal selection), while Experiments~C (fine-tuning)
+and~D (cross-region) freeze their thresholds from separate validation data.
+The B-versus-C comparison is not threshold-matched and biases B upward.
+The Australia validation dataset is not separately archived; the Australia
+validation threshold ($\hat{\theta}=0.979$) is taken from stored training history
+rather than recomputed independently.
+\item No model variant (zero-shot, fine-tuned, or cross-region transfer)
+outperforms simple in-domain persistence across the four Indian districts.
+This result is a consequence of the centroid-based representation and extreme
+class sparsity, not solely of the architecture.
+\item All four experiments measure prediction of next-day thermal-anomaly
+presence -- a proxy for fire spread derived from VIIRS satellite detections.
+This is explicitly \emph{not} confirmed wildfire-spread prediction; no
+ground-truth validation against independent incident records has been performed,
+and the labels themselves are centroid-approximated thermal anomalies, not
+measured burned areas.
+\item Experiment~D results (D1 IoU 0.1636; D2 macro IoU 0.1196) were independently
+verified by re-running inference on the stored checkpoints; per-region metrics
+match the original evaluation within $5\times10^{-5}$. Bootstrap intervals
+for D rest on $n{=}1$ per direction and are not reported.
+\item The forest layer is a development approximation of 27 polygons covering North
+India only, not the Chhattisgarh study region, and is not an official FSI product.
+\item Shelter data is reference-only and unverified; the smoke output is a proxy,
+not a validated prediction; route estimates are from OSRM and disregard
+closures and traffic. The normalisation stage was not explicitly audited for leakage.
+Two pilot regions cannot establish performance across India's fire-prone forest types.
+\end{itemize}
+
+\section{Conclusion and Future Work}
+This study set out to answer a question the wildfire-prediction literature has largely
+left open: what happens when a spread model trained on international data encounters
+Indian forest conditions? The completed work provides a measured, rather than assumed,
+answer.
+
+What was built is a complete pipeline: FIRMS ingestion behind two geographic gates, a
+development-approximation forest layer, DBSCAN grouping into candidate events, an
+AttentionConvLSTM\_L3 model (70,546 parameters), an FSI-aligned danger vocabulary, a
+smoke-risk proxy, rule-based risk scoring, locality-level derived risk, reference shelter
+proximity, route estimates and a provenance-labelled dashboard. A feasibility audit
+assembled 47,879 VIIRS thermal-anomaly detections (2021--2023) into 8,477 candidate
+events, while a separate 4,344-sequence corpus of daily binary rasters was built for
+training and evaluation.
+
+What the experiments measured is a substantial transfer gap, a small uncertain
+recovery, and quantified cross-region Indian transfer. The Australia-pretrained model
+reached IoU 0.2838 on its own held-out split (post-hoc test-optimal threshold)
+but only 0.1236 zero-shot on Indian data (post-hoc per-region thresholds;
+0.1193 with a uniform validation-history threshold) -- a gap of 0.1602 IoU, or
+56.45\% relative, corroborated by a threshold-free collapse in PR-AUC from
+0.2460 to 0.0770. Fine-tuning on one Indian year raised all-India IoU to 0.1278
+and F1 to 0.2262, directionally consistent across every district, statistically
+inseparable from zero, and roughly 37.7 times smaller than the gap it was meant
+to close. Four simple in-domain baselines outperform the fine-tuned model;
+critically, \emph{no model variant outperforms persistence} across the four Indian
+districts. Experiment~D tested cross-region source-fine-tuned transfer: D1
+(Uttarakhand$\to$Bijapur) produced IoU 0.1636, F1 0.2812, PR-AUC 0.1348;
+D2 (Bijapur$\to$Uttarakhand) produced macro IoU 0.1196, macro F1 0.2135,
+macro PR-AUC 0.0640. Both thresholds were frozen from source-region validation
+before target-test evaluation, and both results were independently verified
+by re-running inference. The live intelligence layer contributed its own,
+independent demonstration: 39 raw detections reduced to 10 candidate events
+through auditable stages, every value carrying a provenance label.
+
+Several things remain open: the two Indian arms are threshold-unmatched between
+Experiments B and C, the normalisation stage is unaudited, live round-trips are
+unverified, and no ground-truth validation from independent incident records exists.
+The single highest-priority next step is the data representation: replacing centroid
+rasterisation with per-detection rasterisation, so a fire's footprint is represented
+rather than compressed to one cell, addresses the condition that plausibly bounds every
+result in this paper. Covariate enrichment and a larger multi-year corpus follow once
+that representation improves. An authoritative forest-boundary product would likely
+help more than further model refinement, since live-run attrition is dominated by
+geographic and forest filtering, not the model.
+
+The broader point holds regardless of any single number here: a wildfire-spread model
+that performs respectably in one country can lose more than half that performance on
+Indian terrain, visible only once someone measures it. Cross-domain wildfire models for
+Indian deployment need empirical validation against Indian conditions, not an assumption
+of generalisation from a foreign benchmark.
+
+\subsection{Threats to validity}
+Three standard categories of threat apply to this study, each already implied by the
+limitations above but worth stating explicitly. \textit{Internal validity}: the
+threshold-selection asymmetry between Experiments B and C (Section~V-C) means the
+zero-shot-versus-fine-tuned comparison is not a controlled experiment in the strict
+sense, and the reported 3.44\% gain could shift under a matched protocol; the direction
+of that shift is argued, not measured, to favour a larger true gain. \textit{External
+validity}: four districts across two states cannot represent the full diversity of
+Indian forest-fire regimes, and the single live-pipeline run (Section~VII) is one
+snapshot rather than a distribution over conditions, so neither result should be
+extrapolated to regions, seasons or forest types outside those directly sampled.
+\textit{Construct validity}: IoU and F1 measure mask overlap, not the practical outcome
+of interest (whether a warning reaches an at-risk household in time), and the centroid
+rasterisation of Section~IV-C means even a perfect IoU score would not certify that the
+underlying fire boundary was captured. These threats do not invalidate the measurements
+reported; they bound how far the measurements can be generalised beyond the exact
+conditions under which they were taken.
+
+\subsection{Reproducibility and data availability}
+All splits are deterministic and calendar-based (2021 train, 2022 validation, 2023 test
+for the Indian arm; season-phase split for the Australian arm), so no random assignment
+of examples to splits is involved. The DBSCAN clustering parameters
+($\varepsilon=5$\,km, 2-day window), the random seed (42) used for model initialisation
+and bootstrap resampling, and the decision-threshold protocol for each experiment are
+stated in Section~V and are sufficient, together with the source VIIRS, ERA5 and
+OpenWeather feeds cited in Section~IV-A, to reconstruct the feasibility audit and the
+modelling corpus independently. Trained checkpoints and per-experiment result files
+are retained in the project results archive alongside the Phase~B4 frozen-metrics
+registry and the Phase~D reproducibility registry. All Indian experiments were conducted
+with a single random seed (42); no multi-seed uncertainty estimate is provided.
+The Australia validation split is not separately archived; its threshold
+($\hat{\theta}=0.979$, from stored training history at epoch 7) is the best
+available approximation for any experiment requiring a frozen Australia threshold.
+No part of this study depends on a proprietary dataset or an unpublished API.
+
+\balance
+\begin{thebibliography}{99}
+\fontsize{8.5}{10.2}\selectfont\setlength{\itemsep}{3.5pt}\setlength{\parskip}{0pt}
+\bibitem{masrur} A. Masrur, M. Yu, and A. H. Taylor, ``Capturing and interpreting
+wildfire spread dynamics: Attention-based spatiotemporal models using ConvLSTM
+networks,'' \emph{Ecological Informatics}, vol. 82, art. 102760, 2024.
+
+\bibitem{marjani} M. Marjani, M. Mahdianpari, and F. Mohammadimanesh, ``CNN-BiLSTM: A
+novel deep learning model for near-real-time daily wildfire spread prediction,''
+\emph{Remote Sensing}, vol. 16, no. 8, art. 1467, 2024.
+
+\bibitem{huot} F. Huot, R. L. Hu, N. Goyal, T. Sankar, M. Ihme, and Y.-F. Chen, ``Next
+day wildfire spread: A machine learning dataset to predict wildfire spreading from
+remote-sensing data,'' \emph{IEEE Trans. Geosci. Remote Sens.}, vol. 60, art. 4412513,
+pp. 1--13, 2022.
+
+\bibitem{childs} M. L. Childs \emph{et al.}, ``Daily local-level estimates of ambient
+wildfire smoke PM$_{2.5}$ for the contiguous US,'' \emph{Environ. Sci. Technol.},
+vol. 56, no. 19, pp. 13607--13621, 2022.
+
+\bibitem{cova} T. J. Cova and R. L. Church, ``Modelling community evacuation
+vulnerability using GIS,'' \emph{Int. J. Geogr. Inf. Sci.}, vol. 11, no. 8,
+pp. 763--784, 1997.
+
+\bibitem{ramos} C. Ramos and Y. Yuan, ``Neighborhood-scale wildfire evacuation
+vulnerability in Hays County, TX,'' \emph{Geographies}, vol. 4, no. 3, pp. 481--499,
+2024.
+
+\bibitem{isfr2023} Forest Survey of India, \emph{India State of Forest Report 2023}.
+Dehradun, India: Ministry of Environment, Forest and Climate Change, 2023.
+
+\bibitem{firms} NASA FIRMS, ``Area API documentation,'' NASA Earthdata. [Online].
+Available: firms.modaps.eosdis.nasa.gov/api
+
+\bibitem{schroeder} W. Schroeder, P. Oliva, L. Giglio, and I. A. Csiszar, ``The new
+VIIRS 375\,m active fire detection data product: Algorithm description and initial
+assessment,'' \emph{Remote Sensing of Environment}, vol. 143, pp. 85--96, 2014.
+
+\bibitem{fsiweb} Forest Survey of India, ``Fire danger rating and forest fire
+monitoring.'' [Online]. Available: fsi.nic.in
+
+\bibitem{hang} H. T. Hang \emph{et al.}, ``Exploring forest fire susceptibility in
+Western Himalaya: Integrating ensemble machine learning and explainable AI,''
+\emph{Environ. Technol. Innov.}, vol. 35, art. 103655, 2024.
+
+\bibitem{singhjeg} S. S. Singh and C. Jeganathan, ``Using ensemble machine learning to
+predict forest fire occurrence probability in Madhya Pradesh and Chhattisgarh, India,''
+\emph{Adv. Space Res.}, vol. 73, no. 6, pp. 2969--2987, 2024.
+
+\bibitem{era5} H. Hersbach \emph{et al.}, ``The ERA5 global reanalysis,'' \emph{Q. J.
+R. Meteorol. Soc.}, vol. 146, no. 730, pp. 1999--2049, 2020.
+
+\bibitem{huete} A. Huete \emph{et al.}, ``Overview of the radiometric and biophysical
+performance of the MODIS vegetation indices,'' \emph{Remote Sensing of Environment},
+vol. 83, no. 1--2, pp. 195--213, 2002.
+
+\bibitem{farr} T. G. Farr \emph{et al.}, ``The Shuttle Radar Topography Mission,''
+\emph{Reviews of Geophysics}, vol. 45, no. 2, art. RG2004, 2007.
+
+\bibitem{osrm} Project OSRM, ``Routing API documentation.'' [Online]. Available:
+project-osrm.org
+
+\bibitem{verma} S. Verma \emph{et al.}, ``Characterizing aerosols during forest fires
+over Uttarakhand region in India using multi-satellite remote sensing data,''
+\emph{Adv. Space Res.}, 2022.
+
+\bibitem{singhn} N. Singh, R. Pradhan, and B. P. Shukla, ``Assessing the impact of
+pre-monsoon forest fires on air quality in the Central Himalayas using satellite
+observations and trajectory modelling,'' \emph{Int. J. Remote Sens.}, 2025.
+
+\bibitem{eaturu} A. Eaturu and K. P. Vadrevu, ``Evaluation of machine learning and deep
+learning algorithms for fire prediction in Southeast Asia,'' \emph{Scientific Reports},
+vol. 15, 2025.
+\end{thebibliography}
+
+\end{document}

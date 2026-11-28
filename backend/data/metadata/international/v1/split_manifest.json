@@ -1,0 +1,31 @@
+{
+  "split_basis": "season-phase chronological (not calendar year)",
+  "splits": {
+    "train": {
+      "start": "2019-09-01",
+      "end": "2019-12-31",
+      "n_days": 122,
+      "n_events": 408,
+      "n_fire_days": 122,
+      "rationale": "Sep\u2013Dec 2019: fire build-up and peak (temporally earliest)"
+    },
+    "val": {
+      "start": "2020-01-01",
+      "end": "2020-01-31",
+      "n_days": 31,
+      "n_events": 210,
+      "n_fire_days": 31,
+      "rationale": "Jan 2020: continuing peak, temporally separate from training"
+    },
+    "test": {
+      "start": "2020-02-01",
+      "end": "2020-03-31",
+      "n_days": 60,
+      "n_events": 141,
+      "n_fire_days": 50,
+      "rationale": "Feb\u2013Mar 2020: wind-down and suppression, fully held out"
+    }
+  },
+  "val_limitation": "The VAL split covers only January 2020 (31 days). At stride=1 this yields ~9 L=3 sequences and ~5 L=5 sequences \u2014 sufficient for early-stopping signal but not for robust hyperparameter comparison. This limitation is explicitly documented and must be reported in the paper.",
+  "leakage_note": "All L+1 days of each sequence (L input + 1 target) are fully contained within the split's date range. No sequence crosses a split boundary."
+}

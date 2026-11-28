@@ -1,0 +1,13 @@
+Component,Source,Status,Notes
+FIRMS live data,NASA FIRMS VIIRS_SNPP_SP NRT,VERIFIED LIVE,39 records fetched in 3.2s on 2026-09-15
+India boundary filter,Hardcoded bbox + polygon,VERIFIED LIVE,39 India-valid
+North India filter,Hardcoded bbox,VERIFIED LIVE,28 North India
+Forest filter,development_approximation (27 polygons),VERIFIED LIVE (approx),17 forest-qualified — NOT FSI official
+Geocoding,Nominatim (OSM),VERIFIED LIVE,Observed in validation report
+Clustering,DBSCAN eps=5km/2d,VERIFIED LIVE,10 grouped from 17 forest-qualified
+Weather,OpenWeather API,CONFIGURED — NOT INDEPENDENTLY VERIFIED IN THIS RUN,API key present; live round-trip not re-tested
+Smoke assessment,Weather proxy,CONFIGURED — weather_proxy only,NOT a validated atmospheric dispersion model
+Fire risk,Rule-based score (FRP+confidence+weather),VERIFIED (code),Requires min 2 inputs; returns unavailable otherwise
+Shelters,Reference/demo data,REFERENCE DATA ONLY,NOT official emergency shelter registry
+OSRM routing,router.project-osrm.org,ARCHITECTURE VERIFIED — live call NOT tested in this run,Haversine fallback with is_estimated=True if OSRM fails
+Village geocoding,Nominatim reverse geocoder,VERIFIED LIVE,Returns 'Locality unavailable' if geocoding fails

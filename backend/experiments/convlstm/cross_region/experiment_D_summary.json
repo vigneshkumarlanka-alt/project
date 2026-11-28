@@ -1,0 +1,62 @@
+{
+  "script": "scripts/evaluate_experiment_d.py",
+  "evaluated_at": "2026-10-15T13:55:42.125222+00:00",
+  "experiments": [
+    {
+      "name": "D1_UK_to_Bijapur",
+      "description": "Uttarakhand (UK) trained model cross-region transferred to Chhattisgarh/Bijapur. Source train: Nainital+Almora+Champawat 2021. Source val: UK VAL 2022. Target test: Bijapur TEST 2023.",
+      "val_threshold": 0.965371,
+      "target_regions": [
+        "Bijapur"
+      ],
+      "region_summaries": [
+        {
+          "region": "Bijapur",
+          "iou": 0.16356877,
+          "f1": 0.28115016,
+          "pr_auc": 0.13476265,
+          "n_fire_cells": 1118,
+          "n_sequences": 362
+        }
+      ],
+      "macro_avg_iou": 0.163569
+    },
+    {
+      "name": "D2_Bijapur_to_UK",
+      "description": "Chhattisgarh/Bijapur trained model cross-region transferred to Uttarakhand. Source train: Bijapur 2021. Source val: Bijapur VAL 2022. Target test: Nainital+Almora+Champawat TEST 2023.",
+      "val_threshold": 0.955031,
+      "target_regions": [
+        "Nainital",
+        "Almora",
+        "Champawat"
+      ],
+      "region_summaries": [
+        {
+          "region": "Nainital",
+          "iou": 0.11411411,
+          "f1": 0.20485175,
+          "pr_auc": 0.0578048,
+          "n_fire_cells": 737,
+          "n_sequences": 362
+        },
+        {
+          "region": "Almora",
+          "iou": 0.1102791,
+          "f1": 0.19865113,
+          "pr_auc": 0.05641585,
+          "n_fire_cells": 800,
+          "n_sequences": 362
+        },
+        {
+          "region": "Champawat",
+          "iou": 0.13448845,
+          "f1": 0.23709091,
+          "pr_auc": 0.07791738,
+          "n_fire_cells": 667,
+          "n_sequences": 362
+        }
+      ],
+      "macro_avg_iou": 0.119627
+    }
+  ]
+}

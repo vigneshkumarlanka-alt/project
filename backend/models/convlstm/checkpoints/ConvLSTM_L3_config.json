@@ -1,0 +1,16 @@
+{
+  "experiment_name": "ConvLSTM_L3",
+  "model_class": "ConvLSTMModel",
+  "n_parameters": 65873,
+  "seed": 42,
+  "max_epochs": 50,
+  "patience": 7,
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "pos_weight_cap": 200.0,
+  "pos_weight_actual": 200.0,
+  "optimizer": "Adam",
+  "scheduler": "CosineAnnealingLR",
+  "early_stopping_metric": "val_pr_auc",
+  "device": "cpu"
+}

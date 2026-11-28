@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+httpx==0.27.2
+apscheduler==3.10.4
+python-dotenv==1.0.1
+pytest==8.3.3
+# Phase 2 — FIRMS feasibility audit
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+respx==0.21.1
+pytest-asyncio==0.23.8
+# Phase 3C — ML inference (ConvLSTM / AttentionConvLSTM)
+torch>=2.0.0
+# Forest GIS spatial filtering — point-in-polygon checks
+shapely>=2.0.0

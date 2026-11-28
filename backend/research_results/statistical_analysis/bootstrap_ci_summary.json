@@ -1,0 +1,101 @@
+{
+  "model": "AttentionConvLSTM_L3",
+  "result_type": "DERIVED (from OBSERVED model output)",
+  "random_seed": 42,
+  "n_bootstrap": 1000,
+  "zero_shot": {
+    "per_region_iou": {
+      "Nainital": 0.11084905660377359,
+      "Almora": 0.1076923076923077,
+      "Champawat": 0.12740989103101424,
+      "Bijapur": 0.14836022904737117
+    },
+    "bootstrap_ci_all_regions": {
+      "mean": 0.123578,
+      "median": 0.119129,
+      "std": 0.018648,
+      "ci_lower": 0.109271,
+      "ci_upper": 0.138982,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 4
+    },
+    "bootstrap_ci_UK_regions": {
+      "mean": 0.115317,
+      "median": 0.110849,
+      "std": 0.010591,
+      "ci_lower": 0.107692,
+      "ci_upper": 0.12741,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 3
+    },
+    "bootstrap_ci_CG_regions": {
+      "mean": 0.14836,
+      "median": 0.14836,
+      "std": 0.0,
+      "ci_lower": 0.14836,
+      "ci_upper": 0.14836,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 1
+    }
+  },
+  "fine_tuned": {
+    "per_region_iou": {
+      "Nainital": 0.1111111111111111,
+      "Almora": 0.10972404730617609,
+      "Champawat": 0.1373671300081766,
+      "Bijapur": 0.1530977982590886
+    },
+    "bootstrap_ci_all_regions": {
+      "mean": 0.127825,
+      "median": 0.124239,
+      "std": 0.021109,
+      "ci_lower": 0.110418,
+      "ci_upper": 0.145232,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 4
+    },
+    "bootstrap_ci_UK_regions": {
+      "mean": 0.119401,
+      "median": 0.111111,
+      "std": 0.015575,
+      "ci_lower": 0.109724,
+      "ci_upper": 0.137367,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 3
+    },
+    "bootstrap_ci_CG_regions": {
+      "mean": 0.153098,
+      "median": 0.153098,
+      "std": 0.0,
+      "ci_lower": 0.153098,
+      "ci_upper": 0.153098,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 1
+    }
+  },
+  "australia_pretraining": {
+    "test_iou_all_models": [
+      0.13545816733067728,
+      0.21690140845070421,
+      0.28378378378378377,
+      0.21305841924398625
+    ],
+    "bootstrap_ci": {
+      "mean": 0.2123,
+      "median": 0.21498,
+      "std": 0.060653,
+      "ci_lower": 0.155819,
+      "ci_upper": 0.266102,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 4
+    }
+  },
+  "methodology": "Bootstrap resampling: 1000 samples with replacement from per-region IoU values. 95% CI computed from 2.5th\u201397.5th percentile of bootstrap distribution. Fixed seed=42 for reproducibility. Note: small sample sizes (3\u20134 regions) mean CIs are wide and should be interpreted cautiously."
+}

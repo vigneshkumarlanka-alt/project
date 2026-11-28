@@ -1,0 +1,11 @@
+figure_id,filename,description,data_source,sample_count,metrics_used,paper_section,verified_status
+Fig1,fig1_firms_pipeline_funnel.png,FIRMS detection processing pipeline funnel chart,validation_report.txt (OBSERVED),n=39 raw,stage counts,System Architecture,GENERATED_FROM_VERIFIED_DATA
+Fig2,fig2_forest_vs_nonforest.png,Forest vs non-forest FIRMS detections bar chart,validation_report.txt (OBSERVED),n=28 N.India,"forest_qualified=17, rejected=11",System Architecture,GENERATED_FROM_VERIFIED_DATA
+Fig3,fig3_raw_vs_grouped.png,Raw detections vs grouped fire events,validation_report.txt (OBSERVED),n=17 forest-qualified,"raw=17, grouped=10",System Architecture,GENERATED_FROM_VERIFIED_DATA
+Fig4,fig4_iou_comparison_AB_C.png,Experiment A-B-C IoU comparison bar chart,all_experiments + zero_shot + finetuning JSONs,4 models × 3 experiments,IoU,Results,GENERATED_FROM_VERIFIED_DATA
+Fig5,fig5_precision_recall_f1.png,Precision/Recall/F1 comparison across experiments,all_experiments + zero_shot + finetuning JSONs,4 models × 3 experiments,P/R/F1,Results,GENERATED_FROM_VERIFIED_DATA
+Fig6,fig6_zs_vs_ft.png,Zero-shot vs fine-tuned IoU by region,zero_shot + finetuning JSONs,4 regions,IoU,Results,GENERATED_FROM_VERIFIED_DATA
+Fig7,fig7_cross_region_heatmap.png,Cross-region transfer heatmap (PLACEHOLDER — Exp D not implemented),N/A,N/A,N/A,Results,NOT_IMPLEMENTED
+Fig8,fig8_bootstrap_ci.png,Bootstrap 95% confidence intervals for IoU by region and experiment,DERIVED from OBSERVED model outputs,1000 bootstrap samples per estimate,IoU CI,Statistical Analysis,GENERATED_FROM_VERIFIED_DATA
+Fig9,fig9_event_duration_distribution.png,Fire event duration distribution by region,feasibility audit CSVs (OBSERVED),"Nainital=2127, Almora=1992, Champawat=1471, Bijapur=2887 events",duration,Dataset,GENERATED_FROM_VERIFIED_DATA
+Fig10,fig10_usable_sequences.png,Number of usable sequences by region (3-day and 5-day),feasibility audit CSVs (OBSERVED),4 regions,seq count,Dataset,GENERATED_FROM_VERIFIED_DATA

@@ -1,0 +1,109 @@
+{
+  "split_strategy": "year_based_chronological",
+  "train_year": 2021,
+  "val_year": 2022,
+  "test_year": 2023,
+  "temporal_leakage_issues": 0,
+  "spatial_leakage_candidates": 7,
+  "regions": {
+    "Nainital": {
+      "train": 925,
+      "val": 626,
+      "test": 576
+    },
+    "Almora": {
+      "train": 795,
+      "val": 572,
+      "test": 625
+    },
+    "Champawat": {
+      "train": 677,
+      "val": 306,
+      "test": 488
+    },
+    "Bijapur": {
+      "train": 899,
+      "val": 1182,
+      "test": 806
+    }
+  },
+  "spatial_leakage_candidates_detail": [
+    {
+      "region": "Bijapur",
+      "event_a": 895,
+      "split_a": "train",
+      "event_a_end": "2021-12-29",
+      "event_b": 903,
+      "split_b": "val",
+      "event_b_start": "2022-01-03",
+      "centroid_distance_km": 0.879,
+      "boundary_gap_days": 5
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 896,
+      "split_a": "train",
+      "event_a_end": "2022-01-01",
+      "event_b": 905,
+      "split_b": "val",
+      "event_b_start": "2022-01-04",
+      "centroid_distance_km": 1.333,
+      "boundary_gap_days": 3
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 898,
+      "split_a": "train",
+      "event_a_end": "2021-12-29",
+      "event_b": 902,
+      "split_b": "val",
+      "event_b_start": "2022-01-03",
+      "centroid_distance_km": 0.521,
+      "boundary_gap_days": 5
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 2075,
+      "split_a": "val",
+      "event_a_end": "2022-12-27",
+      "event_b": 2088,
+      "split_b": "test",
+      "event_b_start": "2023-01-04",
+      "centroid_distance_km": 0.43,
+      "boundary_gap_days": 8
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 2075,
+      "split_a": "val",
+      "event_a_end": "2022-12-27",
+      "event_b": 2093,
+      "split_b": "test",
+      "event_b_start": "2023-01-06",
+      "centroid_distance_km": 0.105,
+      "boundary_gap_days": 10
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 2077,
+      "split_a": "val",
+      "event_a_end": "2023-01-01",
+      "event_b": 2088,
+      "split_b": "test",
+      "event_b_start": "2023-01-04",
+      "centroid_distance_km": 0.256,
+      "boundary_gap_days": 3
+    },
+    {
+      "region": "Bijapur",
+      "event_a": 2077,
+      "split_a": "val",
+      "event_a_end": "2023-01-01",
+      "event_b": 2093,
+      "split_b": "test",
+      "event_b_start": "2023-01-06",
+      "centroid_distance_km": 0.209,
+      "boundary_gap_days": 5
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "region_name": "Australia_NSW_BlackSummer",
+  "bbox": [
+    148.0,
+    -36.5,
+    151.5,
+    -32.0
+  ],
+  "bbox_labels": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "crs": "EPSG:4326",
+  "cell_size_deg": 0.01,
+  "origin_lat": -36.5,
+  "origin_lon": 148.0,
+  "n_rows": 450,
+  "n_cols": 350,
+  "n_cells": 157500,
+  "approx_cell_size_km_lat": 1.11,
+  "approx_cell_size_km_lon_at_south": 0.892,
+  "row_convention": "row_0_is_southernmost",
+  "patch_size": 128,
+  "n_patches": 12,
+  "n_row_strips": 4,
+  "n_col_strips": 3,
+  "padding_strategy": "zero \u2014 padded cells tracked via boolean mask",
+  "padding_note": "Edge patches are zero-padded to reach 128\u00d7128. Padded cells are always 0 and excluded from metrics."
+}

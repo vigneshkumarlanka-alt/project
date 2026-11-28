@@ -1,0 +1,39 @@
+{
+  "region": "Almora",
+  "seq_len": 3,
+  "n_sequences": 362,
+  "spatial_shape": [
+    61,
+    100
+  ],
+  "n_fire_cells": 800,
+  "n_total_cells": 2208200,
+  "pos_ratio": 0.00036229,
+  "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+  "primary_threshold": 0.939509,
+  "primary_metrics": {
+    "iou": 0.10972404730617609,
+    "f1": 0.19775014801657786,
+    "precision": 0.18785151856017998,
+    "recall": 0.20875,
+    "pr_auc": 0.05623450175358539,
+    "roc_auc": 0.655014431004802
+  },
+  "secondary_threshold_diagnostic": 0.948133,
+  "secondary_metrics_diagnostic": {
+    "iou": 0.1104457751164338,
+    "f1": 0.19892150988615936,
+    "precision": 0.19102416570771003,
+    "recall": 0.2075,
+    "pr_auc": 0.05623450175358539,
+    "roc_auc": 0.655014431004802
+  },
+  "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+  "train_result": {
+    "best_epoch": 26,
+    "total_epochs": 30,
+    "training_time_sec": 179.6,
+    "best_val_pr_auc": 0.177958,
+    "best_val_threshold": 0.939509
+  }
+}

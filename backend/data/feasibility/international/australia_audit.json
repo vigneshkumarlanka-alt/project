@@ -1,0 +1,260 @@
+{
+  "region": "Australia_NSW_BlackSummer",
+  "country": "Australia",
+  "description": "NSW/Victoria corridor \u2014 2019-2020 Black Summer fires. Major fronts: North Coast NSW, Snowy Mountains, East Gippsland VIC.",
+  "bbox": [
+    148.0,
+    -36.5,
+    151.5,
+    -32.0
+  ],
+  "source": "VIIRS_SNPP_SP",
+  "audit_start": "2019-09-01",
+  "audit_end": "2020-03-31",
+  "total_days_in_period": 213,
+  "total_detections": 207375,
+  "unique_detection_dates": 203,
+  "first_detection": "2019-09-01",
+  "last_detection": "2020-03-31",
+  "n_events": 759,
+  "n_events_ge3d": 180,
+  "n_events_ge5d": 97,
+  "mean_duration_days": 2.83,
+  "median_duration_days": 1,
+  "max_duration_days": 55,
+  "frp_statistics": {
+    "min": 0.0,
+    "max": 1527.79,
+    "mean": 13.81,
+    "median": 4.08
+  },
+  "spatial_extent": {
+    "lat_min": -36.5,
+    "lat_max": -32.0,
+    "lon_min": 148.0,
+    "lon_max": 151.4997
+  },
+  "usable_sequences_total": {
+    "3": 69,
+    "5": 41
+  },
+  "usable_sequences_by_split": {
+    "train": {
+      "3": 40,
+      "5": 23
+    },
+    "val": {
+      "3": 9,
+      "5": 5
+    },
+    "test": {
+      "3": 18,
+      "5": 11
+    }
+  },
+  "proposed_splits": {
+    "train": {
+      "start": "2019-09-01",
+      "end": "2019-12-31",
+      "rationale": "Sep\u2013Dec 2019 \u2014 fire build-up and peak"
+    },
+    "val": {
+      "start": "2020-01-01",
+      "end": "2020-01-31",
+      "rationale": "Jan 2020 \u2014 continuing peak, temporally separate"
+    },
+    "test": {
+      "start": "2020-02-01",
+      "end": "2020-03-31",
+      "rationale": "Feb\u2013Mar 2020 \u2014 wind-down and suppression"
+    }
+  },
+  "pct_zero_detection_days": 4.7,
+  "n_gap_runs_ge7d": 0,
+  "gap_runs": [],
+  "monthly_detection_counts": {
+    "2019-09": 585,
+    "2019-10": 1021,
+    "2019-11": 21841,
+    "2019-12": 126316,
+    "2020-01": 48113,
+    "2020-02": 9125,
+    "2020-03": 374
+  },
+  "seasonal_distribution": {
+    "Spring (Sep\u2013Nov)": 23447,
+    "Summer (Dec\u2013Feb)": 183554,
+    "Autumn (Mar\u2013May)": 374
+  },
+  "feasibility_gate": {
+    "min_events_required": 30,
+    "min_sequences_required": 20,
+    "events_found": 759,
+    "sequences_L3_found": 69,
+    "sequences_L5_found": 41,
+    "pass": true,
+    "decision": "PROCEED"
+  },
+  "sensitivity_analysis": [
+    {
+      "eps_km": 2.0,
+      "eps_days": 1,
+      "n_events": 1965,
+      "n_multi_detection_events": 1015,
+      "n_single_detection_events": 950,
+      "mean_duration_days": 1.69,
+      "max_duration_days": 23,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 2.0,
+      "eps_days": 2,
+      "n_events": 1377,
+      "n_multi_detection_events": 720,
+      "n_single_detection_events": 657,
+      "mean_duration_days": 2.15,
+      "max_duration_days": 31,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 2.0,
+      "eps_days": 3,
+      "n_events": 1137,
+      "n_multi_detection_events": 625,
+      "n_single_detection_events": 512,
+      "mean_duration_days": 2.52,
+      "max_duration_days": 42,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 2.0,
+      "eps_days": 5,
+      "n_events": 905,
+      "n_multi_detection_events": 526,
+      "n_single_detection_events": 379,
+      "mean_duration_days": 3.09,
+      "max_duration_days": 42,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 5.0,
+      "eps_days": 1,
+      "n_events": 575,
+      "n_multi_detection_events": 311,
+      "n_single_detection_events": 264,
+      "mean_duration_days": 2.21,
+      "max_duration_days": 35,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 5.0,
+      "eps_days": 2,
+      "n_events": 365,
+      "n_multi_detection_events": 193,
+      "n_single_detection_events": 172,
+      "mean_duration_days": 3.12,
+      "max_duration_days": 42,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 5.0,
+      "eps_days": 3,
+      "n_events": 276,
+      "n_multi_detection_events": 144,
+      "n_single_detection_events": 132,
+      "mean_duration_days": 3.67,
+      "max_duration_days": 42,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 5.0,
+      "eps_days": 5,
+      "n_events": 196,
+      "n_multi_detection_events": 105,
+      "n_single_detection_events": 91,
+      "mean_duration_days": 4.97,
+      "max_duration_days": 73,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 10.0,
+      "eps_days": 1,
+      "n_events": 330,
+      "n_multi_detection_events": 179,
+      "n_single_detection_events": 151,
+      "mean_duration_days": 2.55,
+      "max_duration_days": 36,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 10.0,
+      "eps_days": 2,
+      "n_events": 206,
+      "n_multi_detection_events": 103,
+      "n_single_detection_events": 103,
+      "mean_duration_days": 3.51,
+      "max_duration_days": 44,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 10.0,
+      "eps_days": 3,
+      "n_events": 173,
+      "n_multi_detection_events": 85,
+      "n_single_detection_events": 88,
+      "mean_duration_days": 4.09,
+      "max_duration_days": 44,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 10.0,
+      "eps_days": 5,
+      "n_events": 127,
+      "n_multi_detection_events": 64,
+      "n_single_detection_events": 63,
+      "mean_duration_days": 5.65,
+      "max_duration_days": 73,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 15.0,
+      "eps_days": 1,
+      "n_events": 225,
+      "n_multi_detection_events": 109,
+      "n_single_detection_events": 116,
+      "mean_duration_days": 2.56,
+      "max_duration_days": 40,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 15.0,
+      "eps_days": 2,
+      "n_events": 156,
+      "n_multi_detection_events": 72,
+      "n_single_detection_events": 84,
+      "mean_duration_days": 3.02,
+      "max_duration_days": 44,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 15.0,
+      "eps_days": 3,
+      "n_events": 132,
+      "n_multi_detection_events": 58,
+      "n_single_detection_events": 74,
+      "mean_duration_days": 3.6,
+      "max_duration_days": 51,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    },
+    {
+      "eps_km": 15.0,
+      "eps_days": 5,
+      "n_events": 97,
+      "n_multi_detection_events": 41,
+      "n_single_detection_events": 56,
+      "mean_duration_days": 5.12,
+      "max_duration_days": 81,
+      "sample_note": "5% sample (10,000/207,375 detections, seed=42)"
+    }
+  ]
+}

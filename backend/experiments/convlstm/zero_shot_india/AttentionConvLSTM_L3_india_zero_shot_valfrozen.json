@@ -1,0 +1,213 @@
+{
+  "experiment": "AttentionConvLSTM_L3_india_zero_shot_valfrozen",
+  "description": "India zero-shot evaluation with Australia VAL-history frozen threshold. Identical model and test data as original Stage 4, but threshold is fixed to 0.9790 (from stored training history) rather than per-region test-optimal.",
+  "evaluated_at": "2026-10-15T14:09:41.967926+00:00",
+  "original_artifact": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\zero_shot_india\\AttentionConvLSTM_L3_india_zero_shot.json",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\convlstm\\checkpoints\\AttentionConvLSTM_L3_best.pt",
+  "n_parameters": 70546,
+  "seq_len": 3,
+  "device_used": "cpu",
+  "original_device": "mps",
+  "device_consistency_note": "Original Stage 4 ran on MPS (Apple Silicon). This rerun uses CPU. Per-region pred_prob_mean verified to match within 0.01 for all regions. Minor floating-point differences are expected but do not affect binary metrics materially given the high threshold.",
+  "threshold": 0.979,
+  "threshold_source": "experiments/convlstm/all_experiments_results.json -> AttentionConvLSTM_L3 -> history[epoch=7].val_threshold = 0.979 (stored at 4 significant figures; Australia VAL NPZ unavailable for recomputation)",
+  "threshold_type": "val_history_frozen",
+  "australia_val_npz_available": false,
+  "test_split": "India TEST 2023 (year-based, identical to original Stage 4)",
+  "region_results": [
+    {
+      "region": "Nainital",
+      "seq_len": 3,
+      "n_sequences": 362,
+      "spatial_shape": [
+        60,
+        110
+      ],
+      "n_fire_cells": 737,
+      "n_total_cells": 2389200,
+      "pos_ratio": 0.00030847,
+      "threshold_protocol": "FROZEN: Australia VAL threshold from stored training history (ep 7). No India TEST labels used for threshold selection.",
+      "threshold_used": 0.979,
+      "threshold_source": "all_experiments_results.json -> AttentionConvLSTM_L3 -> history[epoch=7].val_threshold = 0.979",
+      "threshold_precision_note": "Stored at 4 significant figures. Australia VAL NPZ absent — cannot independently verify threshold at higher precision.",
+      "pred_prob_mean": 0.084445,
+      "pred_prob_max": 0.999889,
+      "pred_above_threshold": 638,
+      "original_test_optimal_threshold": 0.977226,
+      "metrics_valfrozen": {
+        "precision": 0.20689655,
+        "recall": 0.17910448,
+        "f1": 0.192,
+        "iou": 0.10619469,
+        "roc_auc": 0.56584407,
+        "pr_auc": 0.05373843
+      },
+      "metrics_original_testopt_comparison": {
+        "threshold": 0.977226,
+        "note": "Recomputed on CPU from same model — compare to original MPS run to verify device consistency",
+        "precision": 0.2083958,
+        "recall": 0.18860244,
+        "f1": 0.1980057,
+        "iou": 0.10988142,
+        "roc_auc": 0.56584407,
+        "pr_auc": 0.05373843
+      }
+    },
+    {
+      "region": "Almora",
+      "seq_len": 3,
+      "n_sequences": 362,
+      "spatial_shape": [
+        61,
+        100
+      ],
+      "n_fire_cells": 800,
+      "n_total_cells": 2208200,
+      "pos_ratio": 0.00036229,
+      "threshold_protocol": "FROZEN: Australia VAL threshold from stored training history (ep 7). No India TEST labels used for threshold selection.",
+      "threshold_used": 0.979,
+      "threshold_source": "all_experiments_results.json -> AttentionConvLSTM_L3 -> history[epoch=7].val_threshold = 0.979",
+      "threshold_precision_note": "Stored at 4 significant figures. Australia VAL NPZ absent — cannot independently verify threshold at higher precision.",
+      "pred_prob_mean": 0.084157,
+      "pred_prob_max": 0.999886,
+      "pred_above_threshold": 753,
+      "original_test_optimal_threshold": 0.977226,
+      "metrics_valfrozen": {
+        "precision": 0.19521912,
+        "recall": 0.18375,
+        "f1": 0.18931101,
+        "iou": 0.10455192,
+        "roc_auc": 0.61396972,
+        "pr_auc": 0.05529362
+      },
+      "metrics_original_testopt_comparison": {
+        "threshold": 0.977226,
+        "note": "Recomputed on CPU from same model — compare to original MPS run to verify device consistency",
+        "precision": 0.19590269,
+        "recall": 0.19125,
+        "f1": 0.19354839,
+        "iou": 0.10714286,
+        "roc_auc": 0.61396972,
+        "pr_auc": 0.05529362
+      }
+    },
+    {
+      "region": "Champawat",
+      "seq_len": 3,
+      "n_sequences": 362,
+      "spatial_shape": [
+        90,
+        71
+      ],
+      "n_fire_cells": 667,
+      "n_total_cells": 2313180,
+      "pos_ratio": 0.00028835,
+      "threshold_protocol": "FROZEN: Australia VAL threshold from stored training history (ep 7). No India TEST labels used for threshold selection.",
+      "threshold_used": 0.979,
+      "threshold_source": "all_experiments_results.json -> AttentionConvLSTM_L3 -> history[epoch=7].val_threshold = 0.979",
+      "threshold_precision_note": "Stored at 4 significant figures. Australia VAL NPZ absent — cannot independently verify threshold at higher precision.",
+      "pred_prob_mean": 0.08473,
+      "pred_prob_max": 0.999887,
+      "pred_above_threshold": 626,
+      "original_test_optimal_threshold": 0.975441,
+      "metrics_valfrozen": {
+        "precision": 0.22044728,
+        "recall": 0.20689655,
+        "f1": 0.21345708,
+        "iou": 0.11948052,
+        "roc_auc": 0.60353331,
+        "pr_auc": 0.07233612
+      },
+      "metrics_original_testopt_comparison": {
+        "threshold": 0.975441,
+        "note": "Recomputed on CPU from same model — compare to original MPS run to verify device consistency",
+        "precision": 0.22189349,
+        "recall": 0.22488756,
+        "f1": 0.22338049,
+        "iou": 0.12573345,
+        "roc_auc": 0.60353331,
+        "pr_auc": 0.07233612
+      }
+    },
+    {
+      "region": "Bijapur",
+      "seq_len": 3,
+      "n_sequences": 362,
+      "spatial_shape": [
+        131,
+        80
+      ],
+      "n_fire_cells": 1118,
+      "n_total_cells": 3793760,
+      "pos_ratio": 0.00029469,
+      "threshold_protocol": "FROZEN: Australia VAL threshold from stored training history (ep 7). No India TEST labels used for threshold selection.",
+      "threshold_used": 0.979,
+      "threshold_source": "all_experiments_results.json -> AttentionConvLSTM_L3 -> history[epoch=7].val_threshold = 0.979",
+      "threshold_precision_note": "Stored at 4 significant figures. Australia VAL NPZ absent — cannot independently verify threshold at higher precision.",
+      "pred_prob_mean": 0.088512,
+      "pred_prob_max": 0.999888,
+      "pred_above_threshold": 1021,
+      "original_test_optimal_threshold": 0.975441,
+      "metrics_valfrozen": {
+        "precision": 0.26836435,
+        "recall": 0.2450805,
+        "f1": 0.25619448,
+        "iou": 0.14691689,
+        "roc_auc": 0.63467749,
+        "pr_auc": 0.12647682
+      },
+      "metrics_original_testopt_comparison": {
+        "threshold": 0.975441,
+        "note": "Recomputed on CPU from same model — compare to original MPS run to verify device consistency",
+        "precision": 0.26151013,
+        "recall": 0.25402504,
+        "f1": 0.25771325,
+        "iou": 0.14791667,
+        "roc_auc": 0.63467749,
+        "pr_auc": 0.12647682
+      }
+    }
+  ],
+  "aggregates": {
+    "Uttarakhand": {
+      "regions": [
+        "Nainital",
+        "Almora",
+        "Champawat"
+      ],
+      "n_regions": 3,
+      "macro_avg_metrics_valfrozen": {
+        "iou": 0.110076,
+        "f1": 0.198256,
+        "precision": 0.207521,
+        "recall": 0.189917,
+        "pr_auc": 0.060456,
+        "roc_auc": 0.594449
+      }
+    },
+    "All_India": {
+      "regions": [
+        "Nainital",
+        "Almora",
+        "Champawat",
+        "Bijapur"
+      ],
+      "n_regions": 4,
+      "macro_avg_metrics_valfrozen": {
+        "iou": 0.119286,
+        "f1": 0.212741,
+        "precision": 0.222732,
+        "recall": 0.203708,
+        "pr_auc": 0.076961,
+        "roc_auc": 0.604506
+      }
+    }
+  },
+  "comparison_to_original": {
+    "original_threshold_protocol": "per-region test-optimal (find_optimal_threshold on India TEST)",
+    "original_all_india_macro_iou": 0.123578,
+    "valfrozen_all_india_macro_iou": 0.119286,
+    "delta_iou": -0.004292,
+    "note": "The val-frozen IoU is expected to be lower than or equal to the test-optimal IoU, since test-optimal thresholds are tuned to maximize F1 on test data. PR-AUC and ROC-AUC are identical regardless of threshold (ranking metrics)."
+  }
+}

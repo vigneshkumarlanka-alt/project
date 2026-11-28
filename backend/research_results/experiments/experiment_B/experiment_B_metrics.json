@@ -1,0 +1,11 @@
+{
+  "experiment": "B",
+  "model": "AttentionConvLSTM_L3",
+  "uttarakhand_iou": 0.115317,
+  "uttarakhand_f1": 0.206681,
+  "chhattisgarh_iou": 0.14836,
+  "chhattisgarh_f1": 0.258386,
+  "all_india_iou": 0.123578,
+  "all_india_f1": 0.219607,
+  "result_type": "MODEL-PREDICTED"
+}

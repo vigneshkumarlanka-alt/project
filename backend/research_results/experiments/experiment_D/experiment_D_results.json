@@ -1,0 +1,85 @@
+{
+  "experiment": "D",
+  "description": "Cross-region Indian transfer: Uttarakhand <-> Bijapur",
+  "status": "COMPLETED",
+  "result_type": "MODEL-PREDICTED",
+  "generated_at": "2026-09-30T14:05:27Z",
+  "model": "AttentionConvLSTM_L3",
+  "pretrained_on": "Australia_NSW_BlackSummer",
+  "threshold_protocol": {
+    "primary": "frozen from SOURCE VAL (2022) at best epoch",
+    "secondary": "test-optimal (diagnostic only)",
+    "leakage_status": "PASS \u2014 target test never used for threshold or model selection"
+  },
+  "D1": {
+    "description": "Train on Uttarakhand (Nainital+Almora+Champawat), Test on Bijapur",
+    "source_regions": [
+      "Nainital",
+      "Almora",
+      "Champawat"
+    ],
+    "target_regions": [
+      "Bijapur"
+    ],
+    "source_train": "India TRAIN 2021",
+    "source_val": "India VAL 2022",
+    "target_test": "India TEST 2023",
+    "best_epoch": 5,
+    "total_epochs": 12,
+    "training_time_sec": 4302.3,
+    "primary_threshold": 0.965371,
+    "n_test_sequences": 362,
+    "n_test_fire_cells": 1118,
+    "iou": 0.16356877323420074,
+    "f1": 0.28115015974440893,
+    "precision": 0.2870456663560112,
+    "recall": 0.27549194991055453,
+    "pr_auc": 0.13476264747783445,
+    "roc_auc": 0.6659834072846897,
+    "checkpoint": "experiments/convlstm/cross_region/D1_UK_to_Bijapur_best.pt"
+  },
+  "D2": {
+    "description": "Train on Bijapur, Test on Uttarakhand (Nainital+Almora+Champawat)",
+    "source_regions": [
+      "Bijapur"
+    ],
+    "target_regions": [
+      "Nainital",
+      "Almora",
+      "Champawat"
+    ],
+    "source_train": "India TRAIN 2021",
+    "source_val": "India VAL 2022",
+    "target_test": "India TEST 2023",
+    "best_epoch": 30,
+    "total_epochs": 30,
+    "training_time_sec": 20323.8,
+    "primary_threshold": 0.955031,
+    "n_test_sequences": 1086,
+    "n_test_fire_cells": 2204,
+    "iou": 0.11886369299775729,
+    "f1": 0.21247216035634744,
+    "precision": 0.20866141732283464,
+    "recall": 0.21642468239564427,
+    "pr_auc": 0.06280470189812616,
+    "roc_auc": 0.6626589783888991,
+    "checkpoint": "experiments/convlstm/cross_region/D2_Bijapur_to_UK_best.pt"
+  },
+  "comparison_with_ABC": {
+    "note": "A/B/C values from existing experiment JSON files",
+    "A_best_iou": 0.28378,
+    "A_best_f1": 0.4421,
+    "B_UK_iou": 0.115317,
+    "B_UK_f1": 0.206681,
+    "B_CG_iou": 0.14836,
+    "B_CG_f1": 0.258386,
+    "C_UK_iou": 0.119401,
+    "C_UK_f1": 0.213101,
+    "C_CG_iou": 0.153098,
+    "C_CG_f1": 0.265542,
+    "D1_iou": 0.16356877323420074,
+    "D1_f1": 0.28115015974440893,
+    "D2_iou": 0.11886369299775729,
+    "D2_f1": 0.21247216035634744
+  }
+}

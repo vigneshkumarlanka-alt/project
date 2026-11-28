@@ -1,0 +1,58 @@
+{
+  "report_generated": "2026-09-16T12:41:26.575312",
+  "dataset": {
+    "india_source": "NASA FIRMS VIIRS_SNPP_SP",
+    "india_period": "2021-01-01 to 2023-12-31",
+    "australia_source": "NASA FIRMS VIIRS_SNPP_SP",
+    "australia_period": "2019-09-01 to 2020-03-31",
+    "india_bboxes": {
+      "Nainital": "(west=79.0, south=29.0, east=80.0, north=30.0)",
+      "Almora": "(west=79.3, south=29.4, east=80.3, north=30.4)",
+      "Champawat": "(west=79.9, south=29.2, east=80.6, north=30.1)",
+      "Bijapur": "(west=80.7, south=18.5, east=81.5, north=19.8)"
+    },
+    "india_data_split": {
+      "train": 2021,
+      "val": 2022,
+      "test": 2023
+    }
+  },
+  "clustering": {
+    "algorithm": "DBSCAN",
+    "spatial_eps_km": 5.0,
+    "temporal_eps_days": 2,
+    "min_samples": 1,
+    "combined_metric": "Euclidean in (spatial_km, temporal_km_equiv) space",
+    "temporal_scale": "1 day = 5/2 = 2.5 km-equivalent",
+    "coordinate_system": "WGS-84, Haversine for spatial"
+  },
+  "random_seed": 42,
+  "model_checkpoints": {
+    "ConvLSTM_L3": "models/convlstm/checkpoints/ConvLSTM_L3_best.pt",
+    "ConvLSTM_L5": "models/convlstm/checkpoints/ConvLSTM_L5_best.pt",
+    "AttentionConvLSTM_L3": "models/convlstm/checkpoints/AttentionConvLSTM_L3_best.pt",
+    "AttentionConvLSTM_L5": "models/convlstm/checkpoints/AttentionConvLSTM_L5_mps_best.pt"
+  },
+  "software": {
+    "python_version": "3.11.9",
+    "pytorch": ">=2.0.0",
+    "scikit_learn": "1.5.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "shapely": ">=2.0.0",
+    "fastapi": "0.115.0"
+  },
+  "hardware": {
+    "pretraining": "CPU (macOS, inferred from training time and cpu device tag)",
+    "finetuning": "MPS (Apple Silicon GPU, confirmed in device_used field)",
+    "zero_shot_eval": "MPS (confirmed in device_used field)"
+  },
+  "bootstrap_methodology": {
+    "n_bootstrap": 1000,
+    "ci_level": 0.95,
+    "seed": 42,
+    "method": "Percentile bootstrap (2.5th\u201397.5th percentile of bootstrap distribution)",
+    "warning": "Small sample sizes (3\u20134 per-region values) produce very wide CIs. Interpret with caution."
+  },
+  "timestamp": "2026-09-16T12:41:26.575312"
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Australia VAL threshold recomputed from checkpoint and val NPZ at international/v1/",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\models\\convlstm\\checkpoints\\AttentionConvLSTM_L3_best.pt",
+  "val_npz": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\data\\datasets\\international\\v1\\val_L3.npz",
+  "n_val_sequences": 336,
+  "n_val_fire_cells": 503,
+  "val_total_cells": 5505024,
+  "pos_ratio_val": 9.137108212425595e-05,
+  "australia_val_threshold_exact": 0.9789848327636719,
+  "training_history_threshold_ep7": 0.979,
+  "threshold_match_4sig": true,
+  "val_metrics_at_exact_threshold": {
+    "iou": 0.3894878706199461,
+    "f1": 0.5606207565470417,
+    "pr_auc": 0.4268683276000787,
+    "roc_auc": 0.8053124932787264,
+    "n_positives": 503
+  },
+  "val_metrics_at_stored_0979": {
+    "iou": 0.3881401617250674,
+    "f1": 0.5592233009708738
+  },
+  "note": "The training history stores val_threshold at epoch 7 as 0.979 (4 significant figures). This script recomputes the threshold directly from the same model checkpoint applied to the same val NPZ. The exact computed value confirms or refines the 4-sig-fig stored value."
+}

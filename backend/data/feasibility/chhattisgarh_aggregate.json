@@ -1,0 +1,16 @@
+{
+  "state": "Chhattisgarh",
+  "regions": [
+    "Bijapur"
+  ],
+  "total_detections": 17458,
+  "unique_detection_dates": 599,
+  "n_events": 2887,
+  "n_events_ge3d": 309,
+  "n_events_ge5d": 64,
+  "mean_duration_days": 1.48,
+  "median_duration_days": 1,
+  "max_duration_days": 23,
+  "usable_sequences_3d": 252,
+  "usable_sequences_5d": 164
+}

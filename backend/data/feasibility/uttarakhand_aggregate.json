@@ -1,0 +1,18 @@
+{
+  "state": "Uttarakhand",
+  "regions": [
+    "Nainital",
+    "Almora",
+    "Champawat"
+  ],
+  "total_detections": 30421,
+  "unique_detection_dates": 567,
+  "n_events": 5590,
+  "n_events_ge3d": 558,
+  "n_events_ge5d": 134,
+  "mean_duration_days": 1.47,
+  "median_duration_days": 1,
+  "max_duration_days": 32,
+  "usable_sequences_3d": 541,
+  "usable_sequences_5d": 361
+}

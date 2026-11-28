@@ -1,0 +1,7 @@
+Stage,Count,Percentage of Previous,Result Type
+Raw FIRMS detections,39,—,OBSERVED
+Inside India boundary,39,100.0%,OBSERVED
+Inside North India bbox,28,71.8%,OBSERVED
+Forest-qualified (approx filter),17,60.7% of N.India,OBSERVED
+Non-forest rejected,11,39.3% of N.India,OBSERVED
+Grouped hotspots,10,41.2% reduction from forest-qualified,OBSERVED

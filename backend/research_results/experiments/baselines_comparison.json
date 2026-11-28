@@ -1,0 +1,60 @@
+{
+  "note": "IMPORTANT DOMAIN CAVEAT: Baseline models (CNN, LSTM, RF, Persistence) were trained and evaluated on India regions (2021 train, 2023 test). ConvLSTM/AttentionConvLSTM were trained on Australia. Direct comparison is inappropriate due to domain mismatch. Use India fine-tuned metrics for India comparison, and Australia metrics for international comparison.",
+  "result_type": "OBSERVED",
+  "source_file": "backend/experiments/baselines/baseline_results.json",
+  "india_baselines_L3_All_Aggregate": {
+    "Persistence": {
+      "iou": 0.14222441336567743,
+      "f1": 0.24855185261541485,
+      "precision": 0.2487277471258662,
+      "recall": 0.24837670147966578,
+      "roc_auc": 0.6240704892068023,
+      "pr_auc": 0.06285102564841438
+    },
+    "Random Forest": {
+      "iou": 0.14222441336567743,
+      "f1": 0.24855185261541485,
+      "precision": 0.2487277471258662,
+      "recall": 0.24837670147966578,
+      "roc_auc": 0.6288265483836553,
+      "pr_auc": 0.08207699783398298
+    },
+    "CNN": {
+      "iou": 0.14106553401736724,
+      "f1": 0.24681352599822948,
+      "precision": 0.2520193512647916,
+      "recall": 0.2418350457351734,
+      "roc_auc": 0.6420410332942165,
+      "pr_auc": 0.0849330459102822
+    },
+    "LSTM": {
+      "iou": 0.14222441336567743,
+      "f1": 0.24855185261541485,
+      "precision": 0.2487277471258662,
+      "recall": 0.24837670147966578,
+      "roc_auc": 0.6288267058647891,
+      "pr_auc": 0.0828231937855265
+    }
+  },
+  "convlstm_models": {
+    "ConvLSTM_L3": {
+      "iou": 0.13545816733067728,
+      "f1": 0.23859649122807017,
+      "precision": 0.576271186440678,
+      "recall": 0.1504424778761062,
+      "note": "Evaluated on Australia test set (different domain from baselines which used India 2023 test)"
+    },
+    "AttentionConvLSTM_L3_Australia": {
+      "iou": 0.28378378378378377,
+      "f1": 0.4421052631578947,
+      "precision": 0.42168674698795183,
+      "recall": 0.4646017699115044,
+      "note": "Evaluated on Australia test set"
+    },
+    "AttentionConvLSTM_L3_India_FT": {
+      "iou": 0.127825,
+      "f1": 0.226211,
+      "note": "Macro-average over India regions (2023 test)"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Metric,Nainital (UK),Almora (UK),Champawat (UK),Uttarakhand Total,Bijapur (CG),Chhattisgarh Total
+Total FIRMS detections,10119,10034,10268,30421,17458,17458
+Unique detection dates,512,400,316,567,599,599
+Unique fire-event clusters,2127,1992,1471,5590,2887,2887
+Events >= 3 days,204,214,140,558,309,309
+Events >= 5 days,48,47,39,134,64,64
+Mean event duration (days),1.45,1.5,1.48,1.47,1.48,1.48
+Median event duration (days),1,1,1,1,1,1
+Max event duration (days),32,16,29,32,23,23
+Usable sequences (3-day),226,174,141,541,252,252
+Usable sequences (5-day),149,116,96,361,164,164
+% zero-detection days,53.2,63.5,71.1,N/A,45.3,N/A

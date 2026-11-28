@@ -1,0 +1,76 @@
+{
+  "script": "scripts/phase_d_verify.py",
+  "verified_at": "2026-10-15T14:42:15.880871+00:00",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "pytorch_version": "2.14.0+cpu",
+  "experiments": [
+    {
+      "name": "D1_UK_to_Bijapur_VERIFY",
+      "checkpoint_md5": "a65ab22229625a18d0ae364731ef0c37",
+      "frozen_threshold": 0.965371,
+      "best_epoch": 5,
+      "total_epochs": 12,
+      "target_regions": [
+        "Bijapur"
+      ],
+      "macro_avg_iou": 0.16356877,
+      "macro_avg_f1": 0.28115016,
+      "per_region_iou": {
+        "Bijapur": 0.16356877
+      },
+      "per_region_f1": {
+        "Bijapur": 0.28115016
+      },
+      "per_region_confusion": {
+        "Bijapur": {
+          "TP": 308,
+          "FP": 765,
+          "FN": 810
+        }
+      },
+      "all_reproducible": true
+    },
+    {
+      "name": "D2_Bijapur_to_UK_VERIFY",
+      "checkpoint_md5": "4ae8c36dfa03e6e7474b4316cb9a7099",
+      "frozen_threshold": 0.955031,
+      "best_epoch": 30,
+      "total_epochs": 30,
+      "target_regions": [
+        "Nainital",
+        "Almora",
+        "Champawat"
+      ],
+      "macro_avg_iou": 0.11962722,
+      "macro_avg_f1": 0.21353126,
+      "per_region_iou": {
+        "Nainital": 0.11411411,
+        "Almora": 0.1102791,
+        "Champawat": 0.13448845
+      },
+      "per_region_f1": {
+        "Nainital": 0.20485175,
+        "Almora": 0.19865113,
+        "Champawat": 0.23709091
+      },
+      "per_region_confusion": {
+        "Nainital": {
+          "TP": 152,
+          "FP": 595,
+          "FN": 585
+        },
+        "Almora": {
+          "TP": 162,
+          "FP": 669,
+          "FN": 638
+        },
+        "Champawat": {
+          "TP": 163,
+          "FP": 545,
+          "FN": 504
+        }
+      },
+      "all_reproducible": true
+    }
+  ]
+}

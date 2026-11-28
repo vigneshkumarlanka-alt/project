@@ -1,0 +1,184 @@
+{
+  "dataset_version": "v1",
+  "build_date": "2026-09-01T08:12:47.430563",
+  "source": "NASA FIRMS VIIRS_SNPP_SP",
+  "region": "Australia_NSW_BlackSummer",
+  "country": "Australia",
+  "bbox": [
+    148.0,
+    -36.5,
+    151.5,
+    -32.0
+  ],
+  "audit_start": "2019-09-01",
+  "audit_end": "2020-03-31",
+  "total_detections": 207375,
+  "total_events": 759,
+  "grid_shape": [
+    450,
+    350
+  ],
+  "patch_size": 128,
+  "n_patches": 12,
+  "cell_size_deg": 0.01,
+  "seq_lengths": [
+    3,
+    5
+  ],
+  "stride": 1,
+  "splits": {
+    "train": {
+      "start": "2019-09-01",
+      "end": "2019-12-31",
+      "n_days": 122
+    },
+    "val": {
+      "start": "2020-01-01",
+      "end": "2020-01-31",
+      "n_days": 31
+    },
+    "test": {
+      "start": "2020-02-01",
+      "end": "2020-03-31",
+      "n_days": 60
+    }
+  },
+  "sequence_counts": {
+    "train_L3": {
+      "split": "train",
+      "seq_len": 3,
+      "n_total": 1428,
+      "n_usable": 809,
+      "n_pos_target": 602,
+      "shape_X": [
+        1428,
+        3,
+        128,
+        128
+      ],
+      "shape_y": [
+        1428,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/train_L3.npz"
+    },
+    "val_L3": {
+      "split": "val",
+      "seq_len": 3,
+      "n_total": 336,
+      "n_usable": 214,
+      "n_pos_target": 160,
+      "shape_X": [
+        336,
+        3,
+        128,
+        128
+      ],
+      "shape_y": [
+        336,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/val_L3.npz"
+    },
+    "test_L3": {
+      "split": "test",
+      "seq_len": 3,
+      "n_total": 684,
+      "n_usable": 277,
+      "n_pos_target": 170,
+      "shape_X": [
+        684,
+        3,
+        128,
+        128
+      ],
+      "shape_y": [
+        684,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/test_L3.npz"
+    },
+    "train_L5": {
+      "split": "train",
+      "seq_len": 5,
+      "n_total": 1404,
+      "n_usable": 924,
+      "n_pos_target": 586,
+      "shape_X": [
+        1404,
+        5,
+        128,
+        128
+      ],
+      "shape_y": [
+        1404,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/train_L5.npz"
+    },
+    "val_L5": {
+      "split": "val",
+      "seq_len": 5,
+      "n_total": 312,
+      "n_usable": 234,
+      "n_pos_target": 149,
+      "shape_X": [
+        312,
+        5,
+        128,
+        128
+      ],
+      "shape_y": [
+        312,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/val_L5.npz"
+    },
+    "test_L5": {
+      "split": "test",
+      "seq_len": 5,
+      "n_total": 660,
+      "n_usable": 333,
+      "n_pos_target": 164,
+      "shape_X": [
+        660,
+        5,
+        128,
+        128
+      ],
+      "shape_y": [
+        660,
+        128,
+        128
+      ],
+      "npz_file": "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/test_L5.npz"
+    }
+  },
+  "quality_passed": true,
+  "quality_issues_critical": 0,
+  "files_written": [
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/train_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_train_L3.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/val_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_val_L3.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/test_L3.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_test_L3.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/train_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_train_L5.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/val_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_val_L5.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/test_L5.npz",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/datasets/international/v1/sequence_metadata_test_L5.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/international/v1/grid_definitions.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/international/v1/patch_manifest.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/international/v1/split_manifest.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/international/v1/feature_schema.json",
+    "/Users/nani/Downloads/fire sight/FireSight-AI-Completed/backend/data/metadata/international/v1/quality_report.json"
+  ],
+  "representation_limitation": "Centroid approximation: one lit cell per event per day. Spatial fire extent is underrepresented."
+}

@@ -1,0 +1,72 @@
+{
+  "experiment_name": "D1_UK_to_Bijapur",
+  "description": "Uttarakhand (UK) trained model cross-region transferred to Chhattisgarh/Bijapur. Source train: Nainital+Almora+Champawat 2021. Source val: UK VAL 2022. Target test: Bijapur TEST 2023.",
+  "evaluated_at": "2026-10-15T13:53:08.709606+00:00",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D1_UK_to_Bijapur_best.pt",
+  "config": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D1_UK_to_Bijapur_config.json",
+  "val_threshold_source": "best_val_threshold from train_result JSON (val-derived, frozen)",
+  "primary_threshold": 0.965371,
+  "seq_len": 3,
+  "test_split": "India TEST 2023 (year-based, untouched during training)",
+  "n_parameters": 70546,
+  "device_used": "cpu",
+  "target_regions": [
+    "Bijapur"
+  ],
+  "region_results": [
+    {
+      "region": "Bijapur",
+      "seq_len": 3,
+      "n_sequences": 362,
+      "spatial_shape": [
+        131,
+        80
+      ],
+      "n_fire_cells": 1118,
+      "n_total_cells": 3793760,
+      "pos_ratio": 0.00029469,
+      "threshold_protocol": "PRIMARY: val-derived threshold frozen before test evaluation",
+      "primary_threshold": 0.965371,
+      "primary_metrics": {
+        "precision": 0.28704567,
+        "recall": 0.27549195,
+        "f1": 0.28115016,
+        "iou": 0.16356877,
+        "roc_auc": 0.66598341,
+        "pr_auc": 0.13476265
+      },
+      "secondary_threshold_diagnostic": 0.9393196105957031,
+      "secondary_metrics_diagnostic": {
+        "precision": 0.28519196,
+        "recall": 0.27906977,
+        "f1": 0.28209765,
+        "iou": 0.16421053,
+        "roc_auc": 0.66598341,
+        "pr_auc": 0.13476265
+      },
+      "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+      "pred_prob_mean": 0.0396711528301239,
+      "pred_prob_max": 0.9996305704116821,
+      "pred_above_threshold": 1073
+    }
+  ],
+  "aggregates": {
+    "target_pooled": {
+      "description": "Pooled across all target regions (concatenated arrays, pixel-weighted)",
+      "n_regions": 1,
+      "pooled_metrics": {
+        "precision": 0.28704567,
+        "recall": 0.27549195,
+        "f1": 0.28115016,
+        "iou": 0.16356877,
+        "roc_auc": 0.66598341,
+        "pr_auc": 0.13476265
+      },
+      "macro_avg_iou": 0.16356877,
+      "note": "Pooled metrics weight regions by pixel count. Macro-avg weights regions equally. Use macro-avg for cross-region comparisons."
+    }
+  },
+  "threshold_note": "Threshold is val-derived and frozen before any test data was accessed. The secondary test-optimal threshold is shown for transparency only and must NOT be used for primary metric claims.",
+  "data_note": "Test data: India TEST 2023 (year-based split, year=2023). Target is the rasterized binary fire mask for day T+1. Positive cells represent centroid-approximated VIIRS FIRMS detections.",
+  "cross_region_note": "This is a cross-region zero-shot evaluation: the model was trained on source regions only and evaluated on a geographically distinct target region. Performance reflects domain transfer capability, not in-distribution accuracy."
+}

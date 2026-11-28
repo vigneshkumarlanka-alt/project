@@ -1,0 +1,54 @@
+experiment,artifact_type,path,present,notes
+A,training_script,backend/scripts/train_australia_convlstm.py,YES,Confirmed reads
+A,trainer_module,backend/models/convlstm/trainer.py,YES,Confirmed reads — evaluate_on_test uses test-optimal threshold
+A,checkpoint_AttentionConvLSTM_L3,backend/models/convlstm/checkpoints/AttentionConvLSTM_L3_best.pt,YES,288496 bytes
+A,checkpoint_AttentionConvLSTM_L5,backend/models/convlstm/checkpoints/AttentionConvLSTM_L5_best.pt,YES,288496 bytes
+A,checkpoint_ConvLSTM_L3,backend/models/convlstm/checkpoints/ConvLSTM_L3_best.pt,YES,266753 bytes
+A,checkpoint_ConvLSTM_L5,backend/models/convlstm/checkpoints/ConvLSTM_L5_best.pt,YES,266753 bytes
+A,train_result_L3,backend/models/convlstm/checkpoints/AttentionConvLSTM_L3_train_result.json,YES,best_epoch=7 val_threshold=0.979
+A,all_experiments_results,backend/experiments/convlstm/all_experiments_results.json,YES,4 models documented
+A,experiment_A_results_json,backend/research_results/experiments/experiment_A/experiment_A_results.json,YES,best_model selected by test IoU
+A,australia_dataset_intl,backend/data/datasets/international/v1/,YES,train/val/test NPZ present
+A,australia_val_npz_standalone,backend/data/datasets/australia/val/sequences_L3.npz,NO,CRITICAL: needed for threshold recompute
+B,stage4_zero_shot,backend/experiments/convlstm/zero_shot_india/AttentionConvLSTM_L3_india_zero_shot.json,YES,per-region test-optimal thresholds
+B,valfrozen_reevaluation,backend/experiments/convlstm/zero_shot_india/AttentionConvLSTM_L3_india_zero_shot_valfrozen.json,YES,threshold=0.979 All-India IoU=0.1193
+B,threshold_investigation,backend/experiments/convlstm/zero_shot_india/B3_threshold_investigation.json,YES,finding=test_set_threshold_leakage confirmed
+B,stage4_results_combined,backend/experiments/convlstm/zero_shot_india/stage4_zero_shot_results.json,YES,all models
+B,experiment_B_results_json,backend/research_results/experiments/experiment_B/experiment_B_results.json,YES,All-India IoU=0.1236 (test-optimal)
+B,india_test_nainital,backend/data/datasets/v1/Nainital/test/sequences_L3.npz,YES,used in threshold investigation
+B,india_test_almora,backend/data/datasets/v1/Almora/test/sequences_L3.npz,YES,used in threshold investigation
+B,india_test_champawat,backend/data/datasets/v1/Champawat/test/sequences_L3.npz,YES,used in threshold investigation
+B,india_test_bijapur,backend/data/datasets/v1/Bijapur/test/sequences_L3.npz,YES,used in threshold investigation
+C,stage5_finetuning,backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json,YES,all regions
+C,checkpoint_Nainital_L3,backend/experiments/convlstm/india_finetuning/AttentionConvLSTM_L3_Nainital_india_ft_best.pt,YES,288874 bytes
+C,checkpoint_Almora_L3,backend/experiments/convlstm/india_finetuning/AttentionConvLSTM_L3_Almora_india_ft_best.pt,YES,288832 bytes
+C,checkpoint_Champawat_L3,backend/experiments/convlstm/india_finetuning/AttentionConvLSTM_L3_Champawat_india_ft_best.pt,YES,288895 bytes
+C,checkpoint_Bijapur_L3,backend/experiments/convlstm/india_finetuning/AttentionConvLSTM_L3_Bijapur_india_ft_best.pt,YES,288853 bytes
+C,experiment_C_results_json,backend/research_results/experiments/experiment_C/experiment_C_results.json,YES,India macro IoU=0.1278 (val-frozen threshold)
+C,india_train_nainital,backend/data/datasets/v1/Nainital/train/sequences_L3.npz,YES,2021 training data
+C,india_val_nainital,backend/data/datasets/v1/Nainital/val/sequences_L3.npz,YES,2022 val data for threshold
+D,checkpoint_D1,backend/experiments/convlstm/cross_region/D1_UK_to_Bijapur_best.pt,YES,288348 bytes
+D,checkpoint_D2,backend/experiments/convlstm/cross_region/D2_Bijapur_to_UK_best.pt,YES,288348 bytes
+D,D1_config,backend/experiments/convlstm/cross_region/D1_UK_to_Bijapur_config.json,YES,present
+D,D2_config,backend/experiments/convlstm/cross_region/D2_Bijapur_to_UK_config.json,YES,present
+D,D1_train_result,backend/experiments/convlstm/cross_region/D1_UK_to_Bijapur_train_result.json,YES,best_epoch=5 total=12
+D,D2_train_result,backend/experiments/convlstm/cross_region/D2_Bijapur_to_UK_train_result.json,YES,best_epoch=30 total=30
+D,D1_test_result,backend/experiments/convlstm/cross_region/D1_UK_to_Bijapur_test_result.json,YES,IoU=0.1636 primary threshold=0.965371
+D,D2_test_result,backend/experiments/convlstm/cross_region/D2_Bijapur_to_UK_test_result.json,YES,macro IoU=0.1196 primary threshold=0.955031
+D,D1_verify,backend/experiments/convlstm/cross_region/D1_verify_result.json,YES,verification present
+D,D2_verify,backend/experiments/convlstm/cross_region/D2_verify_result.json,YES,verification present
+D,experiment_D_summary,backend/experiments/convlstm/cross_region/experiment_D_summary.json,YES,present
+D,experiment_D_verify_summary,backend/experiments/convlstm/cross_region/experiment_D_verify_summary.json,YES,present
+D,experiment_D_run_log,backend/experiment_d_run.log,YES,39502 bytes
+D,experiment_D_report,backend/reports/experiment_D_report.md,YES,dated 2026-09-30 COMPLETED
+D,experiment_D_results_json,backend/research_results/experiments/experiment_D/experiment_D_results.json,YES,dated 2026-09-30 COMPLETED
+D,final_results_summary_stale,backend/research_results/final_results_summary.md,YES-STALE,dated 2026-09-16 — INCORRECTLY says Exp D NOT IMPLEMENTED
+BASELINES,baseline_results,backend/experiments/baselines/baseline_results.json,YES,850 lines per-region per-model
+BASELINES,verification_data,backend/experiments/baselines/verification_data.json,YES,19954 bytes
+BASELINES,baselines_comparison,backend/research_results/experiments/baselines_comparison.json,YES,includes domain caveat
+BASELINES,cnn_models,backend/models/baselines/cnn_{region}_L{3|5}.pt,YES,8 files present
+BASELINES,lstm_models,backend/models/baselines/lstm_{region}_L{3|5}.pt,YES,8 files present
+BASELINES,rf_models,backend/models/baselines/rf_global_L{3|5}.pkl,YES,2 files present
+MANUSCRIPT,ieee_latex_rev5,backend/reports/firesight_ieee.tex,YES,916 lines — Revision 5
+MANUSCRIPT,ieee_latex_backup_rev4,backend/reports/firesight_ieee_original_backup.tex,YES,49357 bytes
+MANUSCRIPT,data_leakage_audit,backend/research_results/experiments/data_leakage_audit.json,YES,PASS overall with normalization NOT_VERIFIED

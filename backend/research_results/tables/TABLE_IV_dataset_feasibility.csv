@@ -1,0 +1,11 @@
+Metric,Uttarakhand (3 regions),Chhattisgarh / Bijapur,Source
+Audit period,2021-01-01 to 2023-12-31,2021-01-01 to 2023-12-31,OBSERVED
+Total FIRMS detections,30421,17458,OBSERVED
+Unique fire-event clusters,5590,2887,OBSERVED
+Events >= 3 days,558,309,OBSERVED
+Events >= 5 days,134,64,OBSERVED
+Mean event duration (days),1.47,1.48,OBSERVED
+Median event duration (days),1,1,OBSERVED
+Max event duration (days),32,23,OBSERVED
+Usable 3-day sequences,541,252,OBSERVED
+Usable 5-day sequences,361,164,OBSERVED

@@ -1,0 +1,131 @@
+{
+  "best_epoch": 5,
+  "total_epochs": 12,
+  "training_time_sec": 4302.3,
+  "best_val_pr_auc": 0.167355,
+  "best_val_metrics": {
+    "n_total": 6910580,
+    "n_positives": 2309,
+    "n_negatives": 6908271,
+    "pos_ratio": 0.0003341253556141453,
+    "precision": 0.35273052820053713,
+    "recall": 0.3412732784755305,
+    "f1": 0.3469073299581774,
+    "iou": 0.20985352862849535,
+    "roc_auc": 0.7160730563870543,
+    "pr_auc": 0.16735480290874108
+  },
+  "best_val_threshold": 0.965371,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.29986,
+      "lr": 4.986e-05,
+      "val_pr_auc": 0.152909,
+      "val_f1": 0.315634,
+      "val_iou": 0.187391,
+      "val_threshold": 0.933074
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.282122,
+      "lr": 4.946e-05,
+      "val_pr_auc": 0.155016,
+      "val_f1": 0.320882,
+      "val_iou": 0.191101,
+      "val_threshold": 0.957336
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.275593,
+      "lr": 4.879e-05,
+      "val_pr_auc": 0.163801,
+      "val_f1": 0.340764,
+      "val_iou": 0.205374,
+      "val_threshold": 0.968887
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.272547,
+      "lr": 4.786e-05,
+      "val_pr_auc": 0.166919,
+      "val_f1": 0.345534,
+      "val_iou": 0.208849,
+      "val_threshold": 0.957545
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.270309,
+      "lr": 4.668e-05,
+      "val_pr_auc": 0.167355,
+      "val_f1": 0.346907,
+      "val_iou": 0.209854,
+      "val_threshold": 0.965371
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.264597,
+      "lr": 4.527e-05,
+      "val_pr_auc": 0.166775,
+      "val_f1": 0.34915,
+      "val_iou": 0.211497,
+      "val_threshold": 0.97754
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.26428,
+      "lr": 4.364e-05,
+      "val_pr_auc": 0.16658,
+      "val_f1": 0.349227,
+      "val_iou": 0.211554,
+      "val_threshold": 0.977891
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.261783,
+      "lr": 4.181e-05,
+      "val_pr_auc": 0.165863,
+      "val_f1": 0.350065,
+      "val_iou": 0.212169,
+      "val_threshold": 0.921059
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2632,
+      "lr": 3.98e-05,
+      "val_pr_auc": 0.165938,
+      "val_f1": 0.349858,
+      "val_iou": 0.212017,
+      "val_threshold": 0.954378
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.257989,
+      "lr": 3.762e-05,
+      "val_pr_auc": 0.165895,
+      "val_f1": 0.349592,
+      "val_iou": 0.211821,
+      "val_threshold": 0.988401
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.258135,
+      "lr": 3.532e-05,
+      "val_pr_auc": 0.165574,
+      "val_f1": 0.350142,
+      "val_iou": 0.212225,
+      "val_threshold": 0.940093
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.254511,
+      "lr": 3.29e-05,
+      "val_pr_auc": 0.166075,
+      "val_f1": 0.349592,
+      "val_iou": 0.211821,
+      "val_threshold": 0.99232
+    }
+  ],
+  "checkpoint_path": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D1_UK_to_Bijapur_best.pt",
+  "config_path": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D1_UK_to_Bijapur_config.json"
+}

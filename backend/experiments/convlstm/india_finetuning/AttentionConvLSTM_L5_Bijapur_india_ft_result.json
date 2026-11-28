@@ -1,0 +1,39 @@
+{
+  "region": "Bijapur",
+  "seq_len": 5,
+  "n_sequences": 360,
+  "spatial_shape": [
+    131,
+    80
+  ],
+  "n_fire_cells": 1116,
+  "n_total_cells": 3772800,
+  "pos_ratio": 0.0002958,
+  "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+  "primary_threshold": 0.91799,
+  "primary_metrics": {
+    "iou": 0.13744588744588745,
+    "f1": 0.241674595623216,
+    "precision": 0.25760649087221094,
+    "recall": 0.22759856630824374,
+    "pr_auc": 0.11689002134752975,
+    "roc_auc": 0.5840294389963203
+  },
+  "secondary_threshold_diagnostic": 0.945024,
+  "secondary_metrics_diagnostic": {
+    "iou": 0.1405135520684736,
+    "f1": 0.24640400250156347,
+    "precision": 0.4078674948240166,
+    "recall": 0.17652329749103943,
+    "pr_auc": 0.11689002134752975,
+    "roc_auc": 0.5840294389963203
+  },
+  "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+  "train_result": {
+    "best_epoch": 5,
+    "total_epochs": 12,
+    "training_time_sec": 190.5,
+    "best_val_pr_auc": 0.100025,
+    "best_val_threshold": 0.91799
+  }
+}

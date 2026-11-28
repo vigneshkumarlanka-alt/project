@@ -1,0 +1,39 @@
+{
+  "region": "Nainital",
+  "seq_len": 3,
+  "n_sequences": 362,
+  "spatial_shape": [
+    60,
+    110
+  ],
+  "n_fire_cells": 737,
+  "n_total_cells": 2389200,
+  "pos_ratio": 0.00030847,
+  "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+  "primary_threshold": 0.943825,
+  "primary_metrics": {
+    "iou": 0.1111111111111111,
+    "f1": 0.2,
+    "precision": 0.20193637621023514,
+    "recall": 0.19810040705563092,
+    "pr_auc": 0.0555482840697799,
+    "roc_auc": 0.6567304152624662
+  },
+  "secondary_threshold_diagnostic": 0.941964,
+  "secondary_metrics_diagnostic": {
+    "iou": 0.11186696900982615,
+    "f1": 0.20122365737593473,
+    "precision": 0.2016348773841962,
+    "recall": 0.20081411126187246,
+    "pr_auc": 0.0555482840697799,
+    "roc_auc": 0.6567304152624662
+  },
+  "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+  "train_result": {
+    "best_epoch": 28,
+    "total_epochs": 30,
+    "training_time_sec": 197.2,
+    "best_val_pr_auc": 0.116616,
+    "best_val_threshold": 0.943825
+  }
+}

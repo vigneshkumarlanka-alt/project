@@ -1,0 +1,22 @@
+Parameter,Value,Source
+Model class,AttentionConvLSTMModel,OBSERVED
+Parameters,"70,546",OBSERVED
+Sequence length (T),3,OBSERVED
+Input channels (C),1 (binary fire mask),OBSERVED
+Hidden channels,"[32, 16]",OBSERVED
+Kernel size,3×3,OBSERVED
+Dropout,0.1,OBSERVED
+Batch size,8,OBSERVED
+Learning rate (pretraining),0.0005,OBSERVED
+Learning rate (fine-tuning),5e-5,OBSERVED
+Optimizer,Adam,OBSERVED
+Scheduler,CosineAnnealingLR,OBSERVED
+Max epochs (pretrain),50,OBSERVED
+Max epochs (fine-tune),30,OBSERVED
+Early stopping patience,7,OBSERVED
+Early stopping metric,val PR-AUC,OBSERVED
+Loss function,BCEWithLogitsLoss,OBSERVED
+pos_weight cap,200.0,OBSERVED
+Random seed,42,OBSERVED
+Pretraining device,CPU,OBSERVED
+Fine-tuning device,MPS (Apple Silicon),OBSERVED

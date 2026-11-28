@@ -1,0 +1,39 @@
+{
+  "region": "Champawat",
+  "seq_len": 5,
+  "n_sequences": 360,
+  "spatial_shape": [
+    90,
+    71
+  ],
+  "n_fire_cells": 667,
+  "n_total_cells": 2300400,
+  "pos_ratio": 0.00028995,
+  "threshold_protocol": "PRIMARY: frozen from India VAL at best epoch",
+  "primary_threshold": 0.950371,
+  "primary_metrics": {
+    "iou": 0.11405109489051095,
+    "f1": 0.20475020475020475,
+    "precision": 0.22563176895306858,
+    "recall": 0.1874062968515742,
+    "pr_auc": 0.0643801572286506,
+    "roc_auc": 0.6180699481513569
+  },
+  "secondary_threshold_diagnostic": 0.950031,
+  "secondary_metrics_diagnostic": {
+    "iou": 0.11485870556061988,
+    "f1": 0.20605069501226492,
+    "precision": 0.22661870503597123,
+    "recall": 0.1889055472263868,
+    "pr_auc": 0.0643801572286506,
+    "roc_auc": 0.6180699481513569
+  },
+  "secondary_note": "DIAGNOSTIC ONLY. Test-optimal threshold is computed post-hoc for scientific transparency. Do NOT use for primary IoU/F1/Precision/Recall claims.",
+  "train_result": {
+    "best_epoch": 17,
+    "total_epochs": 24,
+    "training_time_sec": 211.2,
+    "best_val_pr_auc": 0.16704,
+    "best_val_threshold": 0.950371
+  }
+}

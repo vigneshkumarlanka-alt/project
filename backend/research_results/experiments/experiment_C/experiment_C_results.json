@@ -1,0 +1,114 @@
+{
+  "experiment": "C",
+  "description": "India region-specific fine-tuning on India TRAIN (2021), evaluated on India TEST (2023)",
+  "model": "AttentionConvLSTM_L3",
+  "pretrained_on": "Australia_NSW_BlackSummer",
+  "fine_tuned_on": "India TRAIN 2021 (per region)",
+  "evaluated_on": "India TEST 2023",
+  "threshold_protocol": "PRIMARY: frozen from India VAL (2022) predictions at best epoch",
+  "result_type": "MODEL-PREDICTED",
+  "source_file": "backend/experiments/convlstm/india_finetuning/stage5_india_finetuning_results.json",
+  "uttarakhand": {
+    "ft_iou": 0.119401,
+    "ft_f1": 0.213101,
+    "ft_pr_auc": 0.063486,
+    "ft_roc_auc": 0.666443,
+    "zs_iou": 0.115317,
+    "zs_f1": 0.206681,
+    "iou_improvement_absolute": 0.004084,
+    "iou_improvement_percentage": 3.54,
+    "f1_improvement_absolute": 0.00642,
+    "bootstrap_ci_iou_ft": {
+      "mean": 0.119401,
+      "median": 0.111111,
+      "std": 0.015575,
+      "ci_lower": 0.109724,
+      "ci_upper": 0.137367,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 3
+    }
+  },
+  "chhattisgarh_bijapur": {
+    "ft_iou": 0.1530977982590886,
+    "ft_f1": 0.2655417406749556,
+    "ft_precision": 0.263668430335097,
+    "ft_recall": 0.26744186046511625,
+    "ft_pr_auc": 0.1317058420020166,
+    "zs_iou": 0.14836,
+    "zs_f1": 0.258386,
+    "iou_improvement_absolute": 0.004738,
+    "iou_improvement_percentage": 3.19,
+    "bootstrap_ci_iou_ft": {
+      "mean": 0.153098,
+      "median": 0.153098,
+      "std": 0.0,
+      "ci_lower": 0.153098,
+      "ci_upper": 0.153098,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 1
+    }
+  },
+  "all_india": {
+    "ft_iou": 0.127825,
+    "ft_f1": 0.226211,
+    "zs_iou": 0.123578,
+    "zs_f1": 0.219607,
+    "iou_improvement_absolute": 0.004247,
+    "iou_improvement_percentage": 3.44,
+    "f1_improvement_absolute": 0.006604,
+    "bootstrap_ci_iou_ft": {
+      "mean": 0.127825,
+      "median": 0.124239,
+      "std": 0.021109,
+      "ci_lower": 0.110418,
+      "ci_upper": 0.145232,
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "n_samples": 4
+    }
+  },
+  "per_region": [
+    {
+      "region": "Nainital",
+      "ft_iou": 0.1111111111111111,
+      "ft_f1": 0.2,
+      "ft_precision": 0.20193637621023514,
+      "ft_recall": 0.19810040705563092,
+      "ft_pr_auc": 0.0555482840697799,
+      "best_epoch": 28,
+      "training_time_sec": 197.2
+    },
+    {
+      "region": "Almora",
+      "ft_iou": 0.10972404730617609,
+      "ft_f1": 0.19775014801657786,
+      "ft_precision": 0.18785151856017998,
+      "ft_recall": 0.20875,
+      "ft_pr_auc": 0.05623450175358539,
+      "best_epoch": 26,
+      "training_time_sec": 179.6
+    },
+    {
+      "region": "Champawat",
+      "ft_iou": 0.1373671300081766,
+      "ft_f1": 0.2415528396836808,
+      "ft_precision": 0.23204419889502761,
+      "ft_recall": 0.2518740629685157,
+      "ft_pr_auc": 0.07867421086544642,
+      "best_epoch": 25,
+      "training_time_sec": 196.7
+    },
+    {
+      "region": "Bijapur",
+      "ft_iou": 0.1530977982590886,
+      "ft_f1": 0.2655417406749556,
+      "ft_precision": 0.263668430335097,
+      "ft_recall": 0.26744186046511625,
+      "ft_pr_auc": 0.1317058420020166,
+      "best_epoch": 15,
+      "training_time_sec": 256.2
+    }
+  ]
+}

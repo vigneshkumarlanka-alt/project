@@ -1,0 +1,13 @@
+{
+  "implemented_features": [
+    {
+      "feature_name": "firms_fire_mask",
+      "description": "Binary fire observation mask from NASA FIRMS VIIRS_SNPP_SP. 1 = \u22651 detection in cell on this day (centroid approximation). 0 = no detection. NOT ground-truth fire presence.",
+      "source": "NASA FIRMS VIIRS_SNPP_SP (2019-09-01 to 2020-03-31)",
+      "shape_per_cell": [],
+      "dtype": "uint8",
+      "implemented": true
+    }
+  ],
+  "centroid_limitation": "Phase 3C Stage 2 uses the same centroid approximation as Phase 3A: each event is represented by ONE lit cell per day at the cluster centroid. For the Australian Black Summer fires (max duration 55 days, multi-km extent), this severely underestimates spatial coverage. Reported as a known limitation in the paper."
+}

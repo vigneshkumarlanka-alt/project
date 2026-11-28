@@ -1,0 +1,33 @@
+{
+  "A_uttarakhand_sufficient": {
+    "verdict": "SUFFICIENT",
+    "events": 5590,
+    "threshold": 30,
+    "note": "Uttarakhand has 5590 events across 3 districts (threshold: 30)"
+  },
+  "B_bijapur_sufficient": {
+    "verdict": "SUFFICIENT",
+    "events": 2887,
+    "threshold": 30,
+    "note": "Bijapur has 2887 events (threshold: 30)"
+  },
+  "C_sequences_sufficient": {
+    "verdict": "SUFFICIENT",
+    "total_seq_3d": 793,
+    "total_seq_5d": 525,
+    "threshold": 20,
+    "note": "3d sequences: 793, 5d sequences: 525"
+  },
+  "D_train_test_feasible": {
+    "verdict": "FEASIBLE",
+    "total_events": 8477,
+    "note": "With 8477 total events across all regions, a 70/30 split gives ~2543 test events."
+  },
+  "E_sequence_recommendation": {
+    "recommendation": "3-day",
+    "3d_count": 793,
+    "5d_count": 525,
+    "ratio_3d_to_5d": 1.51,
+    "note": "3-day sequences trade temporal context for more training examples; 5-day sequences provide more temporal context but fewer sequences. Data supports 3-day as more defensible given these counts."
+  }
+}

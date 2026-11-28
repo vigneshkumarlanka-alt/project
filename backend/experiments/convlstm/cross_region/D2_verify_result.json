@@ -1,0 +1,163 @@
+{
+  "verification_run": true,
+  "experiment_name": "D2_Bijapur_to_UK_VERIFY",
+  "description": "Reproducibility verification of D2 (Bijapur->UK). Uses identical checkpoint and frozen threshold as original.",
+  "verified_at": "2026-10-15T14:42:15.770595+00:00",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D2_Bijapur_to_UK_best.pt",
+  "checkpoint_md5": "4ae8c36dfa03e6e7474b4316cb9a7099",
+  "n_parameters": 70546,
+  "frozen_threshold": 0.955031,
+  "threshold_source": "D2_Bijapur_to_UK_train_result.json -> best_val_threshold",
+  "best_epoch": 30,
+  "total_epochs": 30,
+  "seq_len": 3,
+  "device": "cpu",
+  "target_regions": [
+    "Nainital",
+    "Almora",
+    "Champawat"
+  ],
+  "region_results": [
+    {
+      "region": "Nainital",
+      "n_sequences": 362,
+      "n_fire_cells": 737,
+      "n_total_cells": 2389200,
+      "pos_ratio": 0.00030847,
+      "frozen_threshold": 0.955031,
+      "primary_metrics": {
+        "precision": 0.20348059,
+        "recall": 0.20624152,
+        "f1": 0.20485175,
+        "iou": 0.11411411,
+        "roc_auc": 0.65098485,
+        "pr_auc": 0.0578048
+      },
+      "confusion": {
+        "TP": 152,
+        "FP": 595,
+        "FN": 585
+      },
+      "secondary_threshold_diagnostic": 0.9546703100204468,
+      "secondary_metrics_diagnostic": {
+        "precision": 0.20427236,
+        "recall": 0.20759837,
+        "f1": 0.20592194,
+        "iou": 0.11477869,
+        "roc_auc": 0.65098485,
+        "pr_auc": 0.0578048
+      },
+      "pred_prob_mean": 0.036053,
+      "pred_prob_max": 0.99974,
+      "pred_above_threshold": 747
+    },
+    {
+      "region": "Almora",
+      "n_sequences": 362,
+      "n_fire_cells": 800,
+      "n_total_cells": 2208200,
+      "pos_ratio": 0.00036229,
+      "frozen_threshold": 0.955031,
+      "primary_metrics": {
+        "precision": 0.19494585,
+        "recall": 0.2025,
+        "f1": 0.19865113,
+        "iou": 0.1102791,
+        "roc_auc": 0.64693704,
+        "pr_auc": 0.05641585
+      },
+      "confusion": {
+        "TP": 162,
+        "FP": 669,
+        "FN": 638
+      },
+      "secondary_threshold_diagnostic": 0.9492377638816833,
+      "secondary_metrics_diagnostic": {
+        "precision": 0.19163763,
+        "recall": 0.20625,
+        "f1": 0.1986755,
+        "iou": 0.11029412,
+        "roc_auc": 0.64693704,
+        "pr_auc": 0.05641585
+      },
+      "pred_prob_mean": 0.037475,
+      "pred_prob_max": 0.999721,
+      "pred_above_threshold": 831
+    },
+    {
+      "region": "Champawat",
+      "n_sequences": 362,
+      "n_fire_cells": 667,
+      "n_total_cells": 2313180,
+      "pos_ratio": 0.00028835,
+      "frozen_threshold": 0.955031,
+      "primary_metrics": {
+        "precision": 0.23022599,
+        "recall": 0.24437781,
+        "f1": 0.23709091,
+        "iou": 0.13448845,
+        "roc_auc": 0.69279541,
+        "pr_auc": 0.07791738
+      },
+      "confusion": {
+        "TP": 163,
+        "FP": 545,
+        "FN": 504
+      },
+      "secondary_threshold_diagnostic": 0.9492377638816833,
+      "secondary_metrics_diagnostic": {
+        "precision": 0.22837838,
+        "recall": 0.25337331,
+        "f1": 0.24022743,
+        "iou": 0.1365105,
+        "roc_auc": 0.69279541,
+        "pr_auc": 0.07791738
+      },
+      "pred_prob_mean": 0.03556,
+      "pred_prob_max": 0.999721,
+      "pred_above_threshold": 708
+    }
+  ],
+  "macro_avg": {
+    "iou": 0.11962722,
+    "f1": 0.21353126,
+    "precision": 0.20955081,
+    "recall": 0.21770644,
+    "pr_auc": 0.06404601,
+    "roc_auc": 0.66357243
+  },
+  "pooled": {
+    "precision": 0.20866142,
+    "recall": 0.21642468,
+    "f1": 0.21247216,
+    "iou": 0.11886369,
+    "roc_auc": 0.66265898,
+    "pr_auc": 0.0628047,
+    "n_total": 6910580,
+    "n_fire_cells": 2204
+  },
+  "reproducibility_check": [
+    {
+      "region": "Nainital",
+      "original_iou": 0.11411411,
+      "verified_iou": 0.11411411,
+      "delta": 0.0,
+      "reproducible": true
+    },
+    {
+      "region": "Almora",
+      "original_iou": 0.1102791,
+      "verified_iou": 0.1102791,
+      "delta": 0.0,
+      "reproducible": true
+    },
+    {
+      "region": "Champawat",
+      "original_iou": 0.13448845,
+      "verified_iou": 0.13448845,
+      "delta": 0.0,
+      "reproducible": true
+    }
+  ],
+  "all_reproducible": true
+}

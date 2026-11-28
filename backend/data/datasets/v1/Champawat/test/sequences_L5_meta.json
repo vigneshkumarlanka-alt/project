@@ -1,0 +1,6842 @@
+[
+  {
+    "seq_id": "Champawat_test_L5_00000",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-01",
+      "2023-01-02",
+      "2023-01-03",
+      "2023-01-04",
+      "2023-01-05"
+    ],
+    "target_date": "2023-01-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00001",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-02",
+      "2023-01-03",
+      "2023-01-04",
+      "2023-01-05",
+      "2023-01-06"
+    ],
+    "target_date": "2023-01-07",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00002",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-03",
+      "2023-01-04",
+      "2023-01-05",
+      "2023-01-06",
+      "2023-01-07"
+    ],
+    "target_date": "2023-01-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00003",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-04",
+      "2023-01-05",
+      "2023-01-06",
+      "2023-01-07",
+      "2023-01-08"
+    ],
+    "target_date": "2023-01-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00004",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-05",
+      "2023-01-06",
+      "2023-01-07",
+      "2023-01-08",
+      "2023-01-09"
+    ],
+    "target_date": "2023-01-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00005",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-06",
+      "2023-01-07",
+      "2023-01-08",
+      "2023-01-09",
+      "2023-01-10"
+    ],
+    "target_date": "2023-01-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00006",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-07",
+      "2023-01-08",
+      "2023-01-09",
+      "2023-01-10",
+      "2023-01-11"
+    ],
+    "target_date": "2023-01-12",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00007",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-08",
+      "2023-01-09",
+      "2023-01-10",
+      "2023-01-11",
+      "2023-01-12"
+    ],
+    "target_date": "2023-01-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00008",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-09",
+      "2023-01-10",
+      "2023-01-11",
+      "2023-01-12",
+      "2023-01-13"
+    ],
+    "target_date": "2023-01-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00009",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-10",
+      "2023-01-11",
+      "2023-01-12",
+      "2023-01-13",
+      "2023-01-14"
+    ],
+    "target_date": "2023-01-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00010",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-11",
+      "2023-01-12",
+      "2023-01-13",
+      "2023-01-14",
+      "2023-01-15"
+    ],
+    "target_date": "2023-01-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00011",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-12",
+      "2023-01-13",
+      "2023-01-14",
+      "2023-01-15",
+      "2023-01-16"
+    ],
+    "target_date": "2023-01-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00012",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-13",
+      "2023-01-14",
+      "2023-01-15",
+      "2023-01-16",
+      "2023-01-17"
+    ],
+    "target_date": "2023-01-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00013",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-14",
+      "2023-01-15",
+      "2023-01-16",
+      "2023-01-17",
+      "2023-01-18"
+    ],
+    "target_date": "2023-01-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00014",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-15",
+      "2023-01-16",
+      "2023-01-17",
+      "2023-01-18",
+      "2023-01-19"
+    ],
+    "target_date": "2023-01-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00015",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-16",
+      "2023-01-17",
+      "2023-01-18",
+      "2023-01-19",
+      "2023-01-20"
+    ],
+    "target_date": "2023-01-21",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00016",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-17",
+      "2023-01-18",
+      "2023-01-19",
+      "2023-01-20",
+      "2023-01-21"
+    ],
+    "target_date": "2023-01-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00017",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-18",
+      "2023-01-19",
+      "2023-01-20",
+      "2023-01-21",
+      "2023-01-22"
+    ],
+    "target_date": "2023-01-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00018",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-19",
+      "2023-01-20",
+      "2023-01-21",
+      "2023-01-22",
+      "2023-01-23"
+    ],
+    "target_date": "2023-01-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00019",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-20",
+      "2023-01-21",
+      "2023-01-22",
+      "2023-01-23",
+      "2023-01-24"
+    ],
+    "target_date": "2023-01-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00020",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-21",
+      "2023-01-22",
+      "2023-01-23",
+      "2023-01-24",
+      "2023-01-25"
+    ],
+    "target_date": "2023-01-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00021",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-22",
+      "2023-01-23",
+      "2023-01-24",
+      "2023-01-25",
+      "2023-01-26"
+    ],
+    "target_date": "2023-01-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00022",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-23",
+      "2023-01-24",
+      "2023-01-25",
+      "2023-01-26",
+      "2023-01-27"
+    ],
+    "target_date": "2023-01-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00023",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-24",
+      "2023-01-25",
+      "2023-01-26",
+      "2023-01-27",
+      "2023-01-28"
+    ],
+    "target_date": "2023-01-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00024",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-25",
+      "2023-01-26",
+      "2023-01-27",
+      "2023-01-28",
+      "2023-01-29"
+    ],
+    "target_date": "2023-01-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00025",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-26",
+      "2023-01-27",
+      "2023-01-28",
+      "2023-01-29",
+      "2023-01-30"
+    ],
+    "target_date": "2023-01-31",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00026",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-27",
+      "2023-01-28",
+      "2023-01-29",
+      "2023-01-30",
+      "2023-01-31"
+    ],
+    "target_date": "2023-02-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00027",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-28",
+      "2023-01-29",
+      "2023-01-30",
+      "2023-01-31",
+      "2023-02-01"
+    ],
+    "target_date": "2023-02-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00028",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-29",
+      "2023-01-30",
+      "2023-01-31",
+      "2023-02-01",
+      "2023-02-02"
+    ],
+    "target_date": "2023-02-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00029",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-30",
+      "2023-01-31",
+      "2023-02-01",
+      "2023-02-02",
+      "2023-02-03"
+    ],
+    "target_date": "2023-02-04",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00030",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-01-31",
+      "2023-02-01",
+      "2023-02-02",
+      "2023-02-03",
+      "2023-02-04"
+    ],
+    "target_date": "2023-02-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 7,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00031",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-01",
+      "2023-02-02",
+      "2023-02-03",
+      "2023-02-04",
+      "2023-02-05"
+    ],
+    "target_date": "2023-02-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00032",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-02",
+      "2023-02-03",
+      "2023-02-04",
+      "2023-02-05",
+      "2023-02-06"
+    ],
+    "target_date": "2023-02-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00033",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-03",
+      "2023-02-04",
+      "2023-02-05",
+      "2023-02-06",
+      "2023-02-07"
+    ],
+    "target_date": "2023-02-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00034",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-04",
+      "2023-02-05",
+      "2023-02-06",
+      "2023-02-07",
+      "2023-02-08"
+    ],
+    "target_date": "2023-02-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00035",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-05",
+      "2023-02-06",
+      "2023-02-07",
+      "2023-02-08",
+      "2023-02-09"
+    ],
+    "target_date": "2023-02-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00036",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-06",
+      "2023-02-07",
+      "2023-02-08",
+      "2023-02-09",
+      "2023-02-10"
+    ],
+    "target_date": "2023-02-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00037",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-07",
+      "2023-02-08",
+      "2023-02-09",
+      "2023-02-10",
+      "2023-02-11"
+    ],
+    "target_date": "2023-02-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00038",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-08",
+      "2023-02-09",
+      "2023-02-10",
+      "2023-02-11",
+      "2023-02-12"
+    ],
+    "target_date": "2023-02-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00039",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-09",
+      "2023-02-10",
+      "2023-02-11",
+      "2023-02-12",
+      "2023-02-13"
+    ],
+    "target_date": "2023-02-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00040",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-10",
+      "2023-02-11",
+      "2023-02-12",
+      "2023-02-13",
+      "2023-02-14"
+    ],
+    "target_date": "2023-02-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00041",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-11",
+      "2023-02-12",
+      "2023-02-13",
+      "2023-02-14",
+      "2023-02-15"
+    ],
+    "target_date": "2023-02-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00042",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-12",
+      "2023-02-13",
+      "2023-02-14",
+      "2023-02-15",
+      "2023-02-16"
+    ],
+    "target_date": "2023-02-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00043",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-13",
+      "2023-02-14",
+      "2023-02-15",
+      "2023-02-16",
+      "2023-02-17"
+    ],
+    "target_date": "2023-02-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00044",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-14",
+      "2023-02-15",
+      "2023-02-16",
+      "2023-02-17",
+      "2023-02-18"
+    ],
+    "target_date": "2023-02-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00045",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-15",
+      "2023-02-16",
+      "2023-02-17",
+      "2023-02-18",
+      "2023-02-19"
+    ],
+    "target_date": "2023-02-20",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00046",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-16",
+      "2023-02-17",
+      "2023-02-18",
+      "2023-02-19",
+      "2023-02-20"
+    ],
+    "target_date": "2023-02-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00047",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-17",
+      "2023-02-18",
+      "2023-02-19",
+      "2023-02-20",
+      "2023-02-21"
+    ],
+    "target_date": "2023-02-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00048",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-18",
+      "2023-02-19",
+      "2023-02-20",
+      "2023-02-21",
+      "2023-02-22"
+    ],
+    "target_date": "2023-02-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00049",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-19",
+      "2023-02-20",
+      "2023-02-21",
+      "2023-02-22",
+      "2023-02-23"
+    ],
+    "target_date": "2023-02-24",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00050",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-20",
+      "2023-02-21",
+      "2023-02-22",
+      "2023-02-23",
+      "2023-02-24"
+    ],
+    "target_date": "2023-02-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 13,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00051",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-21",
+      "2023-02-22",
+      "2023-02-23",
+      "2023-02-24",
+      "2023-02-25"
+    ],
+    "target_date": "2023-02-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00052",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-22",
+      "2023-02-23",
+      "2023-02-24",
+      "2023-02-25",
+      "2023-02-26"
+    ],
+    "target_date": "2023-02-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00053",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-23",
+      "2023-02-24",
+      "2023-02-25",
+      "2023-02-26",
+      "2023-02-27"
+    ],
+    "target_date": "2023-02-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00054",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-24",
+      "2023-02-25",
+      "2023-02-26",
+      "2023-02-27",
+      "2023-02-28"
+    ],
+    "target_date": "2023-03-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00055",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-25",
+      "2023-02-26",
+      "2023-02-27",
+      "2023-02-28",
+      "2023-03-01"
+    ],
+    "target_date": "2023-03-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00056",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-26",
+      "2023-02-27",
+      "2023-02-28",
+      "2023-03-01",
+      "2023-03-02"
+    ],
+    "target_date": "2023-03-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00057",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-27",
+      "2023-02-28",
+      "2023-03-01",
+      "2023-03-02",
+      "2023-03-03"
+    ],
+    "target_date": "2023-03-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00058",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-02-28",
+      "2023-03-01",
+      "2023-03-02",
+      "2023-03-03",
+      "2023-03-04"
+    ],
+    "target_date": "2023-03-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00059",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-01",
+      "2023-03-02",
+      "2023-03-03",
+      "2023-03-04",
+      "2023-03-05"
+    ],
+    "target_date": "2023-03-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00060",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-02",
+      "2023-03-03",
+      "2023-03-04",
+      "2023-03-05",
+      "2023-03-06"
+    ],
+    "target_date": "2023-03-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00061",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-03",
+      "2023-03-04",
+      "2023-03-05",
+      "2023-03-06",
+      "2023-03-07"
+    ],
+    "target_date": "2023-03-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00062",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-04",
+      "2023-03-05",
+      "2023-03-06",
+      "2023-03-07",
+      "2023-03-08"
+    ],
+    "target_date": "2023-03-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 21,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00063",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-05",
+      "2023-03-06",
+      "2023-03-07",
+      "2023-03-08",
+      "2023-03-09"
+    ],
+    "target_date": "2023-03-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00064",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-06",
+      "2023-03-07",
+      "2023-03-08",
+      "2023-03-09",
+      "2023-03-10"
+    ],
+    "target_date": "2023-03-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 13,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00065",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-07",
+      "2023-03-08",
+      "2023-03-09",
+      "2023-03-10",
+      "2023-03-11"
+    ],
+    "target_date": "2023-03-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00066",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-08",
+      "2023-03-09",
+      "2023-03-10",
+      "2023-03-11",
+      "2023-03-12"
+    ],
+    "target_date": "2023-03-13",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 14,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00067",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-09",
+      "2023-03-10",
+      "2023-03-11",
+      "2023-03-12",
+      "2023-03-13"
+    ],
+    "target_date": "2023-03-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00068",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-10",
+      "2023-03-11",
+      "2023-03-12",
+      "2023-03-13",
+      "2023-03-14"
+    ],
+    "target_date": "2023-03-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00069",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-11",
+      "2023-03-12",
+      "2023-03-13",
+      "2023-03-14",
+      "2023-03-15"
+    ],
+    "target_date": "2023-03-16",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00070",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-12",
+      "2023-03-13",
+      "2023-03-14",
+      "2023-03-15",
+      "2023-03-16"
+    ],
+    "target_date": "2023-03-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00071",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-13",
+      "2023-03-14",
+      "2023-03-15",
+      "2023-03-16",
+      "2023-03-17"
+    ],
+    "target_date": "2023-03-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00072",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-14",
+      "2023-03-15",
+      "2023-03-16",
+      "2023-03-17",
+      "2023-03-18"
+    ],
+    "target_date": "2023-03-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00073",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-15",
+      "2023-03-16",
+      "2023-03-17",
+      "2023-03-18",
+      "2023-03-19"
+    ],
+    "target_date": "2023-03-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00074",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-16",
+      "2023-03-17",
+      "2023-03-18",
+      "2023-03-19",
+      "2023-03-20"
+    ],
+    "target_date": "2023-03-21",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00075",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-17",
+      "2023-03-18",
+      "2023-03-19",
+      "2023-03-20",
+      "2023-03-21"
+    ],
+    "target_date": "2023-03-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00076",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-18",
+      "2023-03-19",
+      "2023-03-20",
+      "2023-03-21",
+      "2023-03-22"
+    ],
+    "target_date": "2023-03-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00077",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-19",
+      "2023-03-20",
+      "2023-03-21",
+      "2023-03-22",
+      "2023-03-23"
+    ],
+    "target_date": "2023-03-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00078",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-20",
+      "2023-03-21",
+      "2023-03-22",
+      "2023-03-23",
+      "2023-03-24"
+    ],
+    "target_date": "2023-03-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00079",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-21",
+      "2023-03-22",
+      "2023-03-23",
+      "2023-03-24",
+      "2023-03-25"
+    ],
+    "target_date": "2023-03-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00080",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-22",
+      "2023-03-23",
+      "2023-03-24",
+      "2023-03-25",
+      "2023-03-26"
+    ],
+    "target_date": "2023-03-27",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00081",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-23",
+      "2023-03-24",
+      "2023-03-25",
+      "2023-03-26",
+      "2023-03-27"
+    ],
+    "target_date": "2023-03-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00082",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-24",
+      "2023-03-25",
+      "2023-03-26",
+      "2023-03-27",
+      "2023-03-28"
+    ],
+    "target_date": "2023-03-29",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00083",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-25",
+      "2023-03-26",
+      "2023-03-27",
+      "2023-03-28",
+      "2023-03-29"
+    ],
+    "target_date": "2023-03-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00084",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-26",
+      "2023-03-27",
+      "2023-03-28",
+      "2023-03-29",
+      "2023-03-30"
+    ],
+    "target_date": "2023-03-31",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00085",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-27",
+      "2023-03-28",
+      "2023-03-29",
+      "2023-03-30",
+      "2023-03-31"
+    ],
+    "target_date": "2023-04-01",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 5,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00086",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-28",
+      "2023-03-29",
+      "2023-03-30",
+      "2023-03-31",
+      "2023-04-01"
+    ],
+    "target_date": "2023-04-02",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 4,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00087",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-29",
+      "2023-03-30",
+      "2023-03-31",
+      "2023-04-01",
+      "2023-04-02"
+    ],
+    "target_date": "2023-04-03",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00088",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-30",
+      "2023-03-31",
+      "2023-04-01",
+      "2023-04-02",
+      "2023-04-03"
+    ],
+    "target_date": "2023-04-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00089",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-03-31",
+      "2023-04-01",
+      "2023-04-02",
+      "2023-04-03",
+      "2023-04-04"
+    ],
+    "target_date": "2023-04-05",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00090",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-01",
+      "2023-04-02",
+      "2023-04-03",
+      "2023-04-04",
+      "2023-04-05"
+    ],
+    "target_date": "2023-04-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00091",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-02",
+      "2023-04-03",
+      "2023-04-04",
+      "2023-04-05",
+      "2023-04-06"
+    ],
+    "target_date": "2023-04-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00092",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-03",
+      "2023-04-04",
+      "2023-04-05",
+      "2023-04-06",
+      "2023-04-07"
+    ],
+    "target_date": "2023-04-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00093",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-04",
+      "2023-04-05",
+      "2023-04-06",
+      "2023-04-07",
+      "2023-04-08"
+    ],
+    "target_date": "2023-04-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00094",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-05",
+      "2023-04-06",
+      "2023-04-07",
+      "2023-04-08",
+      "2023-04-09"
+    ],
+    "target_date": "2023-04-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00095",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-06",
+      "2023-04-07",
+      "2023-04-08",
+      "2023-04-09",
+      "2023-04-10"
+    ],
+    "target_date": "2023-04-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00096",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-07",
+      "2023-04-08",
+      "2023-04-09",
+      "2023-04-10",
+      "2023-04-11"
+    ],
+    "target_date": "2023-04-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 28,
+    "n_positive_target_cells": 10,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00097",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-08",
+      "2023-04-09",
+      "2023-04-10",
+      "2023-04-11",
+      "2023-04-12"
+    ],
+    "target_date": "2023-04-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 27,
+    "n_positive_target_cells": 17,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00098",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-09",
+      "2023-04-10",
+      "2023-04-11",
+      "2023-04-12",
+      "2023-04-13"
+    ],
+    "target_date": "2023-04-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 13,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00099",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-10",
+      "2023-04-11",
+      "2023-04-12",
+      "2023-04-13",
+      "2023-04-14"
+    ],
+    "target_date": "2023-04-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 55,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00100",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-11",
+      "2023-04-12",
+      "2023-04-13",
+      "2023-04-14",
+      "2023-04-15"
+    ],
+    "target_date": "2023-04-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 58,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00101",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-12",
+      "2023-04-13",
+      "2023-04-14",
+      "2023-04-15",
+      "2023-04-16"
+    ],
+    "target_date": "2023-04-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 67,
+    "n_positive_target_cells": 26,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00102",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-13",
+      "2023-04-14",
+      "2023-04-15",
+      "2023-04-16",
+      "2023-04-17"
+    ],
+    "target_date": "2023-04-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 83,
+    "n_positive_target_cells": 21,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00103",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-14",
+      "2023-04-15",
+      "2023-04-16",
+      "2023-04-17",
+      "2023-04-18"
+    ],
+    "target_date": "2023-04-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 87,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00104",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-15",
+      "2023-04-16",
+      "2023-04-17",
+      "2023-04-18",
+      "2023-04-19"
+    ],
+    "target_date": "2023-04-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 85,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00105",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-16",
+      "2023-04-17",
+      "2023-04-18",
+      "2023-04-19",
+      "2023-04-20"
+    ],
+    "target_date": "2023-04-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 76,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00106",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-17",
+      "2023-04-18",
+      "2023-04-19",
+      "2023-04-20",
+      "2023-04-21"
+    ],
+    "target_date": "2023-04-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 14,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00107",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-18",
+      "2023-04-19",
+      "2023-04-20",
+      "2023-04-21",
+      "2023-04-22"
+    ],
+    "target_date": "2023-04-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 48,
+    "n_positive_target_cells": 10,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00108",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-19",
+      "2023-04-20",
+      "2023-04-21",
+      "2023-04-22",
+      "2023-04-23"
+    ],
+    "target_date": "2023-04-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 37,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00109",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-20",
+      "2023-04-21",
+      "2023-04-22",
+      "2023-04-23",
+      "2023-04-24"
+    ],
+    "target_date": "2023-04-25",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 26,
+    "n_positive_target_cells": 16,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00110",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-21",
+      "2023-04-22",
+      "2023-04-23",
+      "2023-04-24",
+      "2023-04-25"
+    ],
+    "target_date": "2023-04-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00111",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-22",
+      "2023-04-23",
+      "2023-04-24",
+      "2023-04-25",
+      "2023-04-26"
+    ],
+    "target_date": "2023-04-27",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 45,
+    "n_positive_target_cells": 13,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00112",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-23",
+      "2023-04-24",
+      "2023-04-25",
+      "2023-04-26",
+      "2023-04-27"
+    ],
+    "target_date": "2023-04-28",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 44,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00113",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-24",
+      "2023-04-25",
+      "2023-04-26",
+      "2023-04-27",
+      "2023-04-28"
+    ],
+    "target_date": "2023-04-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 45,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00114",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-25",
+      "2023-04-26",
+      "2023-04-27",
+      "2023-04-28",
+      "2023-04-29"
+    ],
+    "target_date": "2023-04-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 45,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00115",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-26",
+      "2023-04-27",
+      "2023-04-28",
+      "2023-04-29",
+      "2023-04-30"
+    ],
+    "target_date": "2023-05-01",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 29,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00116",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-27",
+      "2023-04-28",
+      "2023-04-29",
+      "2023-04-30",
+      "2023-05-01"
+    ],
+    "target_date": "2023-05-02",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00117",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-28",
+      "2023-04-29",
+      "2023-04-30",
+      "2023-05-01",
+      "2023-05-02"
+    ],
+    "target_date": "2023-05-03",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 11,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00118",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-29",
+      "2023-04-30",
+      "2023-05-01",
+      "2023-05-02",
+      "2023-05-03"
+    ],
+    "target_date": "2023-05-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00119",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-04-30",
+      "2023-05-01",
+      "2023-05-02",
+      "2023-05-03",
+      "2023-05-04"
+    ],
+    "target_date": "2023-05-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00120",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-01",
+      "2023-05-02",
+      "2023-05-03",
+      "2023-05-04",
+      "2023-05-05"
+    ],
+    "target_date": "2023-05-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00121",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-02",
+      "2023-05-03",
+      "2023-05-04",
+      "2023-05-05",
+      "2023-05-06"
+    ],
+    "target_date": "2023-05-07",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00122",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-03",
+      "2023-05-04",
+      "2023-05-05",
+      "2023-05-06",
+      "2023-05-07"
+    ],
+    "target_date": "2023-05-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00123",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-04",
+      "2023-05-05",
+      "2023-05-06",
+      "2023-05-07",
+      "2023-05-08"
+    ],
+    "target_date": "2023-05-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00124",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-05",
+      "2023-05-06",
+      "2023-05-07",
+      "2023-05-08",
+      "2023-05-09"
+    ],
+    "target_date": "2023-05-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 9,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00125",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-06",
+      "2023-05-07",
+      "2023-05-08",
+      "2023-05-09",
+      "2023-05-10"
+    ],
+    "target_date": "2023-05-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 15,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00126",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-07",
+      "2023-05-08",
+      "2023-05-09",
+      "2023-05-10",
+      "2023-05-11"
+    ],
+    "target_date": "2023-05-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 19,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00127",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-08",
+      "2023-05-09",
+      "2023-05-10",
+      "2023-05-11",
+      "2023-05-12"
+    ],
+    "target_date": "2023-05-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00128",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-09",
+      "2023-05-10",
+      "2023-05-11",
+      "2023-05-12",
+      "2023-05-13"
+    ],
+    "target_date": "2023-05-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 36,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00129",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-10",
+      "2023-05-11",
+      "2023-05-12",
+      "2023-05-13",
+      "2023-05-14"
+    ],
+    "target_date": "2023-05-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 50,
+    "n_positive_target_cells": 14,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00130",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-11",
+      "2023-05-12",
+      "2023-05-13",
+      "2023-05-14",
+      "2023-05-15"
+    ],
+    "target_date": "2023-05-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 58,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00131",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-12",
+      "2023-05-13",
+      "2023-05-14",
+      "2023-05-15",
+      "2023-05-16"
+    ],
+    "target_date": "2023-05-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 63,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00132",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-13",
+      "2023-05-14",
+      "2023-05-15",
+      "2023-05-16",
+      "2023-05-17"
+    ],
+    "target_date": "2023-05-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 64,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00133",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-14",
+      "2023-05-15",
+      "2023-05-16",
+      "2023-05-17",
+      "2023-05-18"
+    ],
+    "target_date": "2023-05-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 55,
+    "n_positive_target_cells": 29,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00134",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-15",
+      "2023-05-16",
+      "2023-05-17",
+      "2023-05-18",
+      "2023-05-19"
+    ],
+    "target_date": "2023-05-20",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 69,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00135",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-16",
+      "2023-05-17",
+      "2023-05-18",
+      "2023-05-19",
+      "2023-05-20"
+    ],
+    "target_date": "2023-05-21",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 66,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00136",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-17",
+      "2023-05-18",
+      "2023-05-19",
+      "2023-05-20",
+      "2023-05-21"
+    ],
+    "target_date": "2023-05-22",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 64,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00137",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-18",
+      "2023-05-19",
+      "2023-05-20",
+      "2023-05-21",
+      "2023-05-22"
+    ],
+    "target_date": "2023-05-23",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 64,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00138",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-19",
+      "2023-05-20",
+      "2023-05-21",
+      "2023-05-22",
+      "2023-05-23"
+    ],
+    "target_date": "2023-05-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 57,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00139",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-20",
+      "2023-05-21",
+      "2023-05-22",
+      "2023-05-23",
+      "2023-05-24"
+    ],
+    "target_date": "2023-05-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 28,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00140",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-21",
+      "2023-05-22",
+      "2023-05-23",
+      "2023-05-24",
+      "2023-05-25"
+    ],
+    "target_date": "2023-05-26",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00141",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-22",
+      "2023-05-23",
+      "2023-05-24",
+      "2023-05-25",
+      "2023-05-26"
+    ],
+    "target_date": "2023-05-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 10,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00142",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-23",
+      "2023-05-24",
+      "2023-05-25",
+      "2023-05-26",
+      "2023-05-27"
+    ],
+    "target_date": "2023-05-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00143",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-24",
+      "2023-05-25",
+      "2023-05-26",
+      "2023-05-27",
+      "2023-05-28"
+    ],
+    "target_date": "2023-05-29",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00144",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-25",
+      "2023-05-26",
+      "2023-05-27",
+      "2023-05-28",
+      "2023-05-29"
+    ],
+    "target_date": "2023-05-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00145",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-26",
+      "2023-05-27",
+      "2023-05-28",
+      "2023-05-29",
+      "2023-05-30"
+    ],
+    "target_date": "2023-05-31",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 6,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00146",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-27",
+      "2023-05-28",
+      "2023-05-29",
+      "2023-05-30",
+      "2023-05-31"
+    ],
+    "target_date": "2023-06-01",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 8,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00147",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-28",
+      "2023-05-29",
+      "2023-05-30",
+      "2023-05-31",
+      "2023-06-01"
+    ],
+    "target_date": "2023-06-02",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 12,
+    "n_positive_target_cells": 5,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00148",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-29",
+      "2023-05-30",
+      "2023-05-31",
+      "2023-06-01",
+      "2023-06-02"
+    ],
+    "target_date": "2023-06-03",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 9,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00149",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-30",
+      "2023-05-31",
+      "2023-06-01",
+      "2023-06-02",
+      "2023-06-03"
+    ],
+    "target_date": "2023-06-04",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 15,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00150",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-05-31",
+      "2023-06-01",
+      "2023-06-02",
+      "2023-06-03",
+      "2023-06-04"
+    ],
+    "target_date": "2023-06-05",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 39,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00151",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-01",
+      "2023-06-02",
+      "2023-06-03",
+      "2023-06-04",
+      "2023-06-05"
+    ],
+    "target_date": "2023-06-06",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 36,
+    "n_positive_target_cells": 10,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00152",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-02",
+      "2023-06-03",
+      "2023-06-04",
+      "2023-06-05",
+      "2023-06-06"
+    ],
+    "target_date": "2023-06-07",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 42,
+    "n_positive_target_cells": 13,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00153",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-03",
+      "2023-06-04",
+      "2023-06-05",
+      "2023-06-06",
+      "2023-06-07"
+    ],
+    "target_date": "2023-06-08",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 50,
+    "n_positive_target_cells": 8,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00154",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-04",
+      "2023-06-05",
+      "2023-06-06",
+      "2023-06-07",
+      "2023-06-08"
+    ],
+    "target_date": "2023-06-09",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 49,
+    "n_positive_target_cells": 20,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00155",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-05",
+      "2023-06-06",
+      "2023-06-07",
+      "2023-06-08",
+      "2023-06-09"
+    ],
+    "target_date": "2023-06-10",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 54,
+    "n_positive_target_cells": 18,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00156",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-06",
+      "2023-06-07",
+      "2023-06-08",
+      "2023-06-09",
+      "2023-06-10"
+    ],
+    "target_date": "2023-06-11",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 69,
+    "n_positive_target_cells": 10,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00157",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-07",
+      "2023-06-08",
+      "2023-06-09",
+      "2023-06-10",
+      "2023-06-11"
+    ],
+    "target_date": "2023-06-12",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 69,
+    "n_positive_target_cells": 4,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00158",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-08",
+      "2023-06-09",
+      "2023-06-10",
+      "2023-06-11",
+      "2023-06-12"
+    ],
+    "target_date": "2023-06-13",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 60,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00159",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-09",
+      "2023-06-10",
+      "2023-06-11",
+      "2023-06-12",
+      "2023-06-13"
+    ],
+    "target_date": "2023-06-14",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 53,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00160",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-10",
+      "2023-06-11",
+      "2023-06-12",
+      "2023-06-13",
+      "2023-06-14"
+    ],
+    "target_date": "2023-06-15",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 35,
+    "n_positive_target_cells": 7,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00161",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-11",
+      "2023-06-12",
+      "2023-06-13",
+      "2023-06-14",
+      "2023-06-15"
+    ],
+    "target_date": "2023-06-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 11,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00162",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-12",
+      "2023-06-13",
+      "2023-06-14",
+      "2023-06-15",
+      "2023-06-16"
+    ],
+    "target_date": "2023-06-17",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 25,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00163",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-13",
+      "2023-06-14",
+      "2023-06-15",
+      "2023-06-16",
+      "2023-06-17"
+    ],
+    "target_date": "2023-06-18",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00164",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-14",
+      "2023-06-15",
+      "2023-06-16",
+      "2023-06-17",
+      "2023-06-18"
+    ],
+    "target_date": "2023-06-19",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 23,
+    "n_positive_target_cells": 3,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00165",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-15",
+      "2023-06-16",
+      "2023-06-17",
+      "2023-06-18",
+      "2023-06-19"
+    ],
+    "target_date": "2023-06-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 24,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00166",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-16",
+      "2023-06-17",
+      "2023-06-18",
+      "2023-06-19",
+      "2023-06-20"
+    ],
+    "target_date": "2023-06-21",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 17,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00167",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-17",
+      "2023-06-18",
+      "2023-06-19",
+      "2023-06-20",
+      "2023-06-21"
+    ],
+    "target_date": "2023-06-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 6,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00168",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-18",
+      "2023-06-19",
+      "2023-06-20",
+      "2023-06-21",
+      "2023-06-22"
+    ],
+    "target_date": "2023-06-23",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00169",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-19",
+      "2023-06-20",
+      "2023-06-21",
+      "2023-06-22",
+      "2023-06-23"
+    ],
+    "target_date": "2023-06-24",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00170",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-20",
+      "2023-06-21",
+      "2023-06-22",
+      "2023-06-23",
+      "2023-06-24"
+    ],
+    "target_date": "2023-06-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00171",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-21",
+      "2023-06-22",
+      "2023-06-23",
+      "2023-06-24",
+      "2023-06-25"
+    ],
+    "target_date": "2023-06-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00172",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-22",
+      "2023-06-23",
+      "2023-06-24",
+      "2023-06-25",
+      "2023-06-26"
+    ],
+    "target_date": "2023-06-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00173",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-23",
+      "2023-06-24",
+      "2023-06-25",
+      "2023-06-26",
+      "2023-06-27"
+    ],
+    "target_date": "2023-06-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00174",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-24",
+      "2023-06-25",
+      "2023-06-26",
+      "2023-06-27",
+      "2023-06-28"
+    ],
+    "target_date": "2023-06-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00175",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-25",
+      "2023-06-26",
+      "2023-06-27",
+      "2023-06-28",
+      "2023-06-29"
+    ],
+    "target_date": "2023-06-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00176",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-26",
+      "2023-06-27",
+      "2023-06-28",
+      "2023-06-29",
+      "2023-06-30"
+    ],
+    "target_date": "2023-07-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00177",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-27",
+      "2023-06-28",
+      "2023-06-29",
+      "2023-06-30",
+      "2023-07-01"
+    ],
+    "target_date": "2023-07-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00178",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-28",
+      "2023-06-29",
+      "2023-06-30",
+      "2023-07-01",
+      "2023-07-02"
+    ],
+    "target_date": "2023-07-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00179",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-29",
+      "2023-06-30",
+      "2023-07-01",
+      "2023-07-02",
+      "2023-07-03"
+    ],
+    "target_date": "2023-07-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00180",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-06-30",
+      "2023-07-01",
+      "2023-07-02",
+      "2023-07-03",
+      "2023-07-04"
+    ],
+    "target_date": "2023-07-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00181",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-01",
+      "2023-07-02",
+      "2023-07-03",
+      "2023-07-04",
+      "2023-07-05"
+    ],
+    "target_date": "2023-07-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00182",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-02",
+      "2023-07-03",
+      "2023-07-04",
+      "2023-07-05",
+      "2023-07-06"
+    ],
+    "target_date": "2023-07-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00183",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-03",
+      "2023-07-04",
+      "2023-07-05",
+      "2023-07-06",
+      "2023-07-07"
+    ],
+    "target_date": "2023-07-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00184",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-04",
+      "2023-07-05",
+      "2023-07-06",
+      "2023-07-07",
+      "2023-07-08"
+    ],
+    "target_date": "2023-07-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00185",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-05",
+      "2023-07-06",
+      "2023-07-07",
+      "2023-07-08",
+      "2023-07-09"
+    ],
+    "target_date": "2023-07-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00186",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-06",
+      "2023-07-07",
+      "2023-07-08",
+      "2023-07-09",
+      "2023-07-10"
+    ],
+    "target_date": "2023-07-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00187",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-07",
+      "2023-07-08",
+      "2023-07-09",
+      "2023-07-10",
+      "2023-07-11"
+    ],
+    "target_date": "2023-07-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00188",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-08",
+      "2023-07-09",
+      "2023-07-10",
+      "2023-07-11",
+      "2023-07-12"
+    ],
+    "target_date": "2023-07-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00189",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-09",
+      "2023-07-10",
+      "2023-07-11",
+      "2023-07-12",
+      "2023-07-13"
+    ],
+    "target_date": "2023-07-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00190",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-10",
+      "2023-07-11",
+      "2023-07-12",
+      "2023-07-13",
+      "2023-07-14"
+    ],
+    "target_date": "2023-07-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00191",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-11",
+      "2023-07-12",
+      "2023-07-13",
+      "2023-07-14",
+      "2023-07-15"
+    ],
+    "target_date": "2023-07-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00192",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-12",
+      "2023-07-13",
+      "2023-07-14",
+      "2023-07-15",
+      "2023-07-16"
+    ],
+    "target_date": "2023-07-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00193",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-13",
+      "2023-07-14",
+      "2023-07-15",
+      "2023-07-16",
+      "2023-07-17"
+    ],
+    "target_date": "2023-07-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00194",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-14",
+      "2023-07-15",
+      "2023-07-16",
+      "2023-07-17",
+      "2023-07-18"
+    ],
+    "target_date": "2023-07-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00195",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-15",
+      "2023-07-16",
+      "2023-07-17",
+      "2023-07-18",
+      "2023-07-19"
+    ],
+    "target_date": "2023-07-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00196",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-16",
+      "2023-07-17",
+      "2023-07-18",
+      "2023-07-19",
+      "2023-07-20"
+    ],
+    "target_date": "2023-07-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00197",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-17",
+      "2023-07-18",
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21"
+    ],
+    "target_date": "2023-07-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00198",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-18",
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22"
+    ],
+    "target_date": "2023-07-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00199",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22",
+      "2023-07-23"
+    ],
+    "target_date": "2023-07-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00200",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22",
+      "2023-07-23",
+      "2023-07-24"
+    ],
+    "target_date": "2023-07-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00201",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-21",
+      "2023-07-22",
+      "2023-07-23",
+      "2023-07-24",
+      "2023-07-25"
+    ],
+    "target_date": "2023-07-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00202",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-22",
+      "2023-07-23",
+      "2023-07-24",
+      "2023-07-25",
+      "2023-07-26"
+    ],
+    "target_date": "2023-07-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00203",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-23",
+      "2023-07-24",
+      "2023-07-25",
+      "2023-07-26",
+      "2023-07-27"
+    ],
+    "target_date": "2023-07-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00204",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-24",
+      "2023-07-25",
+      "2023-07-26",
+      "2023-07-27",
+      "2023-07-28"
+    ],
+    "target_date": "2023-07-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00205",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-25",
+      "2023-07-26",
+      "2023-07-27",
+      "2023-07-28",
+      "2023-07-29"
+    ],
+    "target_date": "2023-07-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00206",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-26",
+      "2023-07-27",
+      "2023-07-28",
+      "2023-07-29",
+      "2023-07-30"
+    ],
+    "target_date": "2023-07-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00207",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-27",
+      "2023-07-28",
+      "2023-07-29",
+      "2023-07-30",
+      "2023-07-31"
+    ],
+    "target_date": "2023-08-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00208",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-28",
+      "2023-07-29",
+      "2023-07-30",
+      "2023-07-31",
+      "2023-08-01"
+    ],
+    "target_date": "2023-08-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00209",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-29",
+      "2023-07-30",
+      "2023-07-31",
+      "2023-08-01",
+      "2023-08-02"
+    ],
+    "target_date": "2023-08-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00210",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-30",
+      "2023-07-31",
+      "2023-08-01",
+      "2023-08-02",
+      "2023-08-03"
+    ],
+    "target_date": "2023-08-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00211",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-07-31",
+      "2023-08-01",
+      "2023-08-02",
+      "2023-08-03",
+      "2023-08-04"
+    ],
+    "target_date": "2023-08-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00212",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-01",
+      "2023-08-02",
+      "2023-08-03",
+      "2023-08-04",
+      "2023-08-05"
+    ],
+    "target_date": "2023-08-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00213",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-02",
+      "2023-08-03",
+      "2023-08-04",
+      "2023-08-05",
+      "2023-08-06"
+    ],
+    "target_date": "2023-08-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00214",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-03",
+      "2023-08-04",
+      "2023-08-05",
+      "2023-08-06",
+      "2023-08-07"
+    ],
+    "target_date": "2023-08-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00215",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-04",
+      "2023-08-05",
+      "2023-08-06",
+      "2023-08-07",
+      "2023-08-08"
+    ],
+    "target_date": "2023-08-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00216",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-05",
+      "2023-08-06",
+      "2023-08-07",
+      "2023-08-08",
+      "2023-08-09"
+    ],
+    "target_date": "2023-08-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00217",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-06",
+      "2023-08-07",
+      "2023-08-08",
+      "2023-08-09",
+      "2023-08-10"
+    ],
+    "target_date": "2023-08-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00218",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-07",
+      "2023-08-08",
+      "2023-08-09",
+      "2023-08-10",
+      "2023-08-11"
+    ],
+    "target_date": "2023-08-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00219",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-08",
+      "2023-08-09",
+      "2023-08-10",
+      "2023-08-11",
+      "2023-08-12"
+    ],
+    "target_date": "2023-08-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00220",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-09",
+      "2023-08-10",
+      "2023-08-11",
+      "2023-08-12",
+      "2023-08-13"
+    ],
+    "target_date": "2023-08-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00221",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-10",
+      "2023-08-11",
+      "2023-08-12",
+      "2023-08-13",
+      "2023-08-14"
+    ],
+    "target_date": "2023-08-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00222",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-11",
+      "2023-08-12",
+      "2023-08-13",
+      "2023-08-14",
+      "2023-08-15"
+    ],
+    "target_date": "2023-08-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00223",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-12",
+      "2023-08-13",
+      "2023-08-14",
+      "2023-08-15",
+      "2023-08-16"
+    ],
+    "target_date": "2023-08-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00224",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-13",
+      "2023-08-14",
+      "2023-08-15",
+      "2023-08-16",
+      "2023-08-17"
+    ],
+    "target_date": "2023-08-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00225",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-14",
+      "2023-08-15",
+      "2023-08-16",
+      "2023-08-17",
+      "2023-08-18"
+    ],
+    "target_date": "2023-08-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00226",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-15",
+      "2023-08-16",
+      "2023-08-17",
+      "2023-08-18",
+      "2023-08-19"
+    ],
+    "target_date": "2023-08-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00227",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-16",
+      "2023-08-17",
+      "2023-08-18",
+      "2023-08-19",
+      "2023-08-20"
+    ],
+    "target_date": "2023-08-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00228",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-17",
+      "2023-08-18",
+      "2023-08-19",
+      "2023-08-20",
+      "2023-08-21"
+    ],
+    "target_date": "2023-08-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00229",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-18",
+      "2023-08-19",
+      "2023-08-20",
+      "2023-08-21",
+      "2023-08-22"
+    ],
+    "target_date": "2023-08-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00230",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-19",
+      "2023-08-20",
+      "2023-08-21",
+      "2023-08-22",
+      "2023-08-23"
+    ],
+    "target_date": "2023-08-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00231",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-20",
+      "2023-08-21",
+      "2023-08-22",
+      "2023-08-23",
+      "2023-08-24"
+    ],
+    "target_date": "2023-08-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00232",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-21",
+      "2023-08-22",
+      "2023-08-23",
+      "2023-08-24",
+      "2023-08-25"
+    ],
+    "target_date": "2023-08-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00233",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-22",
+      "2023-08-23",
+      "2023-08-24",
+      "2023-08-25",
+      "2023-08-26"
+    ],
+    "target_date": "2023-08-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00234",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-23",
+      "2023-08-24",
+      "2023-08-25",
+      "2023-08-26",
+      "2023-08-27"
+    ],
+    "target_date": "2023-08-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00235",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-24",
+      "2023-08-25",
+      "2023-08-26",
+      "2023-08-27",
+      "2023-08-28"
+    ],
+    "target_date": "2023-08-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00236",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-25",
+      "2023-08-26",
+      "2023-08-27",
+      "2023-08-28",
+      "2023-08-29"
+    ],
+    "target_date": "2023-08-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00237",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-26",
+      "2023-08-27",
+      "2023-08-28",
+      "2023-08-29",
+      "2023-08-30"
+    ],
+    "target_date": "2023-08-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00238",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-27",
+      "2023-08-28",
+      "2023-08-29",
+      "2023-08-30",
+      "2023-08-31"
+    ],
+    "target_date": "2023-09-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00239",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-28",
+      "2023-08-29",
+      "2023-08-30",
+      "2023-08-31",
+      "2023-09-01"
+    ],
+    "target_date": "2023-09-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00240",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-29",
+      "2023-08-30",
+      "2023-08-31",
+      "2023-09-01",
+      "2023-09-02"
+    ],
+    "target_date": "2023-09-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00241",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-30",
+      "2023-08-31",
+      "2023-09-01",
+      "2023-09-02",
+      "2023-09-03"
+    ],
+    "target_date": "2023-09-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00242",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-08-31",
+      "2023-09-01",
+      "2023-09-02",
+      "2023-09-03",
+      "2023-09-04"
+    ],
+    "target_date": "2023-09-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00243",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-01",
+      "2023-09-02",
+      "2023-09-03",
+      "2023-09-04",
+      "2023-09-05"
+    ],
+    "target_date": "2023-09-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00244",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-02",
+      "2023-09-03",
+      "2023-09-04",
+      "2023-09-05",
+      "2023-09-06"
+    ],
+    "target_date": "2023-09-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00245",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-03",
+      "2023-09-04",
+      "2023-09-05",
+      "2023-09-06",
+      "2023-09-07"
+    ],
+    "target_date": "2023-09-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00246",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-04",
+      "2023-09-05",
+      "2023-09-06",
+      "2023-09-07",
+      "2023-09-08"
+    ],
+    "target_date": "2023-09-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00247",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-05",
+      "2023-09-06",
+      "2023-09-07",
+      "2023-09-08",
+      "2023-09-09"
+    ],
+    "target_date": "2023-09-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00248",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-06",
+      "2023-09-07",
+      "2023-09-08",
+      "2023-09-09",
+      "2023-09-10"
+    ],
+    "target_date": "2023-09-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00249",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-07",
+      "2023-09-08",
+      "2023-09-09",
+      "2023-09-10",
+      "2023-09-11"
+    ],
+    "target_date": "2023-09-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00250",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-08",
+      "2023-09-09",
+      "2023-09-10",
+      "2023-09-11",
+      "2023-09-12"
+    ],
+    "target_date": "2023-09-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00251",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-09",
+      "2023-09-10",
+      "2023-09-11",
+      "2023-09-12",
+      "2023-09-13"
+    ],
+    "target_date": "2023-09-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00252",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-10",
+      "2023-09-11",
+      "2023-09-12",
+      "2023-09-13",
+      "2023-09-14"
+    ],
+    "target_date": "2023-09-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00253",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-11",
+      "2023-09-12",
+      "2023-09-13",
+      "2023-09-14",
+      "2023-09-15"
+    ],
+    "target_date": "2023-09-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00254",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-12",
+      "2023-09-13",
+      "2023-09-14",
+      "2023-09-15",
+      "2023-09-16"
+    ],
+    "target_date": "2023-09-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00255",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-13",
+      "2023-09-14",
+      "2023-09-15",
+      "2023-09-16",
+      "2023-09-17"
+    ],
+    "target_date": "2023-09-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00256",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-14",
+      "2023-09-15",
+      "2023-09-16",
+      "2023-09-17",
+      "2023-09-18"
+    ],
+    "target_date": "2023-09-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00257",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-15",
+      "2023-09-16",
+      "2023-09-17",
+      "2023-09-18",
+      "2023-09-19"
+    ],
+    "target_date": "2023-09-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00258",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-16",
+      "2023-09-17",
+      "2023-09-18",
+      "2023-09-19",
+      "2023-09-20"
+    ],
+    "target_date": "2023-09-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00259",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-17",
+      "2023-09-18",
+      "2023-09-19",
+      "2023-09-20",
+      "2023-09-21"
+    ],
+    "target_date": "2023-09-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00260",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-18",
+      "2023-09-19",
+      "2023-09-20",
+      "2023-09-21",
+      "2023-09-22"
+    ],
+    "target_date": "2023-09-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00261",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-19",
+      "2023-09-20",
+      "2023-09-21",
+      "2023-09-22",
+      "2023-09-23"
+    ],
+    "target_date": "2023-09-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00262",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-20",
+      "2023-09-21",
+      "2023-09-22",
+      "2023-09-23",
+      "2023-09-24"
+    ],
+    "target_date": "2023-09-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00263",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-21",
+      "2023-09-22",
+      "2023-09-23",
+      "2023-09-24",
+      "2023-09-25"
+    ],
+    "target_date": "2023-09-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00264",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-22",
+      "2023-09-23",
+      "2023-09-24",
+      "2023-09-25",
+      "2023-09-26"
+    ],
+    "target_date": "2023-09-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00265",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-23",
+      "2023-09-24",
+      "2023-09-25",
+      "2023-09-26",
+      "2023-09-27"
+    ],
+    "target_date": "2023-09-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00266",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-24",
+      "2023-09-25",
+      "2023-09-26",
+      "2023-09-27",
+      "2023-09-28"
+    ],
+    "target_date": "2023-09-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00267",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-25",
+      "2023-09-26",
+      "2023-09-27",
+      "2023-09-28",
+      "2023-09-29"
+    ],
+    "target_date": "2023-09-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00268",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-26",
+      "2023-09-27",
+      "2023-09-28",
+      "2023-09-29",
+      "2023-09-30"
+    ],
+    "target_date": "2023-10-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00269",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-27",
+      "2023-09-28",
+      "2023-09-29",
+      "2023-09-30",
+      "2023-10-01"
+    ],
+    "target_date": "2023-10-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00270",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-28",
+      "2023-09-29",
+      "2023-09-30",
+      "2023-10-01",
+      "2023-10-02"
+    ],
+    "target_date": "2023-10-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00271",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-29",
+      "2023-09-30",
+      "2023-10-01",
+      "2023-10-02",
+      "2023-10-03"
+    ],
+    "target_date": "2023-10-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00272",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-09-30",
+      "2023-10-01",
+      "2023-10-02",
+      "2023-10-03",
+      "2023-10-04"
+    ],
+    "target_date": "2023-10-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00273",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-01",
+      "2023-10-02",
+      "2023-10-03",
+      "2023-10-04",
+      "2023-10-05"
+    ],
+    "target_date": "2023-10-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00274",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-02",
+      "2023-10-03",
+      "2023-10-04",
+      "2023-10-05",
+      "2023-10-06"
+    ],
+    "target_date": "2023-10-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00275",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-03",
+      "2023-10-04",
+      "2023-10-05",
+      "2023-10-06",
+      "2023-10-07"
+    ],
+    "target_date": "2023-10-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00276",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-04",
+      "2023-10-05",
+      "2023-10-06",
+      "2023-10-07",
+      "2023-10-08"
+    ],
+    "target_date": "2023-10-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00277",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-05",
+      "2023-10-06",
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-09"
+    ],
+    "target_date": "2023-10-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00278",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-06",
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-09",
+      "2023-10-10"
+    ],
+    "target_date": "2023-10-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00279",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-09",
+      "2023-10-10",
+      "2023-10-11"
+    ],
+    "target_date": "2023-10-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00280",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-08",
+      "2023-10-09",
+      "2023-10-10",
+      "2023-10-11",
+      "2023-10-12"
+    ],
+    "target_date": "2023-10-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00281",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-09",
+      "2023-10-10",
+      "2023-10-11",
+      "2023-10-12",
+      "2023-10-13"
+    ],
+    "target_date": "2023-10-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00282",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-10",
+      "2023-10-11",
+      "2023-10-12",
+      "2023-10-13",
+      "2023-10-14"
+    ],
+    "target_date": "2023-10-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00283",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-11",
+      "2023-10-12",
+      "2023-10-13",
+      "2023-10-14",
+      "2023-10-15"
+    ],
+    "target_date": "2023-10-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00284",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-12",
+      "2023-10-13",
+      "2023-10-14",
+      "2023-10-15",
+      "2023-10-16"
+    ],
+    "target_date": "2023-10-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00285",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-13",
+      "2023-10-14",
+      "2023-10-15",
+      "2023-10-16",
+      "2023-10-17"
+    ],
+    "target_date": "2023-10-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00286",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-14",
+      "2023-10-15",
+      "2023-10-16",
+      "2023-10-17",
+      "2023-10-18"
+    ],
+    "target_date": "2023-10-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00287",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-15",
+      "2023-10-16",
+      "2023-10-17",
+      "2023-10-18",
+      "2023-10-19"
+    ],
+    "target_date": "2023-10-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00288",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-16",
+      "2023-10-17",
+      "2023-10-18",
+      "2023-10-19",
+      "2023-10-20"
+    ],
+    "target_date": "2023-10-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00289",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-17",
+      "2023-10-18",
+      "2023-10-19",
+      "2023-10-20",
+      "2023-10-21"
+    ],
+    "target_date": "2023-10-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00290",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-18",
+      "2023-10-19",
+      "2023-10-20",
+      "2023-10-21",
+      "2023-10-22"
+    ],
+    "target_date": "2023-10-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00291",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-19",
+      "2023-10-20",
+      "2023-10-21",
+      "2023-10-22",
+      "2023-10-23"
+    ],
+    "target_date": "2023-10-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00292",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-20",
+      "2023-10-21",
+      "2023-10-22",
+      "2023-10-23",
+      "2023-10-24"
+    ],
+    "target_date": "2023-10-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00293",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-21",
+      "2023-10-22",
+      "2023-10-23",
+      "2023-10-24",
+      "2023-10-25"
+    ],
+    "target_date": "2023-10-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00294",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-22",
+      "2023-10-23",
+      "2023-10-24",
+      "2023-10-25",
+      "2023-10-26"
+    ],
+    "target_date": "2023-10-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00295",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-23",
+      "2023-10-24",
+      "2023-10-25",
+      "2023-10-26",
+      "2023-10-27"
+    ],
+    "target_date": "2023-10-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00296",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-24",
+      "2023-10-25",
+      "2023-10-26",
+      "2023-10-27",
+      "2023-10-28"
+    ],
+    "target_date": "2023-10-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00297",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-25",
+      "2023-10-26",
+      "2023-10-27",
+      "2023-10-28",
+      "2023-10-29"
+    ],
+    "target_date": "2023-10-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00298",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-26",
+      "2023-10-27",
+      "2023-10-28",
+      "2023-10-29",
+      "2023-10-30"
+    ],
+    "target_date": "2023-10-31",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00299",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-27",
+      "2023-10-28",
+      "2023-10-29",
+      "2023-10-30",
+      "2023-10-31"
+    ],
+    "target_date": "2023-11-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00300",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-28",
+      "2023-10-29",
+      "2023-10-30",
+      "2023-10-31",
+      "2023-11-01"
+    ],
+    "target_date": "2023-11-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00301",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-29",
+      "2023-10-30",
+      "2023-10-31",
+      "2023-11-01",
+      "2023-11-02"
+    ],
+    "target_date": "2023-11-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00302",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-30",
+      "2023-10-31",
+      "2023-11-01",
+      "2023-11-02",
+      "2023-11-03"
+    ],
+    "target_date": "2023-11-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00303",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-10-31",
+      "2023-11-01",
+      "2023-11-02",
+      "2023-11-03",
+      "2023-11-04"
+    ],
+    "target_date": "2023-11-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00304",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-01",
+      "2023-11-02",
+      "2023-11-03",
+      "2023-11-04",
+      "2023-11-05"
+    ],
+    "target_date": "2023-11-06",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00305",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-02",
+      "2023-11-03",
+      "2023-11-04",
+      "2023-11-05",
+      "2023-11-06"
+    ],
+    "target_date": "2023-11-07",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00306",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-03",
+      "2023-11-04",
+      "2023-11-05",
+      "2023-11-06",
+      "2023-11-07"
+    ],
+    "target_date": "2023-11-08",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00307",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-04",
+      "2023-11-05",
+      "2023-11-06",
+      "2023-11-07",
+      "2023-11-08"
+    ],
+    "target_date": "2023-11-09",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00308",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-05",
+      "2023-11-06",
+      "2023-11-07",
+      "2023-11-08",
+      "2023-11-09"
+    ],
+    "target_date": "2023-11-10",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00309",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-06",
+      "2023-11-07",
+      "2023-11-08",
+      "2023-11-09",
+      "2023-11-10"
+    ],
+    "target_date": "2023-11-11",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00310",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-07",
+      "2023-11-08",
+      "2023-11-09",
+      "2023-11-10",
+      "2023-11-11"
+    ],
+    "target_date": "2023-11-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00311",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-08",
+      "2023-11-09",
+      "2023-11-10",
+      "2023-11-11",
+      "2023-11-12"
+    ],
+    "target_date": "2023-11-13",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00312",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-09",
+      "2023-11-10",
+      "2023-11-11",
+      "2023-11-12",
+      "2023-11-13"
+    ],
+    "target_date": "2023-11-14",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00313",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-10",
+      "2023-11-11",
+      "2023-11-12",
+      "2023-11-13",
+      "2023-11-14"
+    ],
+    "target_date": "2023-11-15",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00314",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-11",
+      "2023-11-12",
+      "2023-11-13",
+      "2023-11-14",
+      "2023-11-15"
+    ],
+    "target_date": "2023-11-16",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00315",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-12",
+      "2023-11-13",
+      "2023-11-14",
+      "2023-11-15",
+      "2023-11-16"
+    ],
+    "target_date": "2023-11-17",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00316",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-13",
+      "2023-11-14",
+      "2023-11-15",
+      "2023-11-16",
+      "2023-11-17"
+    ],
+    "target_date": "2023-11-18",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00317",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-14",
+      "2023-11-15",
+      "2023-11-16",
+      "2023-11-17",
+      "2023-11-18"
+    ],
+    "target_date": "2023-11-19",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00318",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-15",
+      "2023-11-16",
+      "2023-11-17",
+      "2023-11-18",
+      "2023-11-19"
+    ],
+    "target_date": "2023-11-20",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00319",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-16",
+      "2023-11-17",
+      "2023-11-18",
+      "2023-11-19",
+      "2023-11-20"
+    ],
+    "target_date": "2023-11-21",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00320",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-17",
+      "2023-11-18",
+      "2023-11-19",
+      "2023-11-20",
+      "2023-11-21"
+    ],
+    "target_date": "2023-11-22",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00321",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-18",
+      "2023-11-19",
+      "2023-11-20",
+      "2023-11-21",
+      "2023-11-22"
+    ],
+    "target_date": "2023-11-23",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00322",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-19",
+      "2023-11-20",
+      "2023-11-21",
+      "2023-11-22",
+      "2023-11-23"
+    ],
+    "target_date": "2023-11-24",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00323",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-20",
+      "2023-11-21",
+      "2023-11-22",
+      "2023-11-23",
+      "2023-11-24"
+    ],
+    "target_date": "2023-11-25",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00324",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-21",
+      "2023-11-22",
+      "2023-11-23",
+      "2023-11-24",
+      "2023-11-25"
+    ],
+    "target_date": "2023-11-26",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00325",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-22",
+      "2023-11-23",
+      "2023-11-24",
+      "2023-11-25",
+      "2023-11-26"
+    ],
+    "target_date": "2023-11-27",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00326",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-23",
+      "2023-11-24",
+      "2023-11-25",
+      "2023-11-26",
+      "2023-11-27"
+    ],
+    "target_date": "2023-11-28",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00327",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-24",
+      "2023-11-25",
+      "2023-11-26",
+      "2023-11-27",
+      "2023-11-28"
+    ],
+    "target_date": "2023-11-29",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00328",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-25",
+      "2023-11-26",
+      "2023-11-27",
+      "2023-11-28",
+      "2023-11-29"
+    ],
+    "target_date": "2023-11-30",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00329",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-26",
+      "2023-11-27",
+      "2023-11-28",
+      "2023-11-29",
+      "2023-11-30"
+    ],
+    "target_date": "2023-12-01",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00330",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-27",
+      "2023-11-28",
+      "2023-11-29",
+      "2023-11-30",
+      "2023-12-01"
+    ],
+    "target_date": "2023-12-02",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00331",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-28",
+      "2023-11-29",
+      "2023-11-30",
+      "2023-12-01",
+      "2023-12-02"
+    ],
+    "target_date": "2023-12-03",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00332",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-29",
+      "2023-11-30",
+      "2023-12-01",
+      "2023-12-02",
+      "2023-12-03"
+    ],
+    "target_date": "2023-12-04",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00333",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-11-30",
+      "2023-12-01",
+      "2023-12-02",
+      "2023-12-03",
+      "2023-12-04"
+    ],
+    "target_date": "2023-12-05",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00334",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-01",
+      "2023-12-02",
+      "2023-12-03",
+      "2023-12-04",
+      "2023-12-05"
+    ],
+    "target_date": "2023-12-06",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00335",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-02",
+      "2023-12-03",
+      "2023-12-04",
+      "2023-12-05",
+      "2023-12-06"
+    ],
+    "target_date": "2023-12-07",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00336",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-03",
+      "2023-12-04",
+      "2023-12-05",
+      "2023-12-06",
+      "2023-12-07"
+    ],
+    "target_date": "2023-12-08",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00337",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-04",
+      "2023-12-05",
+      "2023-12-06",
+      "2023-12-07",
+      "2023-12-08"
+    ],
+    "target_date": "2023-12-09",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00338",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-05",
+      "2023-12-06",
+      "2023-12-07",
+      "2023-12-08",
+      "2023-12-09"
+    ],
+    "target_date": "2023-12-10",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00339",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-06",
+      "2023-12-07",
+      "2023-12-08",
+      "2023-12-09",
+      "2023-12-10"
+    ],
+    "target_date": "2023-12-11",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00340",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-07",
+      "2023-12-08",
+      "2023-12-09",
+      "2023-12-10",
+      "2023-12-11"
+    ],
+    "target_date": "2023-12-12",
+    "is_usable": false,
+    "has_positive_target": false,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00341",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-08",
+      "2023-12-09",
+      "2023-12-10",
+      "2023-12-11",
+      "2023-12-12"
+    ],
+    "target_date": "2023-12-13",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 2,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00342",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-09",
+      "2023-12-10",
+      "2023-12-11",
+      "2023-12-12",
+      "2023-12-13"
+    ],
+    "target_date": "2023-12-14",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00343",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-10",
+      "2023-12-11",
+      "2023-12-12",
+      "2023-12-13",
+      "2023-12-14"
+    ],
+    "target_date": "2023-12-15",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00344",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-11",
+      "2023-12-12",
+      "2023-12-13",
+      "2023-12-14",
+      "2023-12-15"
+    ],
+    "target_date": "2023-12-16",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00345",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-12",
+      "2023-12-13",
+      "2023-12-14",
+      "2023-12-15",
+      "2023-12-16"
+    ],
+    "target_date": "2023-12-17",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00346",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-13",
+      "2023-12-14",
+      "2023-12-15",
+      "2023-12-16",
+      "2023-12-17"
+    ],
+    "target_date": "2023-12-18",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 3,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00347",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-14",
+      "2023-12-15",
+      "2023-12-16",
+      "2023-12-17",
+      "2023-12-18"
+    ],
+    "target_date": "2023-12-19",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00348",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-15",
+      "2023-12-16",
+      "2023-12-17",
+      "2023-12-18",
+      "2023-12-19"
+    ],
+    "target_date": "2023-12-20",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00349",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-16",
+      "2023-12-17",
+      "2023-12-18",
+      "2023-12-19",
+      "2023-12-20"
+    ],
+    "target_date": "2023-12-21",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00350",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-17",
+      "2023-12-18",
+      "2023-12-19",
+      "2023-12-20",
+      "2023-12-21"
+    ],
+    "target_date": "2023-12-22",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00351",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-18",
+      "2023-12-19",
+      "2023-12-20",
+      "2023-12-21",
+      "2023-12-22"
+    ],
+    "target_date": "2023-12-23",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00352",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-19",
+      "2023-12-20",
+      "2023-12-21",
+      "2023-12-22",
+      "2023-12-23"
+    ],
+    "target_date": "2023-12-24",
+    "is_usable": false,
+    "has_positive_target": true,
+    "n_positive_input_cells": 0,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00353",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-20",
+      "2023-12-21",
+      "2023-12-22",
+      "2023-12-23",
+      "2023-12-24"
+    ],
+    "target_date": "2023-12-25",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00354",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-21",
+      "2023-12-22",
+      "2023-12-23",
+      "2023-12-24",
+      "2023-12-25"
+    ],
+    "target_date": "2023-12-26",
+    "is_usable": true,
+    "has_positive_target": true,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 1,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00355",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-22",
+      "2023-12-23",
+      "2023-12-24",
+      "2023-12-25",
+      "2023-12-26"
+    ],
+    "target_date": "2023-12-27",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00356",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-23",
+      "2023-12-24",
+      "2023-12-25",
+      "2023-12-26",
+      "2023-12-27"
+    ],
+    "target_date": "2023-12-28",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00357",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-24",
+      "2023-12-25",
+      "2023-12-26",
+      "2023-12-27",
+      "2023-12-28"
+    ],
+    "target_date": "2023-12-29",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 2,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00358",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-25",
+      "2023-12-26",
+      "2023-12-27",
+      "2023-12-28",
+      "2023-12-29"
+    ],
+    "target_date": "2023-12-30",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  },
+  {
+    "seq_id": "Champawat_test_L5_00359",
+    "region": "Champawat",
+    "split": "test",
+    "seq_len": 5,
+    "input_dates": [
+      "2023-12-26",
+      "2023-12-27",
+      "2023-12-28",
+      "2023-12-29",
+      "2023-12-30"
+    ],
+    "target_date": "2023-12-31",
+    "is_usable": true,
+    "has_positive_target": false,
+    "n_positive_input_cells": 1,
+    "n_positive_target_cells": 0,
+    "has_missing_input_day": false
+  }
+]

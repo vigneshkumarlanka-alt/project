@@ -1,0 +1,19 @@
+{
+  "experiment": "D",
+  "description": "Cross-region transfer: UK\u2192CG and CG\u2192UK",
+  "status": "NOT_IMPLEMENTED",
+  "explanation": "A dedicated cross-region transfer experiment (Train UK, Test CG and Train CG, Test UK) was NOT executed as a separate pipeline in this project. The existing fine-tuning experiments (Stage 5) are region-specific \u2014 each region's model was fine-tuned and evaluated within that same region. True cross-region transfer (D1: Train UK \u2192 Test CG; D2: Train CG \u2192 Test UK) requires a separate training pipeline that has not been executed. The zero-shot experiment (Stage 4) provides a partial proxy: the Australia-trained model was tested on both UK and CG, but this is not the same as UK\u2192CG transfer.",
+  "proxy_available": {
+    "description": "Zero-shot from Australia: partial cross-domain reference (not true cross-region)",
+    "australia_to_UK_iou": 0.115317,
+    "australia_to_CG_iou": 0.14836,
+    "note": "These represent domain transfer from Australia, NOT UK\u2194CG transfer."
+  },
+  "result_type": "NOT_IMPLEMENTED",
+  "recommended_paper_text": "Experiment D (cross-region transfer: UK\u2192CG, CG\u2192UK) was not executed in the current study period and constitutes future work. The cross-regional domain gap is partially characterised by the zero-shot Australia-to-India results (Experiment B).",
+  "cross_region_matrix": {
+    "note": "True transfer matrix NOT AVAILABLE \u2014 would require separate experiment runs",
+    "D1_train_UK_test_CG": "NOT_IMPLEMENTED",
+    "D2_train_CG_test_UK": "NOT_IMPLEMENTED"
+  }
+}

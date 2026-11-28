@@ -1,0 +1,81 @@
+{
+  "verification_run": true,
+  "experiment_name": "D1_UK_to_Bijapur_VERIFY",
+  "description": "Reproducibility verification of D1 (UK->Bijapur). Uses identical checkpoint and frozen threshold as original.",
+  "verified_at": "2026-10-15T14:39:00.108833+00:00",
+  "checkpoint": "C:\\Users\\middi\\Downloads\\FireSight-AI-Share-Latest\\FireSight-AI-Share-Latest\\backend\\experiments\\convlstm\\cross_region\\D1_UK_to_Bijapur_best.pt",
+  "checkpoint_md5": "a65ab22229625a18d0ae364731ef0c37",
+  "n_parameters": 70546,
+  "frozen_threshold": 0.965371,
+  "threshold_source": "D1_UK_to_Bijapur_train_result.json -> best_val_threshold",
+  "best_epoch": 5,
+  "total_epochs": 12,
+  "seq_len": 3,
+  "device": "cpu",
+  "target_regions": [
+    "Bijapur"
+  ],
+  "region_results": [
+    {
+      "region": "Bijapur",
+      "n_sequences": 362,
+      "n_fire_cells": 1118,
+      "n_total_cells": 3793760,
+      "pos_ratio": 0.00029469,
+      "frozen_threshold": 0.965371,
+      "primary_metrics": {
+        "precision": 0.28704567,
+        "recall": 0.27549195,
+        "f1": 0.28115016,
+        "iou": 0.16356877,
+        "roc_auc": 0.66598341,
+        "pr_auc": 0.13476265
+      },
+      "confusion": {
+        "TP": 308,
+        "FP": 765,
+        "FN": 810
+      },
+      "secondary_threshold_diagnostic": 0.9393196105957031,
+      "secondary_metrics_diagnostic": {
+        "precision": 0.28519196,
+        "recall": 0.27906977,
+        "f1": 0.28209765,
+        "iou": 0.16421053,
+        "roc_auc": 0.66598341,
+        "pr_auc": 0.13476265
+      },
+      "pred_prob_mean": 0.039671,
+      "pred_prob_max": 0.999631,
+      "pred_above_threshold": 1073
+    }
+  ],
+  "macro_avg": {
+    "iou": 0.16356877,
+    "f1": 0.28115016,
+    "precision": 0.28704567,
+    "recall": 0.27549195,
+    "pr_auc": 0.13476265,
+    "roc_auc": 0.66598341
+  },
+  "pooled": {
+    "precision": 0.28704567,
+    "recall": 0.27549195,
+    "f1": 0.28115016,
+    "iou": 0.16356877,
+    "roc_auc": 0.66598341,
+    "pr_auc": 0.13476265,
+    "n_total": 3793760,
+    "n_fire_cells": 1118
+  },
+  "reproducibility_check": [
+    {
+      "region": "Bijapur",
+      "original_iou": 0.16356877,
+      "verified_iou": 0.16356877,
+      "delta": 0.0,
+      "reproducible": true
+    }
+  ],
+  "all_reproducible": true
+}

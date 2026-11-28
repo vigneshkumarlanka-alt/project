@@ -1,0 +1,8 @@
+Data Source,Paper Reference,Actual Implementation,Discrepancy,Action Required
+Historical weather,ERA5 (paper),OpenWeather API (live operational),"DISCREPANCY — ERA5 for training, OpenWeather for live",Paper should distinguish historical-training vs live-operational sources
+Fire detections,FIRMS VIIRS,FIRMS VIIRS_SNPP_SP NRT (verified),NONE,—
+Forest boundaries,FSI-aligned (paper),development_approximation (27 polygons),DISCREPANCY — NOT FSI official,Paper must label as approximate forest-region layer
+Shelters,Emergency shelters (implied),Reference/demo data,DISCREPANCY — NOT official emergency data,Paper must label as reference data
+Smoke model,Atmospheric dispersion (implied),Weather proxy,DISCREPANCY — not a validated dispersion model,Paper must label as weather-based smoke-risk proxy
+Database,MySQL (paper),NOT VERIFIED in current codebase,UNVERIFIED,Verify if MySQL is actually used or if in-memory store is production system
+ConvLSTM training,Stated as completed (paper),COMPLETED — checkpoints and results present,NONE,—

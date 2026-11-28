@@ -1,0 +1,56 @@
+{
+  "fires": [
+    {
+      "fire_id": "f1",
+      "expected_lat": 29.42,
+      "expected_lng": 79.51,
+      "returned_lat": 29.42,
+      "returned_lng": 79.51,
+      "coords_correct": true,
+      "acquisition_time": "Approx. 3h ago",
+      "satellite": "NASA FIRMS - Near Real-Time",
+      "forest_qualified": true,
+      "forest_gis_source": "development_approximation",
+      "temporal_status": "available",
+      "temporal_count": 1,
+      "independent_status": "unavailable",
+      "verification_status": "uncertain",
+      "evidence_count": 3
+    },
+    {
+      "fire_id": "f2",
+      "expected_lat": 29.36,
+      "expected_lng": 79.44,
+      "returned_lat": 29.36,
+      "returned_lng": 79.44,
+      "coords_correct": true,
+      "acquisition_time": "Approx. 9h ago",
+      "satellite": "NASA FIRMS - Near Real-Time",
+      "forest_qualified": true,
+      "forest_gis_source": "development_approximation",
+      "temporal_status": "available",
+      "temporal_count": 1,
+      "independent_status": "unavailable",
+      "verification_status": "uncertain",
+      "evidence_count": 3
+    },
+    {
+      "fire_id": "f3",
+      "expected_lat": 29.31,
+      "expected_lng": 79.58,
+      "returned_lat": 29.31,
+      "returned_lng": 79.58,
+      "coords_correct": true,
+      "acquisition_time": "Approx. 1h ago",
+      "satellite": "NASA FIRMS - Near Real-Time",
+      "forest_qualified": true,
+      "forest_gis_source": "development_approximation",
+      "temporal_status": "unavailable",
+      "temporal_count": 0,
+      "independent_status": "unavailable",
+      "verification_status": "uncertain",
+      "evidence_count": 2
+    }
+  ],
+  "all_passed": true
+}
